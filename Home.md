@@ -8,6 +8,6 @@ Otherwise, you can (hopefully) find what you are looking for via one of the page
 
 ## Table of Contents ##
 
-* [The Fermitools on Github]() 
+* [The Fermitools and Conda](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/The-Fermitools-and-Conda) 
 * [Analysis Thread Walkthroughs]()
 * [Fermitools Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide)
