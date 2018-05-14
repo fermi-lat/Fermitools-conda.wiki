@@ -15,3 +15,4 @@ A number of options were considered and Conda was chosen due to the fact that
 From a user perspective, this change results in a lighter-weight ScienceTools package with a much smaller chance of conflicts with the local user environment.  The use of Github in conjunction with the Conda distribution system will also allow patches and updates to the ScienceTools to be tested and pushed to the publicly availible distribution much faster than in the past.
 
 ****A Note On Nomenclature:****  'Fermitools' is the name of the ScienceTool's conda distribution.  For all intents and purposes in this documentation 'ScienceTools' will refer to the legacy distribution and 'Fermitools' will be the current distribution.
+
