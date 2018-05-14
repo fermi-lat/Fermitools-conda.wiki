@@ -1,4 +1,4 @@
-### A History Lesson ###
+## A History Lesson ##
 
 The Fermitools (also known as the Fermi ScienceTools) is a suite of data analysis software that is used in the analysis of data produced by the Fermi Gamma-Ray Space Telescope (affectionately known as Fermi).  In the past, the ScienceTools were distributed by the Fermi Science Support Center (FSSC) via direct download from the FSSC's public webpage.  These downloads offered both precompiled binaries and source tarballs for public consumption.
 
