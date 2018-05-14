@@ -2,7 +2,7 @@ Below are links to the Fermi Science Support Center's Analysis Thread walkthroug
 
 ## Analysis Threads ##
 
-### [Analysis Thread Main Page](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) ##
+### [Analysis Thread Main Page](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) ###
 
 * ### [Overview](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/overview.html) ###
     A general overview of the structure of the tools and their functions
