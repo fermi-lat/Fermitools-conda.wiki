@@ -14,5 +14,5 @@ Once you have downloaded and installed Anaconda, use the following two commands 
 
 The first command will create a conda environment named `fermi` and install the Fermitools and the Fermitool's dependencies (including Fermitools-data) into the `fermi` environment.  The second command activates the environment and runs the necessary activation scripts for the Fermitools.  You will be dropped into the `fermi` conda environment with the Fermitools setup and ready to go!
 
-**Note:**  If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment.  Please keep this in mind.  For more information on Conda environments please read the documentation located (here)[https://conda.io/docs/user-guide/tasks/manage-environments.html].
+**Note:**  If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment.  Please keep this in mind.  For more information on Conda environments please read the documentation located [here](https://conda.io/docs/user-guide/tasks/manage-environments.html).
 
