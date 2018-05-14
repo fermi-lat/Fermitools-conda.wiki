@@ -1,5 +1,7 @@
-# Welcome to the ScienceTools-conda-recipe wiki! #
+# Welcome to the Fermitools Wiki! #
 
 The purpose of this wiki is to detail the structure and use of the new Fermitools conda distribution system.  If you would like to jump right to setting up and using the Fermitools, checkout the Quickstart Guide via the link below:
 
 ## [Fermitools Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide) ##
+
+Otherwise, you can (hopefully) find what you are looking for via one of the pages below.  If you feel something is missing from the guide please
