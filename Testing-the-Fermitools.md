@@ -1,3 +1,5 @@
+## Setting up the Fermitools ##
+
 Thank you for helping validate the Fermitools!  To obtain the Fermitools and set them up in a fresh environment (named fermi) you can use the command:
 
 `conda create -n fermi -c conda-forge -c fermi_dev_externals fermitools`
@@ -14,9 +16,11 @@ If you need to test a specific version of the Fermitools, you can specify the ve
 or <br/>
 `conda install -c conda-forge -c fermi_dev_externals fermitools=<VERSION>` <br/>
 
-Where <VERSION> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel.  
+Where <VERSION> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
 
-### FSSC Testing Scripts ###
+The current version of the Fermitools is:  **0.0.7** 
+
+## FSSC Testing Scripts ##
 
 The FSSC's unit testing scripts are located within their own repository in the fermi-lat Github organization.  You can find them [here](https://github.com/fermi-lat/test-scripts.git).  To use the scripts, clone the repository to your machine and call whichever script you wish to run.  
 
