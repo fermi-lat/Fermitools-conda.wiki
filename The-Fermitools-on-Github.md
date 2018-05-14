@@ -11,3 +11,7 @@ A number of options were considered and Conda was chosen due to the fact that
 * Anaconda Python had many of the ScienceTools' required python modules included with the vanilla installation
 * Users were increasingly choosing Anaconda Python as their base python installation
 * Anaconda Cloud channels could be used to manage the installation of the ScienceTools dependencies
+
+From a user perspective, this change results in a lighter-weight ScienceTools package with a much smaller chance of conflicts with the local user environment.  The use of Github in conjunction with the Conda distribution system will also allow patches and updates to the ScienceTools to be tested and pushed to the publicly availible distribution much faster than in the past.
+
+** A Note On Nomenclature: ** 'Fermitools' is the name of the ScienceTool's conda distribution.    
