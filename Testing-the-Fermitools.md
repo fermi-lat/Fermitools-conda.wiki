@@ -34,3 +34,8 @@ The three testing scripts you can call are:
 
 **Note:** When calling the `ST-unit-test` script you must include the `--bit64` flag, otherwise the script may not run correctly.
 
+## Analysis Threads ##
+
+You can find the FSSC Analysis threads [here](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).  If you do not know which thread you should be testing please contact your Fermitools Testing Coordinator.
+
+
