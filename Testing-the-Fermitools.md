@@ -16,7 +16,7 @@ If you need to test a specific version of the Fermitools, you can specify the ve
 or <br/>
 `conda install -c conda-forge -c fermi_dev_externals fermitools=<VERSION>` <br/>
 
-Where <VERSION> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
+Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
 
 The current version of the Fermitools is:  **0.0.7** 
 
