@@ -8,7 +8,7 @@ If you already have a Conda environment set up that you would like to test in yo
 
 `conda install -c conda-forge -c fermi_dev_externals fermitools` <br/>
 
-If you are starting from scratch and wondering what I mean by `conda` please see the [Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide)
+If you are starting from scratch and wondering what I mean by `conda` or are running into other problems please see the [Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide)
 
 ### Obtaining a specific version ###
 
