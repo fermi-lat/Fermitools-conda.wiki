@@ -6,6 +6,7 @@ The Fermitools and associated data files are distributed via precompiled package
 
 * OS: MacOS or Linux (Currently the FSSC supports MacOS Sierra/High Sierra, Ubuntu XX.XX, Fedora XX.XX and Scientific Linux XX
 * Anaconda Python 2.7 (Full Anaconda Python distribution can be obtained [here](https://www.anaconda.com/download) or the lightweight MiniConda distribution can be obtained [here](https://conda.io/miniconda.html))
+* A POSIX compatible shell (e.g. BASH, KSH, ZSH).  Unfortunately, at this time Conda does not support CSH.
 
 Once you have downloaded and installed Anaconda, use the following two commands to download and setup your Fermitools environment:
 
