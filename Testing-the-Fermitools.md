@@ -34,6 +34,8 @@ The three testing scripts you can call are:
 
 **Note:** When calling the `ST-unit-test` script you must include the `--bit64` flag, otherwise the script may not run correctly.
 
+The ST-unit-test script also tests the import of a number of python modules, a few of which are external to the Fermitools (namely pyroot and pyds9).  You will see import failures of these if you don't have them installed before running the script.  They can be obtained via `pip`.
+
 ## Analysis Threads ##
 
 You can find the FSSC Analysis threads [here](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).  If you do not know which thread you should be testing please contact your Fermitools Testing Coordinator.
