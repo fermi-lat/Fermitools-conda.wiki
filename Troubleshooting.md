@@ -1,2 +1,3 @@
 * Make sure that Anaconda or Miniconda Python is the python you are using (you can verify this via the `which python` command).
 * Make sure that you are using a POSIX shell such as BASH, KSH, or ZSH.  CSH is not supported by Conda and will not work properly.
+* gtburst is throwing the error `OSError: [Errno 2] No such file or directory: '~/.gtburst/gtburstGUI.conf'`: Check the `~/.gtburst` directory for a file named `gtburstGUI.conf.db`.  Copying this file to `~/.gtburst/gtburstGUI.conf` seems to fix the problem
