@@ -20,21 +20,26 @@ or <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
 
-The current version of the Fermitools is:  **0.0.7** 
+The current version of the Fermitools is:  **0.0.8** 
 
 ## FSSC Testing Scripts ##
 
-The FSSC's unit testing scripts are located within their own repository in the fermi-lat Github organization.  You can find them [here](https://github.com/fermi-lat/test-scripts.git).  To use the scripts, clone the repository to your machine and call whichever script you wish to run.  
+The FSSC's unit testing scripts have been incorporated into their own package available via the fermi_dev_externals anaconda cloud channel.  To obtain the scripts simply use the conda install command
+
+`conda install -c fermi_dev_externals fermitools-test-scripts`
 
 **Note:** The scripts will generate a large number of testing products so it is HIGHLY RECOMMENDED you run them from an empty directory created as a testing workspace.  Otherwise you may end up polluting your working directory.  
 
-The three testing scripts you can call are:
+The four testing scripts you can call are:
 
 `ST-unit-test` <br/>
-`ST-AGN-thread-test` <br/>
+`ST-AGN-thread-test-Unbinned` <br/>
+`ST-AGN-thread-test-Binned` <br/>
 `ST-pulsar-test` <br/>
 
 **Note:** When calling the `ST-unit-test` script you must include the `--bit64` flag, otherwise the script may not run correctly.
+
+The AGN thread tests take quite a while to run, so please be patient. 
 
 The ST-unit-test script also tests the import of a number of python modules, a few of which are external to the Fermitools (namely pyroot and pyds9).  You will see import failures of these if you don't have them installed before running the script.  They can be obtained via `pip`.
 
