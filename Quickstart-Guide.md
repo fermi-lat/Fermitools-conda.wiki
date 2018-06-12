@@ -28,3 +28,9 @@ The first command will create a conda environment named `fermi` and install the 
 
 **Note:**  If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment.  Please keep this in mind.  For more information on Conda environments please read the documentation located [here](https://conda.io/docs/user-guide/tasks/manage-environments.html).
 
+***
+
+### ModelEditor ###
+
+The XML model editor GUI (called by the ModelEditor command) is dependent on the package pyDS9.  Unfortunately, at this time this package is not available in the `conda-forge` anaconda cloud channel.  In order to use this package you will need to install pyDS9 via `pip`, i.e. `pip install pyds9`.  Once the installation is complete, ModelEditor should start without a problem.
+
