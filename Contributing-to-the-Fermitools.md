@@ -30,7 +30,7 @@ To obtain conda build, simply install it via `conda install`.  It is recommended
 
 `conda install -c conda-forge conda-build`
 
-### Building Fermitools with Conda Build ###
+# Building Fermitools with Conda Build #
 
 To build the Fermitools with Conda Build you must first clone the ScienceTools-conda-recipe git repository located here:
 
@@ -38,7 +38,7 @@ To build the Fermitools with Conda Build you must first clone the ScienceTools-c
 
 This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda build's documentation located here: [https://conda.io/docs/user-guide/tasks/build-packages/index.html](https://conda.io/docs/user-guide/tasks/build-packages/index.html)
 
-### ScienceTools-conda-recipe Contents ###
+## ScienceTools-conda-recipe Contents ##
 
 `activate.csh/activate.sh` --- These scripts are run when the environment that the Fermitools are installed in is activated.  They set a variety of environment variables, alias, and run checks which are required for the safe execution of the Fermitools.  There are two versions of this script in order to ensure compatibility with both C/TC Shell and Bash Shell.
 
@@ -48,3 +48,12 @@ This repository contains a number of files which tell conda build how to checkou
 
 `deactivate.csh/deactivate.sh` --- These scripts are run when the environment Fermitools is in is deactivated.  In a nutshell they undo all of the changes made by the corresponding activate scripts.
 
+## Executing a build ##
+
+After installing conda build and cloning the ScienceTools-conda-recipe repository a build can be executed by entering the repository and running the conda build command:
+
+`conda build -c conda-forge -c fermi_dev_externals .`
+
+This command tells conda build to pull required dependencies as outlined in the meta.yaml file from the `conda-forge` and `fermi_dev_externals` channels. 
+
+The build takes a little while to execute so sit tight as conda build does its stuff.  Conda build will install dependencies (as outlined in meta.yaml), execute the build.sh script, and package the compiled binaries with necessary metadata (again from the meta.yaml file).  At the end of the build, should it complete successfully, conda build will display an upload command with a path to the location of the build.  Congratulations!  You've just built and packaged the Fermitools conda distribution.  The upload command will upload the packaged binaries to the Anaconda Cloud.  Don't do this unless you know what you are doing and/or have the blessing of the Fermi-LAT software development team.
