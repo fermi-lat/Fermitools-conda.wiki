@@ -26,7 +26,7 @@ After installation C Shell and TC Shell users must append the following to their
 
 Where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in C Shell/TC Shell.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
 
-##Installing the Fermitools##
+## Installing the Fermitools ##
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
@@ -39,3 +39,14 @@ Once this process is complete, use the following command to activate the environ
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
 | source activate fermi | conda activate fermi |
+
+This command will activate the `fermi` environment in your shell with the Fermitools setup and ready to go.  To exit the `fermi` environment use the following command:
+
+| **Bash Shell** | **Csh/Tcsh** |
+|--------------|---------------|
+| source deactivate fermi | conda deactivate fermi |
+
+NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information on Conda environments please read the documentation located here: 
+
+[https://conda.io/docs/user-guide/tasks/manage-environments.html](https://conda.io/docs/user-guide/tasks/manage-environments.html)
+
