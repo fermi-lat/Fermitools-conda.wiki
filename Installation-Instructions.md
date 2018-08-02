@@ -14,7 +14,28 @@ In order to obtain the Fermitools the Anaconda distribution of python first need
 |--------------|---------------|
 |https://www.anaconda.com/download | https://conda.io/miniconda.html |
 
-###Requirement:### The Fermitools require **Python2.7**.  Ensure you have installed the correct Anaconda/Miniconda python distribution before proceeding.
+**Requirement:** The Fermitools require **Python2.7**.  Ensure you have installed the correct Anaconda/Miniconda python distribution before proceeding.
 
+Launch the downloaded installer and follow the instructions to install Anaconda on your system. 
 
+### C Shell/TC Shell Users ###
 
+After installation C Shell and TC Shell users must append the following to their ~/.cshrc or ~/.tcshrc file:
+
+`source </path/to/conda>/etc/profile.d/conda.csh`
+
+Where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in C Shell/TC Shell.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
+
+##Installing the Fermitools##
+
+The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
+
+`conda create -n fermi -c conda-forge -c fermi_dev_externals fermitools`
+
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi_dev_externals` are the names of the channels that host the software.  
+
+Once this process is complete, use the following command to activate the environment:
+
+| **Bash Shell** | **Csh/Tcsh** |
+|--------------|---------------|
+| source activate fermi | conda activate fermi |
