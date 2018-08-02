@@ -24,5 +24,27 @@ Repoman grabs branches in a superseding order from left to right.  The `--develo
 
 ## Conda Build ##
 
-Fermitools is integrated into a distributable package using the Conda Build utility.  When developing a holistic
- 
+Fermitools is integrated into a distributable package using the Conda Build utility.  When developing the Fermitools distribution in a holistic manner it is often very useful to run checkouts and builds entirely via conda build.
+
+To obtain conda build, simply install it via `conda install`.  It is recommended that developers use the version of conda build that is available via the conda-forge channel as opposed to the default conda channel.  This version can be obtained via this command:
+
+`conda install -c conda-forge conda-build`
+
+### Building Fermitools with Conda Build ###
+
+To build the Fermitools with Conda Build you must first clone the ScienceTools-conda-recipe git repository located here:
+
+`https://github.com/fermi-lat/ScienceTools-conda-recipe`
+
+This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda build's documentation located here: [https://conda.io/docs/user-guide/tasks/build-packages/index.html](https://conda.io/docs/user-guide/tasks/build-packages/index.html)
+
+### ScienceTools-conda-recipe Contents ###
+
+`activate.csh/activate.sh` --- These scripts are run when the environment that the Fermitools are installed in is activated.  They set a variety of environment variables, alias, and run checks which are required for the safe execution of the Fermitools.  There are two versions of this script in order to ensure compatibility with both C/TC Shell and Bash Shell.
+
+`meta.yaml` --- This file, written in yaml, provides conda build with metadata information on the package it is building along with a list of required dependencies for building and running the produced binaries.  More information on the meta.yaml file can be found in the conda build documentation.
+
+`build.sh` --- This script provides all of the build instructions that conda build executes when run in the recipe directory, including source code checkout, compiler flag setting, and compilation via SCons.
+
+`deactivate.csh/deactivate.sh` --- These scripts are run when the environment Fermitools is in is deactivated.  In a nutshell they undo all of the changes made by the corresponding activate scripts.
+
