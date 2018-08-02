@@ -14,4 +14,7 @@ In order to obtain the Fermitools the Anaconda distribution of python first need
 |--------------|---------------|
 |https://www.anaconda.com/download | https://conda.io/miniconda.html |
 
+###Requirement:### The Fermitools require **Python2.7**.  Ensure you have installed the correct Anaconda/Miniconda python distribution before proceeding.
+
+
 
