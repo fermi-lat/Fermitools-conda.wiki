@@ -12,6 +12,6 @@ Otherwise, you can (hopefully) find what you are looking for via one of the page
 * [Installation Instructions](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide)
 * [The Fermitools and Conda](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/The-Fermitools-and-Conda) 
 * [Analysis Thread Walkthroughs](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/)
-* [For Developers]()
+* [For Developers](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Contributing-to-the-Fermitools)
 * [For Testers](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Testing-the-Fermitools)
 * [Troubleshooting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Troubleshooting)
