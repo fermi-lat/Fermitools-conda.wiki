@@ -20,6 +20,14 @@ or <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
 
+### Updating Existing Installation ### 
+
+To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
+
+`conda update -c conda-forge -c fermi_dev_externals fermitools`
+
+This will grab and install the most recent compatible version of Fermitools from the fermi_dev_externals release channel.
+
 The current version of the Fermitools is:  **0.1.3** 
 
 ## FSSC Testing Scripts ##
