@@ -2,6 +2,8 @@
 
 Thank you for contributing to the Fermitools project and making Fermi data analysis even better!  This page is meant to assist developers who wish to work on or test the Fermitools package **as a whole**.  If you wish to contribute code to individual repositories you can do so using standard git methodology. 
 
+**Note:**  This page is meant to act as a quick development environment setup guide.  For best practices and procedures with regards to Fermitools development it is **HIGHLY RECOMMENDED** that you read the documentation located here: [Fermi Developer Documentation](https://fermi-lat.github.io/doc/workflow.html)
+
 ## Repoman ##
 
 In order to checkout the multiple repositories which make up the Fermitools you must use the repoman tool set up by Brian Van Klaveran.  Repoman is a tool which checks out container packages (such as ScienceTools or GlastRelease) along with their related dependencies.  To get repoman, one need only to install the Fermi version of it via pip:
