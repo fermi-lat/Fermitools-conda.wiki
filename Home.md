@@ -15,3 +15,4 @@ Otherwise, you can (hopefully) find what you are looking for via one of the page
 * [For Developers](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Contributing-to-the-Fermitools)
 * [For Testers](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Testing-the-Fermitools)
 * [Troubleshooting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Troubleshooting)
+* [Release Notes](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Release-Notes)
