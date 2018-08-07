@@ -4,7 +4,7 @@ The Fermitools and associated data files are distributed via precompiled package
 
 ## System Requirements ##
 
-* OS: MacOS or Linux (Currently the FSSC supports MacOS Sierra/High Sierra, Ubuntu XX.XX, Fedora XX.XX and Scientific Linux XX
+* OS: MacOS or Linux
 * Anaconda Python 2.7 version 4.4.0 or above (Full Anaconda Python distribution can be obtained [here](https://www.anaconda.com/download) or the lightweight MiniConda distribution can be obtained [here](https://conda.io/miniconda.html))
 
 ***
