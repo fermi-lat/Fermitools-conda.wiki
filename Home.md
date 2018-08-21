@@ -6,7 +6,7 @@ The purpose of this wiki is to detail the structure and use of the new Fermitool
 
 Otherwise, you can (hopefully) find what you are looking for via one of the pages below.  If you feel something is missing from this Wiki please let a project maintainer know.
 
-## Table of Contents ##
+## Relevant Links ##
 
 * [Fermitools Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide)
 * [Installation Instructions](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Installation-Instructions)
