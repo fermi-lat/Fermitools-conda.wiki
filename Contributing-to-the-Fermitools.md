@@ -2,7 +2,7 @@
 
 Thank you for contributing to the Fermitools project and making Fermi data analysis even better!  This page is meant to assist developers who wish to work on or test the Fermitools package **as a whole**.  If you wish to contribute code to individual repositories you can do so using standard git methodology. 
 
-**Note:**  This page is meant to act as a quick development environment setup guide.  For best practices and procedures with regards to Fermitools development it is **HIGHLY RECOMMENDED** that you read the documentation located here: [Fermi Developer Documentation](https://fermi-lat.github.io/doc/workflow.html)
+**Note:**  This page is meant to act as a quick development environment setup guide.  For best practices and procedures with regards to Fermitools development it is **HIGHLY RECOMMENDED** that you read the [Fermi Developer Documentation](https://fermi-lat.github.io/doc/workflow.html).
 
 ## Repoman ##
 
@@ -10,11 +10,11 @@ In order to checkout the multiple repositories which make up the Fermitools you 
 
 `pip install fermi-repoman`
 
-It is recommended that you have SSH keys set up for use with your Github account.  For instructions on how to do that see the Github documentation here:  [https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
+It is recommended that you have SSH keys set up for use with your Github account.  For instructions on how to do that see the Github documentation on [adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
 If you prefer to use https protocol you will need to specify the remote base you wish repoman to use by either setting the `REMOTE_BASE` environment variable or providing repoman the flag `--remote-base` followed by the location of the fermi-lat github organization (i.e. `--remote-base https://github.com/fermi-lat`).
 
-Repoman has a number of flags which can be passed to it to customize its operation.  For the sake of brevity this document will only cover what you need to know to check out the Fermitools, however, if you would like to know more about repoman's operation you can reference the official documentation located here: https://fermi-lat.github.io/repoman/ 
+Repoman has a number of flags which can be passed to it to customize its operation.  For the sake of brevity this document will only cover what you need to know to check out the Fermitools, however, if you would like to know more about repoman's operation you can reference the [official repoman documentation](https://fermi-lat.github.io/repoman/).
 
 To check out the most recent master branches of all of the Fermitools packages use the following command:
 
@@ -38,7 +38,7 @@ To build the Fermitools with Conda Build you must first clone the ScienceTools-c
 
 `https://github.com/fermi-lat/ScienceTools-conda-recipe`
 
-This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda build's documentation located here: [https://conda.io/docs/user-guide/tasks/build-packages/index.html](https://conda.io/docs/user-guide/tasks/build-packages/index.html)
+This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda's documentation on [building packages](https://conda.io/docs/user-guide/tasks/build-packages/index.html).
 
 ## ScienceTools-conda-recipe Contents ##
 
