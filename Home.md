@@ -12,5 +12,4 @@ The purpose of this wiki is to detail the structure and use of the new Fermitool
 * [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting)
 * [Release Notes](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Release-Notes)
 
-
-Otherwise, you can (hopefully) find what you are looking for via one of the pages below.  If you feel something is missing from this Wiki please let a project maintainer know.
+If you feel something is missing from this Wiki please let a project maintainer know.
