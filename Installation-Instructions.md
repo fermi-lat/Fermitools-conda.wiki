@@ -10,11 +10,7 @@ In order to obtain the Fermitools you must first install and set up the Anaconda
 
 ## Setting up Conda ##
 
-In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: Anaconda and Miniconda.  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  The installers for these distributions can be found via the URLs below: 
-
-| **Anaconda** | **Miniconda** |
-|--------------|---------------|
-|https://www.anaconda.com/download | https://conda.io/miniconda.html |
+In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: [Anaconda](https://www.anaconda.com/download) and [Miniconda](https://conda.io/miniconda.html).  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  
 
 **Requirement:** The Fermitools require **Python2.7**.  Ensure you have installed the correct Anaconda/Miniconda python distribution before proceeding.
 
@@ -48,9 +44,7 @@ This command will activate the `fermi` environment in your shell with the Fermit
 |--------------|---------------|
 | source deactivate fermi | conda deactivate fermi |
 
-NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information on Conda environments please read the documentation located here: 
-
-[https://conda.io/docs/user-guide/tasks/manage-environments.html](https://conda.io/docs/user-guide/tasks/manage-environments.html)
+NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
 ## Obtaining a specific version ##
 
