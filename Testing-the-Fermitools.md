@@ -51,8 +51,3 @@ The AGN thread tests take quite a while to run, so please be patient.
 
 The ST-unit-test script also tests the import of a number of python modules, a few of which are external to the Fermitools (namely pyds9).  You will see import failures of these if you don't have them installed before running the script.  They can be obtained via `pip`.
 
-## Analysis Threads ##
-
-If you do not know which FSSC [Analysis thread](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) you should be testing, please contact your Fermitools Testing Coordinator.
-
-
