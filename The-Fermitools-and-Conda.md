@@ -8,7 +8,7 @@ While this was a functional solution for a long time, it required that the Scien
 
 A number of options were considered and Conda was chosen due to the fact that 
 * Python is increasingly used within and in conjunction with the ScienceTools in analyses
-* Anaconda Python had many of the ScienceTools' required python modules included with the vanilla installation
+* [Anaconda Python](https://anaconda.org/anaconda/python) had many of the ScienceTools' required python modules included with the vanilla installation
 * Users were increasingly choosing Anaconda Python as their base python installation
 * Anaconda Cloud channels could be used to manage the installation of the ScienceTools dependencies
 
