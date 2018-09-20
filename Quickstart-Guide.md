@@ -32,7 +32,7 @@ The first command will create a conda environment named `fermi` and install the 
 
 ### Updating the Fermitools ###
 
-If you already have an existing installation of the Fermitools on your machine, you can update by activating the conda environment the tools are installed in and running the conda update command.
+If you already have an existing installation of the Fermitools on your machine, you can update by activating the conda environment (usually named fermi) the tools are installed in and running the conda update command.
 
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
