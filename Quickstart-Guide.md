@@ -37,6 +37,8 @@ If you already have an existing installation of the Fermitools on your machine, 
 `source activate <environment_name>`
 `conda update -c conda-forge -c fermi_dev_externals fermitools`
 
+***
+
 ### ModelEditor ###
 
 The XML model editor GUI (called by the ModelEditor command) is dependent on the package pyDS9.  Unfortunately, at this time this package is not available in the `conda-forge` anaconda cloud channel.  In order to use this package you will need to install pyDS9 via `pip`, i.e. `pip install pyds9`.  Once the installation is complete, ModelEditor should start without a problem.
