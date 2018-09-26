@@ -1,4 +1,3 @@
-# Where to report errors #
 
 General questions and problems encountered when using the ScienceTools should generally be reported via email to the Fermi Help Desk at <fermihelp@milkyway.gsfc.nasa.gov>.
 
