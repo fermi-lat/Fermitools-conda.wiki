@@ -15,4 +15,7 @@ When reporting errors, please include the following information:
 * **Error text**
 * **What you were attempting to do when the error occurred**
 
+
+***
+
 For those brave enough to dive into the code, you can report technical issues via the git issue tracker associated with the problem tool's Fermi-LAT git repository (e.g., [Likelihood](https://github.com/fermi-lat/Likelihood) for problems with gtlike).
