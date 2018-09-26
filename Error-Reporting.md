@@ -4,8 +4,9 @@ General questions and problems encountered when using the ScienceTools should ge
 
 When reporting errors, please include the following information:
 * Fermitools version
-** You can look this up using the `conda list` command: `conda list | grep -i fermitools`
+  * You can look this up using the `conda list` command: `conda list | grep -i fermitools`
 * Operating System
+  * Please send the output of the command `uname -a`
 * Error text
 * What you were attempting to do when the error occurred
 
