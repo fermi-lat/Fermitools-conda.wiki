@@ -9,7 +9,7 @@ Please check below for solutions to common problems and known bugs. If you still
 * If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via pip.  For instructions on how to do this see the [ModelEditor](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide#modeleditor) section of the Quickstart Guide page.
 
 ### GTBurst
-* If gtburst is throwing the error `OSError: [Errno 2] No such file or directory: '~/.gtburst/gtburstGUI.conf'`: Check the `~/.gtburst` directory for a file named `gtburstGUI.conf.db`.  Copying this file to `~/.gtburst/gtburstGUI.conf` seems to 
+* If gtburst is throwing the error `OSError: [Errno 2] No such file or directory: '~/.gtburst/gtburstGUI.conf'`: Check the `~/.gtburst` directory for a file named `gtburstGUI.conf.db`.  Copying this file to `~/.gtburst/gtburstGUI.conf` seems to fix the issue
 * If the gtburst GUI doesn't launch sometimes you need to manually perform an update.  Do the following in python:
   ```
      >>> from GtBurst import updater
