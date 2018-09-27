@@ -1,4 +1,4 @@
-### Fermitools v11r06p03 ###
+### Fermitools v11r07p01 ###
 ***
 * Name change: The Fermi Science Support Center has opted to rename the version of the Fermi
 ScienceTools that is released via the Conda package management system 'Fermitools'.  This
