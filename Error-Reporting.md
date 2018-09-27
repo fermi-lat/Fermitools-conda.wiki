@@ -1,5 +1,9 @@
 
-General questions and problems encountered when using the ScienceTools should generally be reported via email to the Fermi Help Desk at <fermihelp@milkyway.gsfc.nasa.gov>.
+
+
+General questions and problems encountered when using one of the FermiTools packages should be reported in that tool's GitHub 'Issues' page. 
+
+Users who are unsure of where a particular issue should be reported can contact the Fermi Help Desk via email <fermihelp@milkyway.gsfc.nasa.gov>.
 
 When reporting errors, please include the following information:
 
@@ -16,5 +20,3 @@ When reporting errors, please include the following information:
 
 
 ***
-
-For those brave enough to dive into the code, you can report technical issues via the git issue tracker associated with the problem tool's Fermi-LAT git repository (e.g., [Likelihood](https://github.com/fermi-lat/Likelihood) for problems with gtlike).
