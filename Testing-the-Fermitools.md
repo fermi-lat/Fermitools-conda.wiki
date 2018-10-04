@@ -28,7 +28,7 @@ To update an existing Fermitools installation simply activate the environment th
 
 This will grab and install the most recent compatible version of Fermitools from the fermi_dev_externals release channel.
 
-The current version of the Fermitools is:  **0.2.5** 
+The current version of the Fermitools is:  **0.2.7** 
 
 ## FSSC Testing Scripts ##
 
