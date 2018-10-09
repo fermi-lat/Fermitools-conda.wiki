@@ -20,3 +20,9 @@ When reporting errors, please include the following information:
 
 
 ***
+
+# Links to Error Reporting Pages
+
+| **Tool** | **Page** |
+|--------------|---------------|
+| General Fermitools Issues | https://github.com/fermi-lat/ScienceTools-conda-recipe/issues |
