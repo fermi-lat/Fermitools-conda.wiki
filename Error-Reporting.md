@@ -3,7 +3,7 @@
 
 General questions and problems encountered when using one of the FermiTools packages should be reported in that tool's GitHub 'Issues' page. 
 
-Users who are unsure of where a particular issue should be reported can contact the Fermi Help Desk via email <fermihelp@milkyway.gsfc.nasa.gov>.
+Users who are encountering analysis issues or are unsure of where a particular issue should be reported can contact the Fermi Help Desk via email <fermihelp@milkyway.gsfc.nasa.gov>.
 
 When reporting errors, please include the following information:
 
