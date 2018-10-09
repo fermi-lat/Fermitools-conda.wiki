@@ -21,7 +21,7 @@ When reporting errors, please include the following information:
 
 ***
 
-# Links to Error Reporting Pages
+### Links to Error Reporting Pages
 
 | **Tool** | **Page** |
 |--------------|---------------|
