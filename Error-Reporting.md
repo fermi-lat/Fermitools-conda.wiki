@@ -64,5 +64,3 @@ When reporting errors, please include the following information:
 | gtvcut | https://github.com/fermi-lat/dataSubselector/issues |
 | modeleditor | https://github.com/fermi-lat/modelEditor/issues | 
 | pypsf | https://github.com/fermi-lat/pointlike/issues |
-
-| gtpsearch | 
