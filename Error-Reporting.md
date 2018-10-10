@@ -44,4 +44,25 @@ When reporting errors, please include the following information:
 | gtlike | https://github.com/fermi-lat/Likelihood/issues |
 | gtltcube | https://github.com/fermi-lat/Likelihood/issues |
 | gtltcubesun | https://github.com/fermi-lat/SolarSystemTools/issues |
-| gtltsum | https://github.com/fermi-lat/Likelihood/issues 
+| gtltsum | https://github.com/fermi-lat/Likelihood/issues |
+| gtltsumsun | https://github.com/fermi-lat/SolarSystemTools/issues |
+| gtmktime | https://github.com/fermi-lat/dataSubselector/issues |
+| gtmodel | https://github.com/fermi-lat/Likelihood/issues |
+| gtobssim | https://github.com/fermi-lat/observationSim/issues |
+| gtophase | https://github.com/fermi-lat/pulsePhase/issues |
+| gtorbsim | https://github.com/fermi-lat/orbitSim/issues |
+| gtpphase | https://github.com/fermi-lat/pulsePhase/issues |
+| gtpsf | https://github.com/fermi-lat/Likelihood/issues |
+| gtpulsardb | https://github.com/fermi-lat/pulsarDb/issues |
+| gtrspgen | https://github.com/fermi-lat/rspgen/issues |
+| gtselect | https://github.com/fermi-lat/dataSubselector/issues |
+| gtsrcid | https://github.com/fermi-lat/sourceIdentify/issues |
+| gtsrcmaps | https://github.com/fermi-lat/Likelihood/issues |
+| gtsrcprob | https://github.com/fermi-lat/Likelihood/issues |
+| gtsuntemp | https://github.com/fermi-lat/SolarSystemTools/issues |
+| gttsmap | https://github.com/fermi-lat/Likelihood/issues | 
+| gtvcut | https://github.com/fermi-lat/dataSubselector/issues |
+| modeleditor | https://github.com/fermi-lat/modelEditor/issues | 
+| pypsf | https://github.com/fermi-lat/pointlike/issues |
+
+| gtpsearch | 
