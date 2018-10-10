@@ -27,3 +27,13 @@ When reporting errors, please include the following information:
 | **Tool** | **Page** |
 |--------------|---------------|
 | General Fermitools Issues | https://github.com/fermi-lat/Fermitools-conda/issues |
+| gtbary | https://github.com/fermi-lat/timeSystem/issues |
+| gtbin | https://github.com/fermi-lat/evtbin/issues |
+| gtbindef | https://github.com/fermi-lat/evtbin/issues |
+| gtbkg | https://github.com/fermi-lat/Likelihood/issues |
+| gtburst | https://github.com/fermi-lat/pyBurstAnalysisGUI/issues |
+| gtburstfit | https://github.com/fermi-lat/burstFit/issues |
+| gtdiffrsp | https://github.com/fermi-lat/Likelihood/issues |
+| gtephem | https://github.com/fermi-lat/pulsarDb/issues |
+| gtexpcube2 | https://github.com/fermi-lat/Likelihood/issues |
+| gtexphpsun | https://github.com/fermi-lat/SolarSystemTools/issues|
