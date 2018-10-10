@@ -9,8 +9,9 @@ When reporting errors, please include the following information:
 
 ***
 
-* **Fermitools version**
-  * You can look this up using the `conda list` command: `conda list | grep -i fermitools`
+* **Software Version**
+  * You can look this up using the `conda list` command: `conda list fermitools`
+  * Please include the version numbers for both `fermitools` and `fermitools-data`
 
 * **Operating System**
   * Please send the output of the command `uname -a`
