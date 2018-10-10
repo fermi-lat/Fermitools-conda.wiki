@@ -37,3 +37,11 @@ When reporting errors, please include the following information:
 | gtephem | https://github.com/fermi-lat/pulsarDb/issues |
 | gtexpcube2 | https://github.com/fermi-lat/Likelihood/issues |
 | gtexphpsun | https://github.com/fermi-lat/SolarSystemTools/issues|
+| gtexpmap | https://github.com/fermi-lat/Likelihood/issues |
+| gtexposure | https://github.com/fermi-lat/pyExposure/issues |
+| gtfindsrc | https://github.com/fermi-lat/Likelihood/issues |
+| gtirfs | https://github.com/fermi-lat/irfs/issues | 
+| gtlike | https://github.com/fermi-lat/Likelihood/issues |
+| gtltcube | https://github.com/fermi-lat/Likelihood/issues |
+| gtltcubesun | https://github.com/fermi-lat/SolarSystemTools/issues |
+| gtltsum | https://github.com/fermi-lat/Likelihood/issues 
