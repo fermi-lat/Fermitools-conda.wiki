@@ -21,7 +21,7 @@ Where `</path/to/conda>` is replaced with the path to your installation of anaco
 
 Once you have downloaded and installed Anaconda, use the following two commands to download and setup your Fermitools environment:
 
-`conda create -n fermi -c conda-forge -c fermi_dev_externals fermitools` <br/>
+`conda create -n fermi -c conda-forge -c fermi fermitools` <br/>
 `source activate fermi` (csh/tcsh users use `conda activate fermi`)
 
 The first command will create a conda environment named `fermi` and install the Fermitools and the Fermitool's dependencies (including Fermitools-data) into the `fermi` environment.  The second command activates the environment and runs the necessary activation scripts for the Fermitools.  You will be dropped into the `fermi` conda environment with the Fermitools setup and ready to go!
@@ -38,7 +38,7 @@ If you already have an existing installation of the Fermitools on your machine, 
 |--------------|---------------|
 | `source activate <environment_name>` | `conda activate <environment_name>` |
 
-`conda update -c conda-forge -c fermi_dev_externals fermitools`
+`conda update -c conda-forge -c fermi fermitools`
 
 ***
 
