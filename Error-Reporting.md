@@ -26,4 +26,4 @@ When reporting errors, please include the following information:
 
 | **Tool** | **Page** |
 |--------------|---------------|
-| General Fermitools Issues | https://github.com/fermi-lat/ScienceTools-conda-recipe/issues |
+| General Fermitools Issues | https://github.com/fermi-lat/Fermitools-conda/issues |
