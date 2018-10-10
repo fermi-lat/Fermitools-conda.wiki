@@ -34,9 +34,9 @@ To obtain conda build, simply install it via `conda install`.  It is recommended
 
 # Building Fermitools with Conda Build #
 
-To build the Fermitools with Conda Build you must first clone the ScienceTools-conda-recipe git repository located here:
+To build the Fermitools with Conda Build you must first clone the Fermitools-conda git repository located here:
 
-`https://github.com/fermi-lat/ScienceTools-conda-recipe`
+`https://github.com/fermi-lat/Fermitools-conda`
 
 This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda's documentation on [building packages](https://conda.io/docs/user-guide/tasks/build-packages/index.html).
 
