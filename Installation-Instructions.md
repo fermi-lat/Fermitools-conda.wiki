@@ -1,4 +1,4 @@
-The current version of the Fermitools is:  **0.2.7** 
+The current version of the Fermitools is:  **1.0.0** 
 
 # Introduction #
 
@@ -28,9 +28,9 @@ Where `</path/to/conda>` is replaced with the path to the top level directory of
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
-`conda create -n fermi -c conda-forge -c fermi_dev_externals fermitools`
+`conda create -n fermi -c conda-forge -c fermi fermitools`
 
-This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi_dev_externals` are the names of the channels that host the software.  
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.  
 
 Once this process is complete, use the following command to activate the environment:
 
@@ -50,17 +50,17 @@ NOTE: If you install any extra software into the `fermi` environment via `conda 
 
 If you need to install a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
 
-`conda create -n fermi -c conda-forge -c fermi_dev_externals fermitools=<VERSION>` <br/>
+`conda create -n fermi -c conda-forge -c fermi fermitools=<VERSION>` <br/>
 or <br/>
-`conda install -c conda-forge -c fermi_dev_externals fermitools=<VERSION>` <br/>
+`conda install -c conda-forge -c fermi fermitools=<VERSION>` <br/>
 
-Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi_dev_externals Anaconda Cloud channel. 
+Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
 ## Updating Existing Installation ##
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
 
-`conda update -c conda-forge -c fermi_dev_externals fermitools`
+`conda update -c conda-forge -c fermi fermitools`
 
-This will grab and install the most recent compatible version of Fermitools from the fermi_dev_externals release channel.
+This will grab and install the most recent compatible version of Fermitools from the fermi release channel.
 
