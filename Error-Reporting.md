@@ -1,7 +1,5 @@
 
-
-
-General questions and problems encountered when using one of the FermiTools packages should be reported in that tool's GitHub 'Issues' page. 
+General questions and problems encountered when using one of the FermiTools packages should be reported in that tool's GitHub 'Issues' page.  See below. 
 
 Users who are encountering analysis issues or are unsure of where a particular issue should be reported can contact the Fermi Help Desk via email <fermihelp@milkyway.gsfc.nasa.gov>.
 
@@ -28,17 +26,22 @@ When reporting errors, please include the following information:
 |--------------|---------------|
 | [Fermitools-conda](https://github.com/fermi-lat/Fermitools-conda/issues ) | General Fermitools Issues |
 | [Likelihood](https://github.com/fermi-lat/Likelihood/issues) | gtbkg gtdiffrsp gtexpcube2 gtexpmap gtfindsrc gtlike gtltcube gtltsum gtmodel gtpsf gtsrcmaps gtsrcprob gttsmap |
+| [SolarSystemTools](https://github.com/fermi-lat/SolarSystemTools/issues) | gtexphpsun gtltcubesun gtltsumsun gtsuntemp|
+|[timeSystem](https://github.com/fermi-lat/timeSystem/issues)|gtbary|
+|[]()||
+|[]()||
+|[]()||
+|[]()||
+|[]()||
+
 | gtbary | https://github.com/fermi-lat/timeSystem/issues |
 | gtbin | https://github.com/fermi-lat/evtbin/issues |
 | gtbindef | https://github.com/fermi-lat/evtbin/issues |
 | gtburst | https://github.com/fermi-lat/pyBurstAnalysisGUI/issues |
 | gtburstfit | https://github.com/fermi-lat/burstFit/issues |
 | gtephem | https://github.com/fermi-lat/pulsarDb/issues |
-| gtexphpsun | https://github.com/fermi-lat/SolarSystemTools/issues|
 | gtexposure | https://github.com/fermi-lat/pyExposure/issues |
 | gtirfs | https://github.com/fermi-lat/irfs/issues | 
-| gtltcubesun | https://github.com/fermi-lat/SolarSystemTools/issues |
-| gtltsumsun | https://github.com/fermi-lat/SolarSystemTools/issues |
 | gtmktime | https://github.com/fermi-lat/dataSubselector/issues |
 | gtobssim | https://github.com/fermi-lat/observationSim/issues |
 | gtophase | https://github.com/fermi-lat/pulsePhase/issues |
@@ -48,7 +51,6 @@ When reporting errors, please include the following information:
 | gtrspgen | https://github.com/fermi-lat/rspgen/issues |
 | gtselect | https://github.com/fermi-lat/dataSubselector/issues |
 | gtsrcid | https://github.com/fermi-lat/sourceIdentify/issues |
-| gtsuntemp | https://github.com/fermi-lat/SolarSystemTools/issues |
 | gtvcut | https://github.com/fermi-lat/dataSubselector/issues |
 | modeleditor | https://github.com/fermi-lat/modelEditor/issues | 
 | pypsf | https://github.com/fermi-lat/pointlike/issues |
