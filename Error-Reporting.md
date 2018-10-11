@@ -28,15 +28,7 @@ When reporting errors, please include the following information:
 | [Likelihood](https://github.com/fermi-lat/Likelihood/issues) | gtbkg gtdiffrsp gtexpcube2 gtexpmap gtfindsrc gtlike gtltcube gtltsum gtmodel gtpsf gtsrcmaps gtsrcprob gttsmap |
 | [SolarSystemTools](https://github.com/fermi-lat/SolarSystemTools/issues) | gtexphpsun gtltcubesun gtltsumsun gtsuntemp|
 |[timeSystem](https://github.com/fermi-lat/timeSystem/issues)|gtbary|
-|[]()||
-|[]()||
-|[]()||
-|[]()||
-|[]()||
-
-| gtbary | https://github.com/fermi-lat/timeSystem/issues |
-| gtbin | https://github.com/fermi-lat/evtbin/issues |
-| gtbindef | https://github.com/fermi-lat/evtbin/issues |
+|[evtbin](https://github.com/fermi-lat/evtbin/issues)|gtbin gtbindef|
 | gtburst | https://github.com/fermi-lat/pyBurstAnalysisGUI/issues |
 | gtburstfit | https://github.com/fermi-lat/burstFit/issues |
 | gtephem | https://github.com/fermi-lat/pulsarDb/issues |
