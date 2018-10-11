@@ -29,20 +29,17 @@ When reporting errors, please include the following information:
 | [SolarSystemTools](https://github.com/fermi-lat/SolarSystemTools/issues) | gtexphpsun gtltcubesun gtltsumsun gtsuntemp|
 |[timeSystem](https://github.com/fermi-lat/timeSystem/issues)|gtbary|
 |[evtbin](https://github.com/fermi-lat/evtbin/issues)|gtbin gtbindef|
-| gtburst | https://github.com/fermi-lat/pyBurstAnalysisGUI/issues |
-| gtburstfit | https://github.com/fermi-lat/burstFit/issues |
-| gtephem | https://github.com/fermi-lat/pulsarDb/issues |
-| gtexposure | https://github.com/fermi-lat/pyExposure/issues |
-| gtirfs | https://github.com/fermi-lat/irfs/issues | 
-| gtmktime | https://github.com/fermi-lat/dataSubselector/issues |
-| gtobssim | https://github.com/fermi-lat/observationSim/issues |
-| gtophase | https://github.com/fermi-lat/pulsePhase/issues |
-| gtorbsim | https://github.com/fermi-lat/orbitSim/issues |
-| gtpphase | https://github.com/fermi-lat/pulsePhase/issues |
-| gtpulsardb | https://github.com/fermi-lat/pulsarDb/issues |
-| gtrspgen | https://github.com/fermi-lat/rspgen/issues |
-| gtselect | https://github.com/fermi-lat/dataSubselector/issues |
-| gtsrcid | https://github.com/fermi-lat/sourceIdentify/issues |
-| gtvcut | https://github.com/fermi-lat/dataSubselector/issues |
-| modeleditor | https://github.com/fermi-lat/modelEditor/issues | 
-| pypsf | https://github.com/fermi-lat/pointlike/issues |
+|[pyBurstAnalysisGUI](https://github.com/fermi-lat/pyBurstAnalysisGUI/issues)|gtburst|
+|[burstFit](https://github.com/fermi-lat/burstFit/issues)|gtburstfit|
+|[pulsarDb](https://github.com/fermi-lat/pulsarDb/issues)|gtephem |
+|[pyExposure](https://github.com/fermi-lat/pyExposure/issues)|gtexposure|
+|[irfs](https://github.com/fermi-lat/irfs/issues)|gtirfs|
+|[dataSubselector](https://github.com/fermi-lat/dataSubselector/issues)|gtmktime gtselect gtvcut|
+|[observationSim](https://github.com/fermi-lat/observationSim/issues)|gtobssim|
+|[pulsePhase](https://github.com/fermi-lat/pulsePhase/issues)|gtophase|
+|[pulsarDb](https://github.com/fermi-lat/pulsarDb/issues)|gtophase|
+|[rspgen](https://github.com/fermi-lat/rspgen/issues)|gtrspgen|
+|[orbitSim](https://github.com/fermi-lat/orbitSim/issues)|gtorbsim|
+|[sourceIdentify](https://github.com/fermi-lat/sourceIdentify/issues)|gtsrcid|
+|[modelEditor](https://github.com/fermi-lat/modelEditor/issues)|modeleditor|
+|[pointlike](https://github.com/fermi-lat/pointlike/issues)|pypsf|
