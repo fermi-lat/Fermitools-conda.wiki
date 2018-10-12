@@ -21,5 +21,5 @@ If you are attempting to run an external program while the conda environment is 
 
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
-| export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH | setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH |
+| `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH` | `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH` |
 
