@@ -62,5 +62,9 @@ To update an existing Fermitools installation simply activate the environment th
 
 `conda update -c conda-forge -c fermi fermitools`
 
-This will grab and install the most recent compatible version of Fermitools from the fermi release channel.
+This will grab and install the most recent compatible version of Fermitools from the fermi release channel.  After updating re-activate the conda environment to ensure that any changes to the activation script are properly sourced.
+
+| **Bash Shell** | **Csh/Tcsh** |
+|--------------|---------------|
+| source activate fermi | conda activate fermi |
 
