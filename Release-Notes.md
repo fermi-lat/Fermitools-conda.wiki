@@ -1,4 +1,4 @@
-### Fermitools 1.0.0 ###
+### Fermitools 1.0.1 ###
 ***
 * Name change: The Fermi Science Support Center has opted to rename the version of the Fermi
 ScienceTools that is released via the Conda package management system 'Fermitools'.  This
