@@ -23,3 +23,6 @@ If you are attempting to run an external program while the conda environment is 
 |--------------|---------------|
 | `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH` | `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH` |
 
+### `cat: EOF: No such file or directory` when activating the tools in csh/tcsh environments
+
+This is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
