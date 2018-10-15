@@ -15,7 +15,10 @@ Please check below for solutions to common problems and known bugs. If you still
      >>> from GtBurst import updater
      >>> updater.update()
   ```
-### External program cannot load shared library
+
+### Other Messages or Errors
+
+#### External program cannot load shared library
 
 If you are attempting to run an external program while the conda environment is activated and you are seeing a 'Cannot load shared library' error, prepend the location of the environment's libraries to the from of your `$LD_LIBRARY_PATH`:
 
@@ -23,6 +26,6 @@ If you are attempting to run an external program while the conda environment is 
 |--------------|---------------|
 | `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH` | `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH` |
 
-### `cat: EOF: No such file or directory` error when activating the tools in csh/tcsh environments
+#### cat EOF message
 
-This is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
+The message `cat: EOF: No such file or directory` when activating the tools in csh/tcsh environments is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
