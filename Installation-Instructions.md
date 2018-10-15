@@ -1,4 +1,4 @@
-The current version of the Fermitools is:  **1.0.0** 
+The current version of the Fermitools is:  **1.0.1** 
 
 # Introduction #
 
