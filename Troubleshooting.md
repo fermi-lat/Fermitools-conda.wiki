@@ -22,9 +22,10 @@ Please check below for solutions to common problems and known bugs. If you still
 
 If you are attempting to run an external program while the conda environment is activated and you are seeing a 'Cannot load shared library' error, prepend the location of the environment's libraries to the from of your `$LD_LIBRARY_PATH`:
 
-| **Bash Shell** | **Csh/Tcsh** |
+|Shell|Command|
 |--------------|---------------|
-| `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH` | `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH` |
+|bash|export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH|
+|(t)csh|setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH|
 
 #### cat EOF message
 
