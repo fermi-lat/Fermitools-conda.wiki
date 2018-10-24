@@ -49,6 +49,12 @@ If you already have an existing installation of the Fermitools on your machine, 
 
 `conda update -c conda-forge -c fermi fermitools`
 
+### Updating Fermitools-data
+
+The IRFs and Isotropic templates are stored in the fermitools-data package. If you need to update those then run the following command with your fermi environment activated:
+
+`conda update -c conda-forge -c fermi fermitools-data`
+
 ***
 
 ### ModelEditor ###
