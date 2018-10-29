@@ -1,4 +1,5 @@
-The current version of the Fermitools is:  **1.0.1** 
+The current version of the Fermitools is:  **1.0.0** 
+Release Date: **10/15/18**
 
 # Introduction #
 
@@ -11,8 +12,6 @@ In order to obtain the Fermitools you must first install and set up the Anaconda
 ## Setting up Conda ##
 
 In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: [Anaconda](https://www.anaconda.com/download) and [Miniconda](https://conda.io/miniconda.html).  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  
-
-**Requirement:** The Fermitools require **Python2.7**.  Ensure you have installed the correct Anaconda/Miniconda python distribution before proceeding.
 
 Launch the downloaded installer and follow the instructions to install Anaconda on your system. 
 
