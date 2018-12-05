@@ -41,7 +41,7 @@ This command will activate the `fermi` environment in your shell with the Fermit
 
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
-| source deactivate fermi | conda deactivate fermi |
+| source deactivate | conda deactivate |
 
 NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
