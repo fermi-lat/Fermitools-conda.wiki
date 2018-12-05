@@ -31,6 +31,6 @@ If you are attempting to run an external program while the conda environment is 
 
 The message `cat: EOF: No such file or directory` when activating the tools in csh/tcsh environments is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
 
-### "WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)"
+#### WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)
 
 This occurs due to the fact that astropy carries a different version of CFITSIO than the version the FSSC builds the conda binaries against.  This should not cause any issues with analysis.
