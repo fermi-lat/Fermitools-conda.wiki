@@ -3,6 +3,8 @@ Specific questions and problems encountered when using one of the FermiTools pac
 
 Users who are encountering analysis issues or are unsure of where a particular issue should be reported can contact the Fermi Help Desk via email <fermihelp@milkyway.gsfc.nasa.gov>.
 
+Before reporting an error, check the [Troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting) guide and [User Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/User-Notes) to see if a solution already exists or has been addressed.
+
 When reporting errors, please include the following information:
 
 ***
