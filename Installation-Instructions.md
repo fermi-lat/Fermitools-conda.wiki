@@ -15,13 +15,13 @@ In order to obtain the Fermitools the Anaconda distribution of python first need
 
 Launch the downloaded installer and follow the instructions to install Anaconda on your system. 
 
-### C Shell/TC Shell Users ###
+### csh/tcsh ###
 
-After installation C Shell and TC Shell users must append the following to their ~/.cshrc or ~/.tcshrc file:
+After installation csh and tcsh users must append the following to their ~/.cshrc or ~/.tcshrc file:
 
 `source </path/to/conda>/etc/profile.d/conda.csh`
 
-Where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in C Shell/TC Shell.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
+Where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in (t)csh.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
 
 ## Installing the Fermitools ##
 
@@ -33,15 +33,11 @@ This command will create a conda environment named fermi and will download/insta
 
 Once this process is complete, use the following command to activate the environment:
 
-| **Bash Shell** | **Csh/Tcsh** |
-|--------------|---------------|
-| conda activate fermi | conda activate fermi |
+`conda activate fermi `
 
 This command will activate the `fermi` environment in your shell with the Fermitools setup and ready to go.  To exit the `fermi` environment use the following command:
 
-| **Bash Shell** | **Csh/Tcsh** |
-|--------------|---------------|
-| conda deactivate | conda deactivate |
+`conda deactivate`
 
 NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
@@ -63,7 +59,6 @@ To update an existing Fermitools installation simply activate the environment th
 
 This will grab and install the most recent compatible version of Fermitools from the fermi release channel.  After updating re-activate the conda environment to ensure that any changes to the activation script are properly sourced.
 
-| **Bash Shell** | **Csh/Tcsh** |
-|--------------|---------------|
-| source activate fermi | conda activate fermi |
+`conda activate fermi`
+
 
