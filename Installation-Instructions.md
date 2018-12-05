@@ -35,13 +35,13 @@ Once this process is complete, use the following command to activate the environ
 
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
-| source activate fermi | conda activate fermi |
+| conda activate fermi | conda activate fermi |
 
 This command will activate the `fermi` environment in your shell with the Fermitools setup and ready to go.  To exit the `fermi` environment use the following command:
 
 | **Bash Shell** | **Csh/Tcsh** |
 |--------------|---------------|
-| source deactivate | conda deactivate |
+| conda deactivate | conda deactivate |
 
 NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
