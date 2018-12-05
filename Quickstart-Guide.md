@@ -20,17 +20,17 @@ This command will create a conda environment named `fermi` and install the Fermi
 
 To enable the Fermitools run:
 
-`source activate fermi` (csh/tcsh users use `conda activate fermi`)
+`conda activate fermi`
 
-The second command activates the environment and runs the necessary activation scripts for the Fermitools. You will be dropped into the `fermi` conda environment with the Fermitools setup and ready to go!
+This command activates the environment and runs the necessary activation scripts for the Fermitools. You will be dropped into the `fermi` conda environment with the Fermitools setup and ready to go!
 
-###### Addendum for csh/tcsh Users
+#### Addendum for csh/tcsh
 
 If you are using the Fermitools within csh or tcsh you need to take an extra step to set up your conda environment.  At the bottom of your ~/.cshrc or ~/.tcshrc file append the following command on a new line:
 
 `source </path/to/conda>/etc/profile.d/conda.csh`
 
-Where `</path/to/conda>` is replaced with the path to your installation of anaconda2 or miniconda (for example `/foo/bar/anaconda2/` or `/foo/bar/miniconda2/`).  You will need to re-source your .cshrc or .tcshrc file to make sure that the change takes effect in your current shell
+Where `</path/to/conda>` is replaced with the path to your installation of anaconda2 or miniconda (for example `/foo/bar/anaconda2/` or `/foo/bar/miniconda2/`).  You will need to re-source your .cshrc or .tcshrc file to make sure that the change takes effect in your current shell.
 
 ***
 
@@ -42,16 +42,15 @@ Where `</path/to/conda>` is replaced with the path to your installation of anaco
 
 If you already have an existing installation of the Fermitools on your machine, you can update by activating the conda environment (usually named fermi) the tools are installed in and running the conda update command.
 
-| **Shell** | **Command** |
-|--------------|---------------|
-| Bash | `source activate <environment_name>` |
-| Csh/Tcsh | `conda activate <environment_name>` |
-
 `conda update -c conda-forge -c fermi fermitools`
+
+This will grab and install the most recent compatible version of Fermitools from the fermi release channel. After updating re-activate the conda environment to ensure that any changes to the activation script are properly sourced.
+
+`conda activate fermi`
 
 ### Updating Fermitools-data
 
-The IRFs and Isotropic templates are stored in the fermitools-data package. If you need to update those then run the following command with your fermi environment activated:
+The IRFs and isotropic templates are stored in the fermitools-data package. If you need to update those then run the following command with your fermi environment activated:
 
 `conda update -c conda-forge -c fermi fermitools-data`
 
