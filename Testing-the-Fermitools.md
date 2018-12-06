@@ -25,10 +25,12 @@ Where \<VERSION\> is whatever version number you need to grab.  Note that in ord
 To install an alpha or beta version of the fermitools, use the following commands:
 
 **Alpha**: 
-`conda install -c conda-forge -c fermi/alpha -c fermi fermitools`
+`conda install -c conda-forge -c fermi/label/alpha -c fermi fermitools`
 
 **Beta**: 
-`conda install -c conda-forge -c fermi/beta -c fermi fermitools`
+`conda install -c conda-forge -c fermi/label/beta -c fermi fermitools`
+
+This *WILL* overwrite any previously installed version of the Fermitools.  To return to the release/main version simply reinstall it in the usual manner (`conda install -c conda-forge -c fermi fermitools`)
 
 ### Updating Existing Installation ### 
 
