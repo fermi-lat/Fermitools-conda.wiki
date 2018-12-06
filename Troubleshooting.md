@@ -34,3 +34,8 @@ The message `cat: EOF: No such file or directory` when activating the tools in c
 #### WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)
 
 This warning occurs due to the fact that astropy carries a different version of CFITSIO than the version the FSSC builds the conda binaries against.  This should not cause any issues with analysis.
+
+#### WARNING: You have LD_LIBRARY_PATH set. This might interfere with the correct functioning of conda and the Fermi ST
+#### WARNING: You have PYTHONPATH set. This might interfere with the correct functioning of conda and the Fermi ST
+
+Having the PYTHONPATH or LD_LIBRARY_PATH set will likely not interfere with the tools.  If you encounter a problem with the tools after seeing this warning on setup, try rerunning the problem command with these variables unset.
