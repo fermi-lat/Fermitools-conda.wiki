@@ -20,18 +20,6 @@ or <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
-#### Obtaining an Alpha or Beta version ####
-
-To install an alpha or beta version of the fermitools, use the following commands:
-
-**Alpha**: 
-`conda install -c conda-forge -c fermi/label/alpha -c fermi fermitools`
-
-**Beta**: 
-`conda install -c conda-forge -c fermi/label/beta -c fermi fermitools`
-
-This *WILL* overwrite any previously installed version of the Fermitools.  To return to the release/main version simply reinstall it in the usual manner (`conda install -c conda-forge -c fermi fermitools`)
-
 ### Updating Existing Installation ### 
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
