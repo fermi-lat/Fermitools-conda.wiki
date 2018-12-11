@@ -1,6 +1,10 @@
 
 Please check below for solutions to common problems and known bugs. If you still can't find a solution, please see [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting).
 
+### Python Setup
+* Make sure that Anaconda or Miniconda Python is the python you are using (you can verify this via the `which python` command)/verify that your Anaconda or Miniconda installation is in your PATH.
+* In order to use Jupyter Notebooks you will need to install the `nb_conda` package via conda install, i.e. `conda install nb_conda`
+
 ### Activating Conda
 
 * Activation fails with an error like `:] Event not found."`  
@@ -11,11 +15,6 @@ We have found that custom command prompts that contain terms like `[!]` cause th
 Having the PYTHONPATH or LD_LIBRARY_PATH set will likely not interfere with the tools.  If you encounter a problem with the tools after seeing this warning on setup, try rerunning the problem command with these variables unset.
 * You receive the message `cat: EOF: No such file or directory`  
 This message can happen when activating the tools in csh/tcsh environments.  It is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
-
-
-### Python Setup
-* Make sure that Anaconda or Miniconda Python is the python you are using (you can verify this via the `which python` command)/verify that your Anaconda or Miniconda installation is in your PATH.
-* In order to use Jupyter Notebooks you will need to install the `nb_conda` package via conda install, i.e. `conda install nb_conda`
 
 ### ModelEditor
 * If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via pip.  For instructions on how to do this see the [ModelEditor](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide#modeleditor) section of the Quickstart Guide page.
