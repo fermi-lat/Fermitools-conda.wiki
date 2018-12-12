@@ -8,7 +8,7 @@ Please check below for solutions to common problems and known bugs. If you still
 ### Activating Conda
 
 * Activation fails with an error like `:] Event not found."`  
-We have found that custom command prompts that contain terms like `[!]` cause the activation to fail in the latest conda version (4.5).  Escaping the final bracket, e.g., `[!\]`, seems to fix the problem.  We have filed an error report with the conda developers.
+We have found that custom command prompts that contain terms like `[\!]` cause the activation to fail in the latest conda version (4.5).  Escaping the final bracket, e.g., `[\!\]`, seems to fix the problem.  We have filed an error report with the conda developers.
 * You receive a warning like:  
 ```WARNING: You have LD_LIBRARY_PATH set. This might interfere with the correct functioning of conda and the Fermi ST```
 ```WARNING: You have PYTHONPATH set. This might interfere with the correct functioning of conda and the Fermi ST```  
