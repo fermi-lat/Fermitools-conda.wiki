@@ -3,12 +3,12 @@ Please check below for solutions to common problems and known bugs. If you still
 
 ### Python Setup
 * Make sure that Anaconda or Miniconda Python is the python you are using (you can verify this via the `which python` command)/verify that your Anaconda or Miniconda installation is in your PATH.
-* In order to use Jupyter Notebooks you will need to install the `nb_conda` package via conda install, i.e. `conda install nb_conda`
+* In order to use Jupyter Notebooks you will need to install the `nb_conda` package via conda install, i.e., `conda install nb_conda`
 
 ### Activating Conda
 
 * Activation fails with an error like `:] Event not found."`  
-We have found that custom command prompts that contain terms like `[\!]` cause the activation to fail in the latest conda version (4.5).  Escaping the final bracket, e.g., `[\!\]`, seems to fix the problem.  We have filed an error report with the conda developers.
+We have found that custom command prompts that contain terms like `[\!]` cause the activation to fail in the latest conda version (4.5), at least in csh.  Escaping the final bracket, e.g., `[\!\]`, seems to fix the problem.  We have filed an error report with the Conda developers.
 * You receive a warning like:  
 ```WARNING: You have LD_LIBRARY_PATH set. This might interfere with the correct functioning of conda and the Fermi ST```
 ```WARNING: You have PYTHONPATH set. This might interfere with the correct functioning of conda and the Fermi ST```  
@@ -33,12 +33,8 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 
 If you are attempting to run an external program while the conda environment is activated and you are seeing a 'Cannot load shared library' error, prepend the location of the environment's libraries to the from of your `$LD_LIBRARY_PATH`:
 
-|Shell|Command|
-|--------------|---------------|
-|bash|export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH|
-|(t)csh|setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH|
-
-
+bash: `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`   
+(t)csh: `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH`  
 
 #### WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)
 
