@@ -24,6 +24,9 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
     * Maybe iterate major version number to 2.0.0.
 
 # Long term changes
+
+These are ideas that should be done but may take a long time.  They could be worked on in parallel with the releases or scheduled for a specific future release. 
+
 * Increase build modularity
     * Separate packages so they can be built and tested without requiring rebuilding dependencies or unrelated packages.   
     * This would speed up our builds and unit tests.
@@ -35,8 +38,5 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
 * Turn [analysis threads](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) into Jupyter notebooks.  
   * Add to Jenkins pipeline as tests. 
   * Will provide additional layer of testing and automatically generate products that can be put on web version.
-
-# Other tasks
-* Get Jenkins pipeline working on Macs. 
-* Deal with unresolved JIRA issues.  Group them into logical blocks and assigns to releases.
-* Include gtorbsim improvements.
+* Improve/fix gtorbsim. 
+* Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
