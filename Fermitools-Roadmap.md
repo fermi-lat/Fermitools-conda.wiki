@@ -6,7 +6,7 @@ This is general plan for the future of the Fermitools.  It is currently just a r
 I imagine that the releases in the list below would happen somewhat quarterly.  There would likely be patch releases for bug fixes between the major items. 
 
 * 2018 Q3 Fermitools release 1.0.0
-    * Initial release
+    * Initial release.
     * Switch to Conda for distribution.
 * 2019 Q1 Patch release 
     * Fix problem with gtsrcmaps not working ([Likelihood #10](https://github.com/fermi-lat/Likelihood/issues/10)).
@@ -15,11 +15,8 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
     * Improve handling of energy dispersion (JIRA LK-141).
     * Added gtdrm to write energy dispersion matrix (JIRA LK-143).
     * Lower cftisio version number to remove warning that confuses users?
-    * other enhancements or bug fixes for this release?
-* 2019 Q3 Conda 5 changeover
-    * Change to use Conda 5.
-    * What will be required for this?
-* 2019 Q4 Python 3 transition 
+    * Add other TBD enhancements or bug fixes.
+* 2019 Q3 Python 3 transition 
     * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
     * Maybe iterate major version number to 2.0.0.
 
@@ -32,11 +29,12 @@ These are ideas that should be done but may take a long time.  They could be wor
     * This would speed up our builds and unit tests.
 * Improve unit tests
     * Separate flyweight and integration tests. Improve reporting.
-*  Support alternate distribution mechanisms
-    * pip, brew, apt-get, etc.
+* Change to use Conda 5. What will be required for this?
+* Support alternate distribution mechanisms, e.g., pip, brew, apt-get, etc.
 * Better fermipy integration.
-* Turn [analysis threads](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) into Jupyter notebooks.  
+* Turn FSSC [analysis threads](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) into Jupyter notebooks.  
   * Add to Jenkins pipeline as tests. 
   * Will provide additional layer of testing and automatically generate products that can be put on web version.
 * Improve/fix gtorbsim. 
 * Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
+* Get Mac VMs working in Jenkins pipeline.
