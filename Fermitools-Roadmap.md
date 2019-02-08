@@ -1,5 +1,5 @@
 
-This is general plan for the future of the Fermitools.  It is currently just a rough draft of ideas.
+This is general outline of the future plans for the Fermitools.  This is an initial draft and will likely change.
 
 # Releases
 
