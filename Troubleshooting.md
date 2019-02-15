@@ -16,6 +16,11 @@ Having the PYTHONPATH or LD_LIBRARY_PATH set will likely not interfere with the 
 * You receive the message `cat: EOF: No such file or directory`  
 This message can happen when activating the tools in csh/tcsh environments.  It is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
 
+### Pulsar Tools
+
+* You get the message that the pulsar tools, like gtpsearch or gtpspec, are not found or installed. 
+That is because many of the pulsar tools have been deprecated and removed from the Fermitools.  They were not being used by the pulsar community and have not really had anyone to support them for a while.  The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/).  Please look into using those tools for pulsar analysis. 
+
 ### ModelEditor
 * If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via pip.  For instructions on how to do this see the [ModelEditor](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide#modeleditor) section of the Quickstart Guide page.
 
