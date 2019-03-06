@@ -3,6 +3,30 @@ The release of each version of the Fermitools will be announced on the [fermi-so
 
 ***
 
+### 1.0.1 (2019-03-06)
+
+Due to conda-forge changes, the label cf201901 is currently required during installation to avoid mismatched symbol errors. See the [Installation Instructions](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions) and [User Notes](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/User-Notes) for more details. We hope to make this unnecessary for the next release of the Fermitools.
+
+#### Improvements
+
+* Likelihood:
+  * SummedLikelihood handling of priors has been improved.
+  * ModelMap file writing has been made more efficient.
+  * apply_psf and apply_exposure options moved to XML SpatialModel block.
+  * Added GaussianError class to as a possible implementation of priors on parameters.
+  * Switches added to turn on/off PSF convolution and exposure on a source by source basis.
+* gtmodel : Added phased_expmap parameter.
+* pointlike: A number of updates to bring it up to date with the latest development changes.
+* Implemented various C++17 standard compliance updates.
+
+#### Bug Fixes
+
+* gtsrcmaps now generates properly filled source maps.
+* Likelihood: EblAtten bug fixed. Now the state of the underlying parameters is latched befored cloning.
+* gtexpcube2: HEALPix ordering scheme in has been fixed.
+* Astro package: Fixed error in Geodetic coordinate calculation.
+
+
 ### 1.0.0 (2018-10-15) ###
 
 * Initial release
