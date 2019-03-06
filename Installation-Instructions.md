@@ -61,4 +61,14 @@ This will grab and install the most recent compatible version of Fermitools from
 
 `conda activate fermi`
 
+## Downgrading ##
+
+If for any reason you need to downgrade to a previous version of the tools you can do so with the command
+
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<version number>`
+
+Where `<version number` is replaced with the version you want to install.  For example, if you wish to roll back to the very first Fermitools release you would use the command
+
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=1.0.0`
+
 
