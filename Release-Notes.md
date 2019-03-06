@@ -1,13 +1,12 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
-***
 
-### 1.0.1 (2019-03-06)
+## 1.0.1 (2019-03-06)
 
 Due to conda-forge changes, the label cf201901 is currently required during installation to avoid mismatched symbol errors. See the [Installation Instructions](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions) and [User Notes](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/User-Notes) for more details. We hope to make this unnecessary for the next release of the Fermitools.
 
-#### Improvements
+### Improvements
 
 * Likelihood:
   * SummedLikelihood handling of priors has been improved.
@@ -19,15 +18,14 @@ Due to conda-forge changes, the label cf201901 is currently required during inst
 * pointlike: A number of updates to bring it up to date with the latest development changes.
 * Implemented various C++17 standard compliance updates.
 
-#### Bug Fixes
+### Bug Fixes
 
 * gtsrcmaps now generates properly filled source maps.
 * Likelihood: EblAtten bug fixed. Now the state of the underlying parameters is latched befored cloning.
 * gtexpcube2: HEALPix ordering scheme in has been fixed.
 * Astro package: Fixed error in Geodetic coordinate calculation.
 
-
-### 1.0.0 (2018-10-15) ###
+## 1.0.0 (2018-10-15)
 
 * Initial release
 * Name change: The Fermi Science Support Center has opted to rename the version of the Fermi
