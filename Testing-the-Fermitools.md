@@ -1,12 +1,12 @@
-## Setting up the Fermitools ##
+## Setting up a test version of the Fermitools ##
 
-Thank you for helping validate the Fermitools!  To obtain the Fermitools and set them up in a fresh environment (named fermi) you can use the command:
+Thank you for helping validate the Fermitools!  To obtain the Fermitools and set them up in a fresh environment (named fermi_dev) you can use the command:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools`
+`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/alpha -c fermi fermitools`
 
 If you already have a Conda environment set up that you would like to test in you can install the tools directly into your active environment using the following command:
 
-`conda install -c conda-forge -c fermi fermitools` <br/>
+`conda install -c conda-forge/label/cf201901 -c fermi/label/alpha fermitools` <br/>
 
 If you are starting from scratch and wondering what I mean by `conda` or are running into other problems please see the [Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide) or the [Troubleshooting Page](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Troubleshooting).
 
@@ -14,21 +14,23 @@ If you are starting from scratch and wondering what I mean by `conda` or are run
 
 If you need to test a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools=<VERSION>` <br/>
+`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
 or <br/>
-`conda install -c conda-forge -c fermi fermitools=<VERSION>` <br/>
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
 ### Updating Existing Installation ### 
 
-To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
+To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi` or `fermi_dev`) and run the following update command:
 
-`conda update -c conda-forge -c fermi fermitools`
+`conda update -c conda-forge/label/cf201901 -c fermi fermitools`
 
 This will grab and install the most recent compatible version of Fermitools from the fermi release channel.
 
-The current version of the Fermitools is:  **1.0.0** 
+The current version of the Fermitools is:  **1.0.1** 
+
+The current version of the Fermitools Beta is: **1.1.3** 
 
 ## FSSC Testing Scripts ##
 
