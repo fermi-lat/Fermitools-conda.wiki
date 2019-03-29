@@ -1,19 +1,16 @@
-This page is for software testers of the Fermitools conda package. When testing these development tools be sure to create a separate conda environment to avoid overwriting your current installation. 
+This page is for software testers of the Fermitools conda package. When testing these development tools, we recommend creating a separate conda environment to avoid overwriting your current installation. 
 
 We take special care to separate our testing versions and release candidates from the production code. These are stored in the `alpha` and `beta` labels in the fermi conda channel. Do not use these labels unless you intend to test potential broken software!
 
-
 ## Setting up a test version of the Fermitools ##
 
-Thank you for helping validate the Fermitools!  To obtain the Fermitools and set them up in a fresh environment (named fermi_dev) you can use the command:
+To obtain the Fermitools and set them up in a fresh environment (which we will call fermi_dev but you can name whatever you want), you can use the command:
 
 `conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/alpha -c fermi fermitools`
 
-If you already have a Conda environment set up that you would like to test in you can install the tools directly into your active environment using the following command:
+If you already have a Conda environment set up that you would like to test in, you can install the tools directly into your active environment using the following command:
 
 `conda install -c conda-forge/label/cf201901 -c fermi/label/alpha fermitools` <br/>
-
-If you are starting from scratch and wondering what I mean by `conda` or are running into other problems please see the [Quickstart Guide](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Quickstart-Guide) or the [Troubleshooting Page](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Troubleshooting).
 
 ### Obtaining a specific version ###
 
@@ -33,11 +30,17 @@ To update an existing Fermitools installation simply activate the environment th
 
 This will grab and install the most recent compatible version of Fermitools from the fermi release channel.
 
-The current version of the Fermitools is:  **1.0.1** 
+### Removing an environment ###
 
-The current version of the Fermitools Beta is: **1.1.3** 
+When you are done testing, you can remove this environment with the command:
+
+`conda remove --name fermi_dev --all`
+
+See [Managing Environments](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more information about conda environments.
 
 ## FSSC Testing Scripts ##
+
+You shouldn't run the testing scripts unless we have specifically asked you to.
 
 The FSSC's unit testing scripts have been incorporated into their own package available via the fermi_dev_externals anaconda cloud channel.  To obtain the scripts simply use the conda install command
 
