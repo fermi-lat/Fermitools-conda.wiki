@@ -1,3 +1,8 @@
+This page is for software testers of the Fermitools conda package. When testing these development tools be sure to create a separate conda environment to avoid overwriting your current installation. 
+
+We take special care to separate our testing versions and release candidates from the production code. These are stored in the `alpha` and `beta` labels in the fermi conda channel. Do not use these labels unless you intend to test potential broken software!
+
+
 ## Setting up a test version of the Fermitools ##
 
 Thank you for helping validate the Fermitools!  To obtain the Fermitools and set them up in a fresh environment (named fermi_dev) you can use the command:
