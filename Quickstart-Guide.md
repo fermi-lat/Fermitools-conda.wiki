@@ -15,6 +15,7 @@ Once you have downloaded and installed Anaconda, use the following command to do
 
 This command will create a conda environment named `fermi` and install the Fermitools and dependencies (including Fermitools-data) into the `fermi` environment.
 
+Due to conda-forge changes, the label `cf201901` is currently required during installation to avoid mismatched symbol errors. We hope to make this unnecessary in a future release of the Fermitools.
 
 ### Activation
 
