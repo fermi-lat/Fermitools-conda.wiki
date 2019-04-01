@@ -12,4 +12,4 @@ Consistent with the prior releases of the Fermi Sciencetools, the conda release 
 
 ## Uninstalling an Environment
 
-If you would like to remove the `fermi` conda environment and all of its associated packages you can `conda env remove --name fermi`.
+If you would like to remove the `fermi` conda environment and all of its associated packages you can `conda remove --name fermi --all`.
