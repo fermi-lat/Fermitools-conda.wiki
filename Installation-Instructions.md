@@ -29,7 +29,7 @@ The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi t
 
 `conda create -n fermi -c conda-forge/label/cf201901 -c fermi fermitools`
 
-This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.  Due to conda-forge changes, the label `cf201901` is currently required during installation to avoid mismatched symbol errors. We hope to make this unnecessary in a future release of the Fermitools.
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.  The label `cf201901` is currently required during installation to avoid mismatched symbol errors (see [User Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/User-Notes) for details). We hope to make this unnecessary in a future release of the Fermitools.
 
 Once this process is complete, use the following command to activate the environment:
 
