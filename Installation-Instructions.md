@@ -43,16 +43,6 @@ You can determine what version you are using with the `conda list fermi` command
 
 NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
-## Obtaining a specific version ##
-
-If you need to install a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
-
-`conda create -n fermi -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
-or <br/>
-`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
-
-Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
-
 ## Updating Existing Installation ##
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
@@ -66,6 +56,17 @@ This will grab and install the most recent compatible version of Fermitools from
 To update the Fermitools data package to the latest version, run the following update command:
 
 `conda update -c fermi fermitools-data`
+
+
+## Obtaining a specific version ##
+
+If you need to install a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
+
+`conda create -n fermi -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
+or <br/>
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
+
+Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
 ## Downgrading ##
 
