@@ -39,6 +39,8 @@ This command will activate the `fermi` environment in your shell with the Fermit
 
 `conda deactivate`
 
+You can determine what version you are using with the `conda list fermi` command. 
+
 NOTE: If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
 ## Obtaining a specific version ##
