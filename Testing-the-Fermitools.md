@@ -4,23 +4,39 @@ We take special care to separate our testing versions and release candidates fro
 
 ## Setting up a test version of the Fermitools ##
 
-To obtain the Fermitools and set them up in a fresh environment (which we will call fermi_dev but you can name whatever you want), you can use the command:
+To obtain the Fermitools alpha release and set them up in a fresh environment (which we will call fermi_dev but you can name whatever you want), use the command:
 
 `conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/alpha -c fermi fermitools`
 
+Similarly, use the `beta` label to get the latest beta release.
+
 If you already have a Conda environment set up that you would like to test in, you can install the tools directly into your active environment using the following command:
 
-`conda install -c conda-forge/label/cf201901 -c fermi/label/alpha fermitools` <br/>
+`conda install -c conda-forge/label/cf201901 -c fermi/label/<alpha|beta> fermitools`
 
+You can check which version you are using with the command `conda list fermi`.  It should show the version we have asked you to test (1.1.3 in this case) and the alpha or beta label in the channel. 
+
+```
+(fermi_dev) ~ % conda list fermi
+# packages in environment at /Users/user/anaconda2/envs/fermi_dev:
+#
+# Name                    Version                   Build  Channel
+fermitools                1.1.3            py27h5b5c8cd_0    fermi/label/alpha
+fermitools-data           0.16                          0    fermi
+```
 ### Obtaining a specific version ###
 
 If you need to test a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
 
-`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
-or <br/>
-`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
+`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` 
+
+or 
+
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` 
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
+
+You can obtain specific versions of the alpha or beta releases by including the appropriate label as described in the previous section. 
 
 ### Updating Existing Installation ### 
 
