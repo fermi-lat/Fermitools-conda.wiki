@@ -10,8 +10,9 @@ Please check below for solutions to common problems and known bugs. If you still
 * Activation fails with an error like `:] Event not found."`  
 We have found that custom command prompts that contain terms like `[\!]` cause the activation to fail in the latest conda version (4.5), at least in csh.  Escaping the final bracket, e.g., `[\!\]`, seems to fix the problem.  We have filed an error report with the Conda developers.
 * You receive a warning like:  
-```WARNING: You have LD_LIBRARY_PATH set. This might interfere with the correct functioning of conda and the Fermi ST```
-```WARNING: You have PYTHONPATH set. This might interfere with the correct functioning of conda and the Fermi ST```  
+```WARNING: You have LD_LIBRARY_PATH set. This might interfere with the correct functioning of conda and the Fermi ST```<br>
+or<br>
+```WARNING: You have PYTHONPATH set. This might interfere with the correct functioning of conda and the Fermi ST```<br> 
 Having the PYTHONPATH or LD_LIBRARY_PATH set will likely not interfere with the tools.  If you encounter a problem with the tools after seeing this warning on setup, try rerunning the problem command with these variables unset.
 * You receive the message `cat: EOF: No such file or directory`  
 This message can happen when activating the tools in csh/tcsh environments.  It is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
