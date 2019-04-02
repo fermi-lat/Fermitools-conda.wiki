@@ -85,3 +85,11 @@ To downgrade the Fermitools data package to a previous version, run the followin
 Where `<version number>` is replaced with the version you want to install.  For example, if you wish to roll back to the very first Fermitools data release you would use the command
 
 `conda install -c fermi fermitools-data=0.13`
+
+## Removing the Fermitools ## 
+
+If you wish, you can remove the Fermitools with the command:
+
+`conda remove --name fermi --all`
+
+If you want to remove conda completely, you will need to follow the instructions on [Uninstalling Anaconda](https://docs.anaconda.com/anaconda/install/uninstall/).
