@@ -1,4 +1,3 @@
-# Fermitools Quickstart Guide #
 
 The Fermitools and associated data files are distributed via precompiled packages which are hosted on an Anaconda Cloud channel named fermi_dev_externals.  In order to obtain/run the Fermitools you must, at a minimum, have the following system requirements:
 
