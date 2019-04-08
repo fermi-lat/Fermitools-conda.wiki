@@ -45,7 +45,7 @@ To exit the `fermi` environment use the following command:
 
 You can determine what version you are using with the `conda list fermi` command. 
 
-You may want to install additional non-Fermitools software.  See [Additional Software](#additional) below.
+You may want to install additional non-Fermitools software.  See [Additional Software](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions/#additional-software) below.
 
 ## Updating Existing Installation ##
 
@@ -98,7 +98,7 @@ If you wish, you can remove the Fermitools with the command:
 
 If you want to remove conda completely, you will need to follow the instructions on [Uninstalling Anaconda](https://docs.anaconda.com/anaconda/install/uninstall/).
 
-## [Additional Software](#additional) ##
+## Additional Software ##
 
 Depending on what type of analyses you want to do, you may need to install additional software that is not part of the Fermitools.  
 
