@@ -102,15 +102,14 @@ If you want to remove conda completely, you will need to follow the instructions
 
 Depending on what type of analyses you want to do, you may need to install additional software that is not part of the Fermitools.  
 
-Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
-
- * [Fermipy](https://fermipy.readthedocs.io/en/latest/) is a package built on the pyLikelihood interface of the Fermi Science Tools and provides a set of high-level tools for performing common analysis tasks.
+ * [Fermipy](https://fermipy.readthedocs.io/en/latest/) is a package built on the pyLikelihood interface of the Fermitools and provides a set of high-level tools for performing common analysis tasks.
  * In order to use [Jupyter notebooks](https://jupyter.org/), you will need to install the nb_conda package: `conda install nb_conda`
- * [FermiBottle docker container](https://github.com/fermi-lat/FermiBottle/wiki) is pre-loaded with many of the necessary tools you will require to do Fermi Analysis. It includes the Fermitools, the Heasarc FTOOLS, Python 2.7 and associated libraries along with a host of other programs.
  * The XML model editor GUI (called by the ModelEditor command) is dependent on the package [pyds9](https://github.com/ericmandel/pyds9). Unfortunately, at this time this package is not available in the conda-forge anaconda cloud channel. In order to use this package you will need to install pyds9 via pip, i.e. `pip install pyds9`. Once the installation is complete, ModelEditor should start without a problem.
+ * [FermiBottle docker container](https://github.com/fermi-lat/FermiBottle/wiki) is pre-loaded with many of the necessary tools you will require to do Fermi Analysis. It includes the Fermitools, the HEASARC FTOOLS, Python 2.7 and associated libraries along with a host of other programs.
  * Many of the pulsar tools have been deprecated and removed from the Fermitools. They were not being used by the pulsar community and have not really had anyone to support them for a while. The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/). Please look into using those tools for pulsar analysis.
  * [make4fgl.py](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/make4FGLxml.py) generates an XML model for a given region of interest from the [4FGL catalog](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/8yr_catalog/).
 
 There is also software from the scientific community on the FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/) page that may be useful. 
 
+Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
