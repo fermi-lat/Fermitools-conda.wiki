@@ -1,31 +1,22 @@
-The current version of the Fermitools is:  **1.0.1** 
-Release Date: **03/06/2019**
+The current version of the Fermitools is **1.0.1** released on **03/06/2019**.
 
-# Introduction #
-
-As part of a major development cycle overhaul undertaken by the [FSSC](https://fermi.gsfc.nasa.gov/ssc/) and the LAT software development team at SLAC the Fermitools (formally ScienceTools) will, as of release v11r06p03, be distributed via the Conda package management system.  This decision was made to improve the user experience by allowing Conda to handle the installation and setup of third-party dependencies thereby greatly reducing the library mismatch and version incompatibility errors that make up a significant percentage of technical bug reports.  Migrating to Conda also simplifies the Fermitools release process and allows users to update the tools via a simple update command as opposed to re-installing the entire package.  Fermitools via Conda will facilitate a quicker software patch/release cycle and a smoother user experience.
+As part of a major development cycle overhaul undertaken by the [FSSC](https://fermi.gsfc.nasa.gov/ssc/) and the [LAT team](https://glast.sites.stanford.edu/) at [SLAC](https://slac.stanford.edu/) the Fermitools (formally ScienceTools) are now distributed via the [Conda](https://docs.conda.io/) package management system.  This decision was made to improve the user experience by allowing Conda to handle the installation and setup of third-party dependencies thereby greatly reducing the library mismatch and version incompatibility errors that make up a significant percentage of technical bug reports.  Migrating to Conda also simplifies the Fermitools release process and allows users to update the tools via a simple update command as opposed to re-installing the entire package.  Fermitools via Conda will facilitate a quicker software patch/release cycle and a smoother user experience.
 
 Once you have installed the Fermitools, you may want to check the [FSSC's documentation](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/) for information about how to analyze Fermi data, including detailed [tutorials](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).
 
-# Installing the Fermitools #
+# Setting up Conda 
 
-In order to obtain the Fermitools you must first install and set up the Anaconda distribution of Python.
-
-## Setting up Conda ##
-
-In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: [Anaconda](https://www.anaconda.com/download) and [Miniconda](https://docs.conda.io/en/latest/miniconda.html).  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  
+The Fermitools and associated data files are distributed via precompiled packages which are hosted on an Anaconda Cloud channel. In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: [Anaconda](https://www.anaconda.com/download) and [Miniconda](https://docs.conda.io/en/latest/miniconda.html).  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  
 
 Launch the downloaded installer and follow the instructions to install Anaconda on your system. 
 
-### csh/tcsh ###
-
-After installation csh and tcsh users must append the following to their ~/.cshrc or ~/.tcshrc file:
+Note that if you are using `csh` or `tcsh` (you can `echo $SHELL` to check), you must append the following to your ~/.cshrc or ~/.tcshrc file:
 
 `source </path/to/conda>/etc/profile.d/conda.csh`
 
-Where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in (t)csh.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
+where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in (t)csh.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
 
-## Installing the Fermitools ##
+# Installing the Fermitools
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
@@ -49,7 +40,7 @@ You can determine what version you are using with the `conda list fermi` command
 
 You may want to install additional non-Fermitools software.  See [Additional Software](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions/#additional-software) below.
 
-## Updating Existing Installation ##
+# Updating Existing Installation
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
 
@@ -63,8 +54,7 @@ To update the Fermitools data package to the latest version, run the following u
 
 `conda update -c fermi fermitools-data`
 
-
-## Obtaining a specific version ##
+# Obtaining a specific version
 
 If you need to install a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
 
@@ -74,7 +64,7 @@ or <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
-## Downgrading ##
+# Downgrading
 
 If for any reason you need to downgrade to a previous version of the tools you can do so with the command
 
@@ -92,7 +82,7 @@ Where `<version number>` is replaced with the version you want to install.  For 
 
 `conda install -c fermi fermitools-data=0.13`
 
-## Removing the Fermitools ## 
+# Removing the Fermitools
 
 If you wish, you can remove the Fermitools with the command:
 
@@ -100,7 +90,7 @@ If you wish, you can remove the Fermitools with the command:
 
 If you want to remove conda completely, you will need to follow the instructions on [Uninstalling Anaconda](https://docs.anaconda.com/anaconda/install/uninstall/).
 
-## Additional Software ##
+# Additional Software
 
 Depending on what type of analyses you want to do, you may need to install additional software that is not part of the Fermitools.  
 
