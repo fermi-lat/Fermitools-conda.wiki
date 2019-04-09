@@ -32,12 +32,6 @@ If you are using the Fermitools within csh or tcsh you need to take an extra ste
 
 Where `</path/to/conda>` is replaced with the path to your installation of anaconda2 or miniconda (for example `/foo/bar/anaconda2/` or `/foo/bar/miniconda2/`).  You will need to re-source your .cshrc or .tcshrc file to make sure that the change takes effect in your current shell.
 
-***
-
-**Note:**  If you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment.  Please keep this in mind.  For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html).
-
-***
-
 ### Updating the Fermitools ###
 
 If you already have an existing installation of the Fermitools on your machine, you can update by activating the conda environment (usually named fermi) the tools are installed in and running the conda update command.
@@ -53,10 +47,4 @@ This will grab and install the most recent compatible version of Fermitools from
 The IRFs and isotropic templates are stored in the fermitools-data package. If you need to update those then run the following command with your fermi environment activated:
 
 `conda update -c conda-forge/label/cf201901 -c fermi fermitools-data`
-
-***
-
-### ModelEditor ###
-
-The XML model editor GUI (called by the ModelEditor command) is dependent on the package pyDS9.  Unfortunately, at this time this package is not available in the `conda-forge` anaconda cloud channel.  In order to use this package you will need to install pyDS9 via `pip`, i.e. `pip install pyds9`.  Once the installation is complete, ModelEditor should start without a problem.
 
