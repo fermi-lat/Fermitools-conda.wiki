@@ -12,5 +12,6 @@ The purpose of this wiki is to detail the structure and use of the new Fermitool
 * [Troubleshooting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Troubleshooting)
 * [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting)
 * [Release Notes](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Release-Notes)
+* [How to Analyze Fermi Data](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/)
 
 If you feel something is missing from this Wiki please let a project maintainer know.
