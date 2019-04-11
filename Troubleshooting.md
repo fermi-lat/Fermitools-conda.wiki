@@ -20,7 +20,7 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 ## Pulsar Tools
 
 * You get the message that the pulsar tools, like gtpsearch or gtpspec, are not found or installed. 
-That is because many of the pulsar tools have been deprecated and removed from the Fermitools.  They were not being used by the pulsar community and have not really had anyone to support them for a while.  The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/).  Please look into using those tools for pulsar analysis. 
+That is because many of the pulsar tools have been deprecated and removed from the Fermitools.  They were not being used by the pulsar community and have not really had anyone to support them for a while.  The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/) or [PRESTO](https://www.cv.nrao.edu/~sransom/presto/).  Please look into using those tools for pulsar analysis. 
 
 ## ModelEditor
 * If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via pip.  For instructions on how to do this see the [Additional Software](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions#additional-software) section of the Installation Instructions.
@@ -35,12 +35,9 @@ That is because many of the pulsar tools have been deprecated and removed from t
 
 ## Other Messages or Errors
 
-### External program cannot load shared library
+### CALDB File Not Found Error
 
-If you are attempting to run an external program while the conda environment is activated and you are seeing a 'Cannot load shared library' error, prepend the location of the environment's libraries to the from of your `$LD_LIBRARY_PATH`:
-
-bash: `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`   
-(t)csh: `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH`  
+You may encounter the error `Caught St13runtime_error at the top level: File not found:` when running some tools, like gtexpcube2 or gtsuntemp.  This error occurs when the `irfs` input parameter is set to CALDB, and the optional input counts map is set to `none`.  The problem is that CALDB cannot find the EVENT_CLASS keyword in any of the input files and cannot determine the proper IRF to use.  In these cases, you must explicitly set the IRF to use (e.g., P8R3_SOURCE_V2).  Note the `irfs` parameter may be a hidden option on some tools.  Future versions of the tools will make the error message more explicit.
 
 ### CFITSIO library mismatch
 
@@ -48,11 +45,14 @@ You may see a message like `WARNING: version mismatch between CFITSIO header (v3
 
 This warning occurs due to the fact that astropy carries a different version of CFITSIO than the version the FSSC builds the conda binaries against.  This should not cause any issues with analysis.
 
-### CALDB File Not Found Error
+### External program cannot load shared library
 
-You may encounter the error `Caught St13runtime_error at the top level: File not found:` when running some tools, like gtexpcube2 or gtsuntemp.  This error occurs when the `irfs` input parameter is set to CALDB, and the optional input counts map is set to `none`.  The problem is that CALDB cannot find the EVENT_CLASS keyword in any of the input files and cannot determine the proper IRF to use.  In these cases, you must explicitly set the IRF to use (e.g., P8R3_SOURCE_V2).  Note the `irfs` parameter may be a hidden option on some tools.  Future versions of the tools will make the error message more explicit.
+If you are attempting to run an external program while the conda environment is activated and you are seeing a 'Cannot load shared library' error, prepend the location of the environment's libraries to the from of your `$LD_LIBRARY_PATH`:
 
-### N5hoops10HexceptionE (Parameter not found)
+bash: `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`   
+(t)csh: `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH`  
+
+### Parameter not found (N5hoops10HexceptionE)
 
 This can be caused by a corrupt or old parameter file, which specifies the input to a tool. Try removing the parameter file for the problem tool in your $HOME/pfiles directory (e.g., `rm $HOME/pfiles/gtlike.par`).  When you run the tool again, it will install a fresh copy of the .par file into your pfiles directory. 
 
