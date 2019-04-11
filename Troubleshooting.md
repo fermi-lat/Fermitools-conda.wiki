@@ -50,7 +50,7 @@ This warning occurs due to the fact that astropy carries a different version of 
 
 ### CALDB File Not Found Error
 
- * You may encounter the error `Caught St13runtime_error at the top level: File not found:` when running some tools, like gtexpcube2 or gtsuntemp.  This error occurs when the `irfs` input parameter is set to CALDB, and the optional input counts map is set to `none`.  The problem is that CALDB cannot find the EVENT_CLASS keyword in any of the input files and cannot determine the proper IRF to use.  In these cases, you must explicitly set the IRF to use (e.g., P8R3_SOURCE_V2).  Note the `irfs` parameter may be a hidden option on some tools.  Future versions of the tools will make the error message more explicit.
+You may encounter the error `Caught St13runtime_error at the top level: File not found:` when running some tools, like gtexpcube2 or gtsuntemp.  This error occurs when the `irfs` input parameter is set to CALDB, and the optional input counts map is set to `none`.  The problem is that CALDB cannot find the EVENT_CLASS keyword in any of the input files and cannot determine the proper IRF to use.  In these cases, you must explicitly set the IRF to use (e.g., P8R3_SOURCE_V2).  Note the `irfs` parameter may be a hidden option on some tools.  Future versions of the tools will make the error message more explicit.
 
 ### N5hoops10HexceptionE (Parameter not found)
 
