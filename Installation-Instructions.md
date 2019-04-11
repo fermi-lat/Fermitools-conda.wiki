@@ -4,6 +4,15 @@ As part of a major development cycle overhaul undertaken by the [FSSC](https://f
 
 Once you have installed the Fermitools, you may want to check the [FSSC's documentation](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/) for information about how to analyze Fermi data, including detailed [tutorials](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).
 
+# System Requirements
+
+The Fermitools require a MacOS or Linux system.  
+
+We don't support Cygwin use with Microsoft Windows.  However, we have had success using the Fermitools with the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).  
+
+The FSSC has also created a [Docker](https://www.docker.com/) container that will run on Windows, MacOS, and Linux. It pre-loaded with the Fermitools and many other software packages useful for Fermi analysis (see [Addtional Software](#additional-software) for details). You can find it (with instructions)
+on [github](https://github.com/fermi-lat/FermiBottle/) or [Docker Hub](https://hub.docker.com/r/fssc/fermibottle).
+
 # Setting up Conda 
 
 The Fermitools and associated data files are distributed via precompiled packages which are hosted on an Anaconda Cloud channel. In order to obtain the Fermitools the Anaconda distribution of python first needs to be installed.  Anaconda is distributed in two different formats: [Anaconda](https://www.anaconda.com/download) and [Miniconda](https://docs.conda.io/en/latest/miniconda.html).  The FSSC recommends using Miniconda, as it is more lightweight, but either version will work.  
@@ -92,16 +101,19 @@ If you want to remove conda completely, you will need to follow the instructions
 
 # Additional Software
 
-Depending on what type of analyses you want to do, you may need to install additional software that is not part of the Fermitools.  
+Depending on what type of analyses you want to do, you may want or need to install additional software that is not part of the Fermitools.  
 
  * [Fermipy](https://fermipy.readthedocs.io/en/latest/) is a package built on the pyLikelihood interface of the Fermitools and provides a set of high-level tools for performing common analysis tasks.
  * In order to use [Jupyter notebooks](https://jupyter.org/), you will need to install the nb_conda package: `conda install nb_conda`
  * The XML model editor GUI (called by the ModelEditor command) is dependent on the package [pyds9](https://github.com/ericmandel/pyds9). Unfortunately, at this time this package is not available in the conda-forge anaconda cloud channel. In order to use this package you will need to install pyds9 via pip, i.e. `pip install pyds9`. Once the installation is complete, ModelEditor should start without a problem.
- * [FermiBottle docker container](https://github.com/fermi-lat/FermiBottle/wiki) is pre-loaded with many of the necessary tools you will require to do Fermi Analysis. It includes the Fermitools, the HEASARC FTOOLS, Python 2.7 and associated libraries along with a host of other programs.
- * Many of the pulsar tools have been deprecated and removed from the Fermitools. They were not being used by the pulsar community and have not really had anyone to support them for a while. The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/). Please look into using those tools for pulsar analysis.
+ * Many of the pulsar tools have been deprecated and removed from the Fermitools. They were not being used by the pulsar community and have not really had anyone to support them for a while. The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/) and [PRESTO](https://www.cv.nrao.edu/~sransom/presto/). Please look into using those tools for pulsar analysis.
  * [make4fgl.py](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/make4FGLxml.py) generates an XML model for a given region of interest from the [4FGL catalog](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/8yr_catalog/).
+ * [GSpec](https://fermi.gsfc.nasa.gov/ssc/data/analysis/gbm/) allows analysis of GBM data via a user-interactive GUI and additionally enables users to create their own Python scripts using the included libraries. It provides a seamless interface to XSPEC and allows users to define additional data reduction techniques, such as background fitting/estimation and data binning, as Python-based plugins.
+
+The [FermiBottle docker container](https://github.com/fermi-lat/FermiBottle/wiki) is pre-loaded with many of the software packages listed above. It includes the Fermitools, Fermipy, the HEASARC FTOOLS, pulsar analysis tools, GSpec, Python 2.7 and associated libraries along with a host of other programs.
 
 There is also software from the scientific community on the FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/) page that may be useful. 
 
 Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
+
 
