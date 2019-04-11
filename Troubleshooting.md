@@ -46,7 +46,9 @@ If you are attempting to run an external program while the conda environment is 
 bash: `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`   
 (t)csh: `setenv LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH`  
 
-#### WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)
+#### CFITSIO library mismatch
+
+You may see a message like `WARNING: version mismatch between CFITSIO header (v3.43) and linked library (v3.41)`.
 
 This warning occurs due to the fact that astropy carries a different version of CFITSIO than the version the FSSC builds the conda binaries against.  This should not cause any issues with analysis.
 
