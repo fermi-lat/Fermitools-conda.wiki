@@ -20,7 +20,7 @@ If you would like to remove the `fermi` conda environment and all of its associa
 
 In order to use Jupyter Notebooks, you will need to install the nb_conda package: `conda install nb_conda`
 
-# Issue with Specific Tools
+# Caveats
 
 ## gtorbsim
 
