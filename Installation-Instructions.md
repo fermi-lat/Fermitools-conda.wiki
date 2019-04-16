@@ -112,8 +112,8 @@ Depending on what type of analyses you want to do, you may want or need to insta
 
 The [FermiBottle docker container](https://github.com/fermi-lat/FermiBottle/wiki) is pre-loaded with many of the software packages listed above. It includes the Fermitools, Fermipy, the HEASARC FTOOLS, pulsar analysis tools, GSpec, Python 2.7 and associated libraries along with a host of other programs.
 
-There is also software from the scientific community on the FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/) page that may be useful. 
+The FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/analysis/user/) page contains software developed by the scientific community that may be useful. While the FSSC hosts this page and coordinates with developers, maintaining and updating the tool or script remains the responsibility of the developer.  If you have questions about software there or would like to make a contribution, please email the FSSC's [help desk](https://fermi.gsfc.nasa.gov/ssc/help/). 
 
-Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. Please keep this in mind. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
+Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
 
