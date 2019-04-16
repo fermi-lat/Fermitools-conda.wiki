@@ -4,6 +4,8 @@ As part of a major development cycle overhaul undertaken by the [FSSC](https://f
 
 Once you have installed the Fermitools, you may want to check the [FSSC's documentation](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/) for information about how to analyze Fermi data, including detailed [tutorials](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).
 
+If you have trouble with the installation, please see the [error reporting](https://github.com/fermi-lat/Fermitools-conda/wiki/Error-Reporting) page. 
+
 # System Requirements
 
 The Fermitools require a MacOS or Linux system.  
