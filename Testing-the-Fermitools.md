@@ -8,7 +8,11 @@ To obtain the latest Fermitools alpha release and set it up in a fresh environme
 
 `conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/alpha -c fermi fermitools`
 
-Similarly, use the `beta` label to get the latest beta release.
+Similarly, use the `beta` label to get the latest beta release. 
+
+You can then activate this environment using 
+
+`conda activate fermi_dev`
 
 If you already have a Conda environment set up that you would like to test in, you can install the tools directly into your active environment using the following command:
 
