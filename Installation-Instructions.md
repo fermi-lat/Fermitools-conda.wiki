@@ -63,7 +63,7 @@ This will grab and install the most recent compatible version of Fermitools from
 
 To update the Fermitools data package to the latest version, run the following update command:
 
-`conda update -c fermi fermitools-data`
+`conda update -c conda-forge/label/cf201901 -c fermi fermitools-data`
 
 # Obtaining a specific version
 
