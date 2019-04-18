@@ -18,6 +18,8 @@ If you already have a Conda environment set up that you would like to test in, y
 
 `conda install -c conda-forge/label/cf201901 -c fermi/label/<alpha|beta> fermitools`
 
+You should then deactivate and reactivate the environment to make sure the changes take effect properly.
+
 You can check which version you are using with the command `conda list fermi`.  It should show the version we have asked you to test (1.1.3 in this case) and the alpha or beta label in the channel column. 
 
 ```
