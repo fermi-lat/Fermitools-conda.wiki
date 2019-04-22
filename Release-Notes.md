@@ -1,6 +1,10 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.0.2 (2019-04-22)
+
+### Patch
+  * gtsrcmaps has been patched to prevent PSF extrapolation from going outside of range near the edge of large regions of interest
 
 ## 1.0.1 (2019-03-06)
 
