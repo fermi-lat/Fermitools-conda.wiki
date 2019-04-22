@@ -3,7 +3,7 @@ The release of each version of the Fermitools will be announced on the [fermi-so
 
 ## 1.0.2 (2019-04-22)
 
-### Patch
+### Bug Fixes
   * gtsrcmaps has been patched to prevent PSF extrapolation from going outside of range near the edge of large regions of interest
 
 ## 1.0.1 (2019-03-06)
