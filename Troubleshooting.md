@@ -1,5 +1,9 @@
 
-Please check below for solutions to common problems and known bugs. If you still can't find a solution, please see [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting).
+Please check below for solutions to common problems and known bugs. We've tried to arrange them into logical categories.  
+
+You should also check if you have the latest release of the tools (you can do this by running `conda list fermi`).  It's possible the problem may already have been fixed.  See the [Release Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/Release-Notes) for details.
+
+If you still can't find a solution, please see [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting).
 
 ## Python Setup
 * Make sure that Anaconda or Miniconda Python is the python you are using (you can verify this via the `which python` command)/verify that your Anaconda or Miniconda installation is in your PATH.
