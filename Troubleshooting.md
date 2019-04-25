@@ -1,7 +1,7 @@
 
 Please check below for solutions to common problems and known bugs. We've tried to arrange them into logical categories.  
 
-You should also check if you have the latest release of the tools (you can do this by running `conda list fermi`).  It's possible the problem may already have been fixed.  See the [Release Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/Release-Notes) for details.
+You should also check that you have the latest release of the tools (you can do this by running `conda list fermi`).  It's possible the problem may already have been fixed.  See the [Release Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/Release-Notes) for the changes in each version.
 
 If you still can't find a solution, please see [Error Reporting](https://github.com/fermi-lat/ScienceTools-conda-recipe/wiki/Error-Reporting).
 
