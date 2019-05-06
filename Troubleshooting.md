@@ -11,6 +11,13 @@ If you still can't find a solution, please see [Error Reporting](https://github.
 
 ## Activating Conda
 
+* Activation using tcsh or csh fails with an error like "root: Command not found."  
+  You may need to downgrade conda.  The 4.6.14 version of conda made various changes to the activation script, especially for Windows, which seem to have broken the (t)csh activation.  We have filed a bug report. In the meantime, you can try downgrading conda:
+    * Deactivate any conda environments.
+    * Run `conda install conda=4.6.12` (this seems to be the latest version that worked).
+    * Start a fresh shell or log back out and in again to make sure environment is reset.
+    * Activate conda.
+
 * Activation fails with an error like `:] Event not found."`  
 We have found that custom command prompts that contain terms like `[\!]` cause the activation to fail in the latest conda version (4.5), at least in csh.  Escaping the final bracket, e.g., `[\!\]`, seems to fix the problem.  We have filed an error report with the Conda developers.
 * You receive a warning like:  
