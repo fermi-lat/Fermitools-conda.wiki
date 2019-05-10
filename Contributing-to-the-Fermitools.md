@@ -54,8 +54,8 @@ This repository contains a number of files which tell conda build how to checkou
 
 After installing conda build and cloning the ScienceTools-conda-recipe repository a build can be executed by entering the repository and running the conda build command:
 
-`conda build -c conda-forge -c fermi_dev_externals .`
+`conda build -c conda-forge/label/cf201901 -c fermi .`
 
-This command tells conda build to pull required dependencies as outlined in the meta.yaml file from the `conda-forge` and `fermi_dev_externals` channels. 
+This command tells conda build to pull required dependencies as outlined in the meta.yaml file from the `conda-forge/label/cf201901` and `fermi` channels. 
 
 The build takes a little while to execute so sit tight as conda build does its stuff.  Conda build will install dependencies (as outlined in meta.yaml), execute the build.sh script, and package the compiled binaries with necessary metadata (again from the meta.yaml file).  At the end of the build, should it complete successfully, conda build will display an upload command with a path to the location of the build.  Congratulations!  You've just built and packaged the Fermitools conda distribution.  The upload command will upload the packaged binaries to the Anaconda Cloud.  Don't do this unless you know what you are doing and/or have the blessing of the Fermi-LAT software development team.
