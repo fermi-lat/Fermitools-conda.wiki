@@ -10,7 +10,9 @@ To obtain the latest Fermitools alpha release and set it up in a fresh environme
 
 Similarly, use the `beta` label to get the latest beta release. 
 
-You can then activate this environment using 
+After solving the environment, it may look like conda is going to install all the dependencies again, but if you already have a version the Fermitools installed, it will only download and install the changed ones. 
+
+You can then activate the new environment using 
 
 `conda activate fermi_dev`
 
