@@ -60,6 +60,8 @@ When you are done testing, you can remove this environment with the command:
 
 `conda remove --name fermi_dev --all`
 
+Conda will show you a list of all the packages that it says will be removed, but any that are needed by another environment (e.g., another Fermitools version) won't actually deleted. 
+
 See [Managing Environments](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more information about conda environments.
 
 ## FSSC Testing Scripts ##
