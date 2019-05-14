@@ -32,6 +32,9 @@ You can check which version you are using with the command `conda list fermi`.  
 fermitools                1.1.3            py27h5b5c8cd_0    fermi/label/alpha
 fermitools-data           0.16                          0    fermi
 ```
+
+You can get a list of the environments you have installed with the command `conda info --envs`.
+
 ### Obtaining a specific version ###
 
 If you need to test a specific version of the Fermitools, you can specify the version by setting the name of the package to the version number:
