@@ -1,6 +1,12 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.0.5 (2019-05-21)
+
+### Bug Fixes
+  * Fixed "Wrong number or type of arguments" error in BinnedAnalysis (https://github.com/fermi-lat/Likelihood/issues/41)
+  * Fixed activation problem for tcsh and csh with recent conda release (>4.6.12) (https://github.com/fermi-lat/Fermitools-conda/issues/34)
+
 ## 1.0.2 (2019-04-22)
 
 ### Bug Fixes
