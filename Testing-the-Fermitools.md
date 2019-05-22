@@ -33,7 +33,7 @@ fermitools                1.1.3            py27h5b5c8cd_0    fermi/label/alpha
 fermitools-data           0.16                          0    fermi
 ```
 
-You can get a list of the environments you have installed with the command `conda info --envs`.
+You can get a list of the environments you have installed with the command `conda env list` or `conda info --envs`.
 
 ### Obtaining a specific version ###
 
