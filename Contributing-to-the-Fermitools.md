@@ -65,3 +65,10 @@ The build takes a little while to execute so sit tight as conda build does its s
 Developers wishing to develop packages in the Fermitools should follow the workflow outlined below:
 
 ![Fermitools Development Workflow](https://i4zypa.bl.files.1drv.com/y4mCDEYO1t4_isAqTVSz0PQwqGXHOHjrlhS-CYW5ay5pFlMZFaYK5VJYKu3vo7P48-P-kDfXayaB2KJzgPuRz1EM-l_m_x45EhfoRMUxJEM6UOKQ4AW41VMabsjWUIwTxuub1paWEdrzE2Vb5T867uSKAp4dHL6ZH6XiMge-q2XZ4XYCv1lA4lqZHDD7F629nEWQeQAD0TfC5kluYJ8zpQ96w?width=1383&height=883&cropmode=none)
+
+Except in cases where developers are debugging issues with the Conda Build packaging process itself, the process illustrated on the right side of the diagram should be followed.  In summary,
+
+1. Checkout the tools using a ``repoman`` invocation as outlined above
+1. Make any source code changes in the checked out code
+1. Compile the code using SCons to make sure that the code compiles without errors
+1. Check the code into a branch and issue a Pull Request to alert the FSSC that you would like to merge changes back into the `master` branch of a Fermitools package repository
