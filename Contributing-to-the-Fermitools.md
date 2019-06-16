@@ -61,7 +61,7 @@ To obtain conda build, simply install it via `conda install`.  It is recommended
 
 # Building Fermitools with Conda Build #
 
-To build the Fermitools with Conda Build you must first clone the Fermitools-conda git repository located here:
+If you are attempting to debug problems with Fermitools Conda Build packaging, you will need to compile the tools using the conda build utility as opposed to invoking SCons directly.  To build the Fermitools with Conda Build you must first clone the Fermitools-conda git repository located here:
 
 `https://github.com/fermi-lat/Fermitools-conda`
 
