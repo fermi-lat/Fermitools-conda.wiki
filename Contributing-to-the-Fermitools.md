@@ -4,6 +4,19 @@ Thank you for contributing to the Fermitools project and making Fermi data analy
 
 **Note:**  This page is meant to act as a quick development environment setup guide.  For best practices and procedures with regards to Fermitools development it is **HIGHLY RECOMMENDED** that you read the [Fermi Developer Documentation](https://fermi-lat.github.io/doc/workflow.html).
 
+## Fermitools Development Workflow ##
+
+Developers wishing to develop packages in the Fermitools should follow the workflow outlined below:
+
+![Fermitools Development Workflow](https://i4zypa.bl.files.1drv.com/y4mCDEYO1t4_isAqTVSz0PQwqGXHOHjrlhS-CYW5ay5pFlMZFaYK5VJYKu3vo7P48-P-kDfXayaB2KJzgPuRz1EM-l_m_x45EhfoRMUxJEM6UOKQ4AW41VMabsjWUIwTxuub1paWEdrzE2Vb5T867uSKAp4dHL6ZH6XiMge-q2XZ4XYCv1lA4lqZHDD7F629nEWQeQAD0TfC5kluYJ8zpQ96w?width=1383&height=883&cropmode=none)
+
+Except in cases where developers are debugging issues with the Conda Build packaging process itself, the process illustrated on the right side of the diagram should be followed.  In summary,
+
+1. Checkout the tools using a ``repoman`` invocation as outlined above
+1. Make any source code changes in the checked out code
+1. Compile the code using SCons to make sure that the code compiles without errors
+1. Check the code into a branch and issue a Pull Request to alert the FSSC that you would like to merge changes back into the `master` branch of a Fermitools package repository
+
 ## Repoman ##
 
 In order to checkout the multiple repositories which make up the Fermitools you must use the repoman tool set up by Brian Van Klaveran.  Repoman is a tool which checks out container packages (such as ScienceTools or GlastRelease) along with their related dependencies.  To get repoman, one need only to install the Fermi version of it via pip:
@@ -23,6 +36,14 @@ To check out the most recent master branches of all of the Fermitools packages u
 The `--develop` flag tells repoman to grab the master branch versions of all the ScienceTools constituant packages.  In order to grab any changes that are _specific_ to Fermitools (the ScienceTools conda distribution) the `conda` branch name is appended to the end of the command.
 
 Repoman grabs branches in a superseding order from left to right.  The `--develop` flag tells repoman to start with the master branch of every repository.  Adding `conda` at the end of the command tells repoman to check each repository for a branch named 'conda' (which has been used for conda development/patches by the dev team) and check that out instead if it exists.  This is an extremely useful feature in the common case where you may have a test branch (hypothetically named `patch-1`) located in one or more repositories that you wish to check out if it exists instead of the master branch.  In that case you could use the command `repoman checkout --develop ScienceTools conda patch-1`.  The branch hierarchy for that checkout would therefore be `patch-1>conda>master`.
+
+## SCons Build ##
+
+To compile the tools using SCons after running a repoman checkout one must first install Fermitools dependencies into a conda environment.  To do this without installing the tools themselves the following command can be used:
+
+`conda create --name dev --only-deps -c conda-forge/label/cf201901 -c fermi fermitools`
+
+The above command will create a new environment named `dev` and install the Fermitools runtime dependencies into it without installing the Fermitools executables or libraries themselves.  The installed libraries and headers can be found in the directory 
 
 ## Conda Build ##
 
@@ -60,15 +81,3 @@ This command tells conda build to pull required dependencies as outlined in the 
 
 The build takes a little while to execute so sit tight as conda build does its stuff.  Conda build will install dependencies (as outlined in meta.yaml), execute the build.sh script, and package the compiled binaries with necessary metadata (again from the meta.yaml file).  At the end of the build, should it complete successfully, conda build will display an upload command with a path to the location of the build.  Congratulations!  You've just built and packaged the Fermitools conda distribution.  The upload command will upload the packaged binaries to the Anaconda Cloud.  Don't do this unless you know what you are doing and/or have the blessing of the Fermi-LAT software development team.
 
-## Fermitools Development Workflow ##
-
-Developers wishing to develop packages in the Fermitools should follow the workflow outlined below:
-
-![Fermitools Development Workflow](https://i4zypa.bl.files.1drv.com/y4mCDEYO1t4_isAqTVSz0PQwqGXHOHjrlhS-CYW5ay5pFlMZFaYK5VJYKu3vo7P48-P-kDfXayaB2KJzgPuRz1EM-l_m_x45EhfoRMUxJEM6UOKQ4AW41VMabsjWUIwTxuub1paWEdrzE2Vb5T867uSKAp4dHL6ZH6XiMge-q2XZ4XYCv1lA4lqZHDD7F629nEWQeQAD0TfC5kluYJ8zpQ96w?width=1383&height=883&cropmode=none)
-
-Except in cases where developers are debugging issues with the Conda Build packaging process itself, the process illustrated on the right side of the diagram should be followed.  In summary,
-
-1. Checkout the tools using a ``repoman`` invocation as outlined above
-1. Make any source code changes in the checked out code
-1. Compile the code using SCons to make sure that the code compiles without errors
-1. Check the code into a branch and issue a Pull Request to alert the FSSC that you would like to merge changes back into the `master` branch of a Fermitools package repository
