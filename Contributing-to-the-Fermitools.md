@@ -43,7 +43,13 @@ To compile the tools using SCons after running a repoman checkout one must first
 
 `conda create --name dev --only-deps -c conda-forge/label/cf201901 -c fermi fermitools`
 
-The above command will create a new environment named `dev` and install the Fermitools runtime dependencies into it without installing the Fermitools executables or libraries themselves.  The installed libraries and headers can be found in the directory 
+The above command will create a new environment named `dev` and install the Fermitools runtime dependencies into it without installing the Fermitools executables or libraries themselves.  The installed libraries and headers can be found in the directories
+
+`${CONDA_PREFIX}/envs/dev/lib` and `${CONDA_PREFIX}/envs/dev/include`
+
+SCons can be invoked either within a specific package's directory to compile only that package or within the `ScienceTools` directory to compile the entirety of the Fermitools.  SCons will need to be provided with the locations of libraries which are necessary dependencies for the package that it is attempting to build.
+
+**Note:** Because the `--deps-only` flag installs the *runtime* dependencies of the Fermitools as opposed to the *build* dependencies, you may need to install additional libraries into your development environment.  
 
 ## Conda Build ##
 
