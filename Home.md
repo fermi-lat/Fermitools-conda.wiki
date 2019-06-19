@@ -15,3 +15,5 @@ The purpose of this wiki is to detail the structure and use of the new Fermitool
 * [How to Analyze Fermi Data](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/)
 
 If you feel something is missing from this Wiki please let a project maintainer know.
+
+The current version of the Fermitools is 1.0.7 released on 06/19/2019
