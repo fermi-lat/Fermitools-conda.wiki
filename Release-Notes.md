@@ -1,6 +1,11 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.0.9 (2019-07-01)
+
+### Bug Fixes
+  * Fixed critical interface issue with Fermitools version reporting in pyLikelihood (https://github.com/fermi-lat/Fermitools-conda/issues/37)
+
 ## 1.0.7 (2019-06-19)
 
 ### Bug Fixes
