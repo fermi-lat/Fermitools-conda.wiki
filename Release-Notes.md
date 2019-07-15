@@ -1,6 +1,11 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.0.10 (2019-07-15)
+
+### Features
+  * Added PLSuperExpCutoff2 model to modeleditor (https://github.com/fermi-lat/modelEditor/issues/2)
+
 ## 1.0.9 (2019-07-01)
 
 ### Bug Fixes
