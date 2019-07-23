@@ -97,3 +97,23 @@ This command tells conda build to pull required dependencies as outlined in the 
 
 The build takes a little while to execute so sit tight as conda build does its stuff.  Conda build will install dependencies (as outlined in meta.yaml), execute the build.sh script, and package the compiled binaries with necessary metadata (again from the meta.yaml file).  At the end of the build, should it complete successfully, conda build will display an upload command with a path to the location of the build.  Congratulations!  You've just built and packaged the Fermitools conda distribution.  The upload command will upload the packaged binaries to the Anaconda Cloud.  Don't do this unless you know what you are doing and/or have the blessing of the Fermi-LAT software development team.
 
+## Fermitools Tagging/Versioning
+
+### Versioning
+When we decide to generate a build for release an FSSC developer will update the version string of Fermitools to to reflect what changes have been made.  This change will occur in the Fermitools-conda meta.yaml file, which updates the metadata of the binary which will be uploaded to the Fermi Anaconda Cloud channel for distribution, and will be used in the tagging of the Fermitools constituent package repositories in the Fermi-Lat github.com organization using repoman's mass tagging ability.  Release tags will be of the form: Fermitools-x.x.x
+
+The first public release started the Fermitools at version Fermitools-1.0.0.  The FSSC uses the convention:
+
+v.r.p->version.revision.patch->Major Update.Minor Update.Patch
+
+Major Update: Iteration implies large functionality changes, new tools introduced, api changes, or other major change
+
+Minor Update: Iteration implies new data files/models, updates to specific individual tools, technical changes that obviously change the user interface (to a smaller extent than a major change, etc.)
+
+Patch: Iteration implies bug fixes/patches to technical problems brought to the attention of the developers
+
+### Tagging
+
+Tagging will occur at multiple stages within the development process.  Every pipeline build will be tagged with the same version number but with a differing build number in order to differentiate between the versions.  All versions tagged during development will indicate that the codebase included in the build is in the development stage.
+
+Releases will be tagged just before release to the public with a tag of the form `Fermitools-xx.xx.xx`
