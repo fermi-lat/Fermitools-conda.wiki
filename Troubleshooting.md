@@ -46,6 +46,15 @@ That is because many of the pulsar tools have been deprecated and removed from t
 
 ## Other Messages or Errors
 
+### Caught St13runtime_error at the top level: RoiCuts::sortCuts:
+
+This error occurs when a tool such as gtexpmap finds duplicate DSS keywords in the FITS header, so you must delete one of the duplicated keywords. After that you must change the keyword NDSKEYS to reflect the surviving number of DSS keywords. You also must renumber the remaining keywords so that the numbering is consecutive and the max is the same as the total number, otherwise the tool will fail. You can use the FTOOL fv to accomplish this, but other FTOOLS such as fmodhead or fparkey should also work.
+
+To avoid this error, when using gtselect be certain to match the following parameters to the exact values used when extracting the data from the LAT data server:
+ * Minimum and maximum event energies
+ * RA and DEC positions for the acceptance cone
+ * Tmin and Tmax in MET
+
 ### CALDB File Not Found Error
 
 You may encounter the error `Caught St13runtime_error at the top level: File not found:` when running some tools, like gtexpcube2 or gtsuntemp.  This error occurs when the `irfs` input parameter is set to CALDB, and the optional input counts map is set to `none`.  The problem is that CALDB cannot find the EVENT_CLASS keyword in any of the input files and cannot determine the proper IRF to use.  In these cases, you must explicitly set the IRF to use (e.g., P8R3_SOURCE_V2).  Note the `irfs` parameter may be a hidden option on some tools.  Future versions of the tools will make the error message more explicit.
