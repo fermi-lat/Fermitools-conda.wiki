@@ -21,7 +21,9 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
     * Move pipeline to Micrsoft Azure.
 * 2019 Q4 Python 3 transition 
     * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
-    * Maybe iterate major version number to 2.0.0.
+    * Will require changes to SWIG and SCons
+    * Make necessary syntax updates
+    * Maybe iterate major version number to 2.0.0
 
 # Long term changes
 
