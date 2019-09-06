@@ -11,11 +11,15 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
 * 2019 Q1 Patch release 
     * Fix problem with gtsrcmaps not working ([Likelihood #10](https://github.com/fermi-lat/Likelihood/issues/10)).
     * Include other likelihood fixes by Eric.
-* 2019 Q2 Feature Release
+* 2019 Q3 Feature Release
     * Improve handling of energy dispersion (JIRA LK-141).
     * Added gtdrm to write energy dispersion matrix (JIRA LK-143).
     * Add other TBD enhancements or bug fixes.
-* 2019 Q3 Python 3 transition 
+* 2019 Q3 C++11 Compatibility Release
+    * Make the tools C++11 compatible
+    * Will no longer need cf201901 conda label
+    * Move pipeline to Micrsoft Azure.
+* 2019 Q4 Python 3 transition 
     * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
     * Maybe iterate major version number to 2.0.0.
 
@@ -36,4 +40,4 @@ These are ideas that should be done but may take a long time.  They could be wor
   * Will provide additional layer of testing and automatically generate products that can be put on web version.
 * Improve/fix gtorbsim. 
 * Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
-* Get Mac VMs working in Jenkins pipeline.
+
