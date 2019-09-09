@@ -34,6 +34,7 @@ These are ideas that should be done but may take a long time.  They could be wor
     * This would speed up our builds and unit tests.
 * Improve unit tests
     * Separate flyweight and integration tests. Improve reporting.
+    * Possibly use some of the analysis threads that have been converted to python notebooks.
 * Change to use Conda 5. What will be required for this?
 * Support alternate distribution mechanisms, e.g., pip, brew, apt-get, etc.
 * Better fermipy integration.
