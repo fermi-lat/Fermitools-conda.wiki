@@ -18,6 +18,7 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
 * 2019 Q3 C++11 Compatibility Release
     * Make the tools C++11 compatible
     * Will no longer need cf201901 conda label
+    * These changes are prerequisites for the transition to Python 3
     * Move pipeline to Micrsoft Azure.
 * 2019 Q4 Python 3 transition 
     * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
