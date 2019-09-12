@@ -18,13 +18,14 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
 * 2019 Q3 C++11 Compatibility Release
     * Make the tools C++11 compatible
     * Will no longer need cf201901 conda label
-    * These changes are prerequisites for the transition to Python 3
-    * Move pipeline to Micrsoft Azure.
+    * These changes are prerequisites for the transition to Python 3.
+    * Move pipeline to Microsoft Azure.
 * 2019 Q4 Python 3 transition 
+    * Python 2 will be [sunset](https://www.python.org/doc/sunset-python-2/) on January 1, 2020.
     * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
-    * Will require changes to SWIG and SCons
-    * Make necessary syntax updates
-    * Maybe iterate major version number to 2.0.0
+    * Require changes to [SWIG](http://www.swig.org/) and [SCons](https://scons.org/) as used currently.
+    * Code will have be to scanned and fixed for the various syntax changes.
+    * Iterate major version number to 2.0.0.
 
 # Long term changes
 
