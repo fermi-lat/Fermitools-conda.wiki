@@ -8,7 +8,7 @@ The release of each version of the Fermitools will be announced on the [fermi-so
  * A new tool called [gtdrm](https://raw.githubusercontent.com/fermi-lat/fermitools-fhelp/master/gtdrm.txt) has been added. It estimates the energy dispersion matrix for the energy binning that you are using and can be used to evaluate the size of the effect and help you decide how many bins to use. 
 
 ### Bug Fixes
- * Updated the fhelp files to add missing parameters.
+ * Updated the [fhelp](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/references.html) files to add missing parameters.
  * Restored the "modeleditor" wrapper around ModelEditor.py that was missing from previous  Fermitools releases. 
 
 ### Caveats
