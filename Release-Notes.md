@@ -1,6 +1,21 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.2.0 (2019-10-03) ##
+
+### Features
+ * The release contains a major update to the implementation of the energy dispersion correction method in the Fermitools.  It can now take into account the interplay between the energy dispersion and PSF.  Please read the [usage recommendations and details](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/Pass8_edisp_usage.html) and the caveats below. 
+ * A new tool called [gtdrm](https://raw.githubusercontent.com/fermi-lat/fermitools-fhelp/master/gtdrm.txt) has been added. It estimates the energy dispersion matrix for the energy binning that you are using and can be used to evaluate the size of the effect and help you decide how many bins to use. 
+
+### Bug Fixes
+ * Updated the fhelp files to add missing parameters.
+ * Restored the "modeleditor" wrapper around ModelEditor.py that was missing from previous  Fermitools releases. 
+
+### Caveats
+ * The gtobssim cannot use the energy dispersion correction method implemented in this release but can still use the previous correction method.
+ * Any gtlike and pyLikehood analysis with edisp_bins > 0 using a source map file or exposure map file that does not include the extra energy bins will abort and give you a message explaining that you need to remake the offending file.
+ * You may encounter a "missing parameter" error due to the addition of the edisp_bins parameter in several likelihood tools.  You should remove the old parameter files (usually in your $HOME/pfiles directory).  Running the tool again will install an updated parameter file.
+
 ## 1.0.10 (2019-07-15)
 
 ### Features
