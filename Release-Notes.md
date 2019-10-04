@@ -1,6 +1,11 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.2.1 (2019-10-04) ##
+
+### Bug Fixes
+ * A bug which was preventing updated parameter files from installing has been fixed.
+
 ## 1.2.0 (2019-10-03) ##
 
 ### Features
