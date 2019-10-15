@@ -34,7 +34,7 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 That is because many of the pulsar tools have been deprecated and removed from the Fermitools.  They were not being used by the pulsar community and have not really had anyone to support them for a while.  The pulsar community instead uses tools like [tempo2](https://www.atnf.csiro.au/research/pulsar/tempo2/) or [PRESTO](https://www.cv.nrao.edu/~sransom/presto/).  Please look into using those tools for pulsar analysis. 
 
 ## ModelEditor
-* If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via pip.  For instructions on how to do this see the [Additional Software](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions#additional-software) section of the Installation Instructions.
+* If ModelEditor fails to launch, make sure that you have the pyDS9 package installed via conda.  For instructions on how to do this see the [Additional Software](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions#additional-software) section of the Installation Instructions.
 
 ## gtburst
 * If gtburst is throwing the error `OSError: [Errno 2] No such file or directory: '~/.gtburst/gtburstGUI.conf'`: Check the `~/.gtburst` directory for a file named `gtburstGUI.conf.db`.  Copying this file to `~/.gtburst/gtburstGUI.conf` seems to fix the issue
