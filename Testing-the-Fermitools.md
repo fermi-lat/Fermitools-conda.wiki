@@ -1,14 +1,14 @@
 This page is for software testers of the Fermitools conda package. When testing these development tools, we recommend creating a separate conda environment to avoid overwriting your current installation. 
 
-We take special care to separate our testing versions and release candidates from the production code. These are stored in the `alpha` and `beta` labels in the [fermi conda channel](https://anaconda.org/fermi/fermitools/files). Do not use these labels unless you intend to test potential broken software!
+We take special care to separate our testing versions and release candidates from the production code. These are stored in the `dev`, `alpha`, and `beta` labels in the [fermi conda channel](https://anaconda.org/fermi/fermitools/files). Do not use these labels unless you intend to test potential broken software!
 
 ## Setting up a test version of the Fermitools ##
 
 To obtain the latest Fermitools alpha release and set it up in a fresh environment (which we will call fermi_dev but you can name whatever you want), use the command:
 
-`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/alpha -c fermi fermitools`
+`conda create -n fermi_dev -c conda-forge/label/cf201901 -c fermi/label/dev -c fermi fermitools`
 
-Similarly, use the `beta` label to get the latest beta release. 
+Similarly, use the `alpha` or `beta` label to get the latest beta release. 
 
 After solving the environment, it may look like conda is going to install all the dependencies again, but if you already have a version the Fermitools installed, it will only download and install the changed ones. 
 
@@ -18,7 +18,7 @@ You can then activate the new environment using
 
 If you already have a Conda environment set up that you would like to test in, you can install the tools directly into your active environment using the following command:
 
-`conda install -c conda-forge/label/cf201901 -c fermi/label/<alpha|beta> fermitools`
+`conda install -c conda-forge/label/cf201901 -c fermi/label/<dev|alpha|beta> fermitools`
 
 You should then deactivate and reactivate the environment to make sure the changes take effect properly.
 
