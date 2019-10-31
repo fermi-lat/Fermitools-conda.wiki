@@ -44,3 +44,4 @@ When reporting errors, please include the following information:
 |[rspgen](https://github.com/fermi-lat/rspgen/issues)|gtrspgen|
 |[sourceIdentify](https://github.com/fermi-lat/sourceIdentify/issues)|gtsrcid|
 |[timeSystem](https://github.com/fermi-lat/timeSystem/issues)|gtbary|
+|[fermitools-fhelp](https://github.com/fermi-lat/fermitools-fhelp/issues)|fhelp files|
