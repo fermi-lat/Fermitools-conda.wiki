@@ -152,6 +152,6 @@ To add a new spectral model to the tools the following repositories need to be u
 
 This file needs to have the new header file for the model added as a `#include` reference.  An `funcfactory` reference to the new the new model in function `addFunctionPrototypes(optimizers::FunctionFactory * funcFactory)` also needs to be added.  Use the previous model entries as templates.
 
-## modeleditor
+## modelEditor
 
-Modeleditor needs to be updated in order to include the new model.  The following files should be modified:
+ModelEditor needs to be updated in order to include the new model.  This is done by updating the `Spectrum.py` file in the modelEditor package.  The Spectrum class in that file has a _defaultParameters object that lists all the models and the values of their default parameters.  Simply add the new model to this list.
