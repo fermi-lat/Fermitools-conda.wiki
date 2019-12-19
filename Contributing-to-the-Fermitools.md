@@ -133,3 +133,17 @@ Developers may tag their individual repositories with any schema they like.  How
 2. Alert FSSC staff about the requested change
 3. Submit a PR to pull the change into master
 This file specifies the default tags that repoman pulls when performing a Fermitools checkout.  Once a release occurs all listed tags in the `packagelist.txt` will be updated to the last release tag.
+
+# Adding a new model
+
+To add a new spectral model to the tools the following repositories need to be updated in addition to the standard Likelihood updates:
+
+## pyExposure
+
+`pyExposure/src/gtexposure/gtexposure.cxx`
+
+This file needs to have the new header file for the model added as a `#include` reference.  An `m_funcfactory` reference to the new the new model in function `GtExposure::prepareFunctionFactory()` also needs to be added.  Use the previous model entries as templates.
+
+## modeleditor
+
+Modeleditor needs to be updated in order to include the new model.  The following files should be modified:
