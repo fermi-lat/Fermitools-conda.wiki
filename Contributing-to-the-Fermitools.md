@@ -136,13 +136,19 @@ This file specifies the default tags that repoman pulls when performing a Fermit
 
 # Adding a new model
 
-To add a new spectral model to the tools the following repositories need to be updated in addition to the standard Likelihood updates:
+To add a new spectral model to the tools the following repositories need to be updated:
+
+## Likelihood
+
+The model definitions must be added to a header file and committed to the `Likelihood/Likelihood` directory.
+The implementation of the model functions must be added to a `.cxx` file and committed to the `Likelihood/src` directory.
+`Likelihood/src/AppHelpers.cxx` must be modified to add the new header file for the model as a `#include` reference.  An `m_funcfactory` reference to the new the new model in function `GtExposure::prepareFunctionFactory()` also needs to be added.  Use the previous model entries as templates.
 
 ## pyExposure
 
 `pyExposure/src/gtexposure/gtexposure.cxx`
 
-This file needs to have the new header file for the model added as a `#include` reference.  An `m_funcfactory` reference to the new the new model in function `GtExposure::prepareFunctionFactory()` also needs to be added.  Use the previous model entries as templates.
+This file needs to have the new header file for the model added as a `#include` reference.  An `funcfactory` reference to the new the new model in function `addFunctionPrototypes(optimizers::FunctionFactory * funcFactory)` also needs to be added.  Use the previous model entries as templates.
 
 ## modeleditor
 
