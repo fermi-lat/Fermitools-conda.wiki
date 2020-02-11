@@ -1,6 +1,18 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 1.2.23 (2020-02-11) ##
+
+### Bug Fixes
+ * Parameter files have been updated to properly handle Energy Dispersion update options
+ * Likelihood convergence problems reported in Likelihood Issue #51 (https://github.com/fermi-lat/Likelihood/issues/51) have been patched
+ * RHEL6 support restored
+
+### Additional Features
+ * PowerLawSuperExpCutoff3 model support has been added to the tools
+ * Additional NewMinuit output functionality has been added
+ * RadialDisk model support added to ModelEditor
+
 ## 1.2.1 (2019-10-04) ##
 
 ### Bug Fixes
