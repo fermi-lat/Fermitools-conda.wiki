@@ -3,15 +3,15 @@ The release of each version of the Fermitools will be announced on the [fermi-so
 
 ## 1.2.23 (2020-02-11) ##
 
-### Bug Fixes
- * Parameter files have been updated to properly handle Energy Dispersion update options
- * Likelihood convergence problems reported in Likelihood Issue #51 (https://github.com/fermi-lat/Likelihood/issues/51) have been patched
- * RHEL6 support restored
+Features 
+* NewMinuit can now report fit convergence status similar to that for Minuit (https://github.com/fermi-lat/optimizers/issues/6)
+* Added new PLSuperExpCutoff3 model.
+* Added support for RadialDisk model to ModelEditor (https://github.com/fermi-lat/Fermitools-conda/issues/51)
 
-### Additional Features
- * PowerLawSuperExpCutoff3 model support has been added to the tools
- * Additional NewMinuit output functionality has been added
- * RadialDisk model support added to ModelEditor
+Bug Fixes
+* Fixed convergence issues reported in (https://github.com/fermi-lat/Likelihood/issues/51)
+* RHEL6 support restored (https://github.com/fermi-lat/Fermitools-conda/issues/50)
+* Parameter files have been updated to properly handle Energy Dispersion update options.
 
 ## 1.2.1 (2019-10-04) ##
 
