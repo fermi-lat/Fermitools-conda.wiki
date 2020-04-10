@@ -134,16 +134,14 @@ Developers may tag their individual repositories with any schema they like.  How
 3. Submit a PR to pull the change into master
 This file specifies the default tags that repoman pulls when performing a Fermitools checkout.  Once a release occurs all listed tags in the `packagelist.txt` will be updated to the last release tag.
 
-# Adding a new model
+# Adding a New Model
 
 To add a new spectral model to the tools the following repositories need to be updated:
 
 ## Likelihood
 
 * The model definitions must be added to a header file and committed to the `Likelihood/Likelihood` directory.
-
 * The implementation of the model functions must be added to a `.cxx` file and committed to the `Likelihood/src` directory.
-
 * `Likelihood/src/AppHelpers.cxx` must be modified to add the new header file for the model as a `#include` reference.  An `m_funcfactory` reference to the new the new model in function `GtExposure::prepareFunctionFactory()` also needs to be added.  Use the previous model entries as templates.
 
 ## pyExposure
@@ -152,7 +150,7 @@ To add a new spectral model to the tools the following repositories need to be u
 
 This file needs to have the new header file for the model added as a `#include` reference.  An `funcfactory` reference to the new the new model in function `addFunctionPrototypes(optimizers::FunctionFactory * funcFactory)` also needs to be added.  Use the previous model entries as templates.
 
-## modelEditor
+## ModelEditor
 
 ModelEditor needs to be updated in order to include the new model.  This is done by updating the `Spectrum.py` file in the modelEditor package.  The Spectrum class in that file has a _defaultParameters object that lists all the models and the values of their default parameters.  Simply add the new model to this list.
 
