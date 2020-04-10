@@ -144,6 +144,11 @@ To add a new spectral model to the tools the following repositories need to be u
 * The implementation of the model functions must be added to a `.cxx` file and committed to the `Likelihood/src` directory.
 * `Likelihood/src/AppHelpers.cxx` must be modified to add the new header file for the model as a `#include` reference.  An `m_funcfactory` reference to the new the new model in function `GtExposure::prepareFunctionFactory()` also needs to be added.  Use the previous model entries as templates.
 
+## pyLikelihood
+
+* `pyLikelihood/src/pyLikelihood.i` should be modified to include the model in two places.   First, it should '#include' the header file that define the model; second you should also add a '%include Likelihood/Filename.h' directive to instruct swig to include the file in the python bindings. 
+
+
 ## pyExposure
 
 `pyExposure/src/gtexposure/gtexposure.cxx`
