@@ -155,3 +155,7 @@ This file needs to have the new header file for the model added as a `#include` 
 ## modelEditor
 
 ModelEditor needs to be updated in order to include the new model.  This is done by updating the `Spectrum.py` file in the modelEditor package.  The Spectrum class in that file has a _defaultParameters object that lists all the models and the values of their default parameters.  Simply add the new model to this list.
+
+## Documentation
+
+The FSSC [Source Model Definitions](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/source_models.html) page will need to be updated with the mathematical model definition (in latex) and the XML model definition.
