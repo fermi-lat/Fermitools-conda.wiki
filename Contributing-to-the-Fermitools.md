@@ -162,3 +162,13 @@ ModelEditor needs to be updated in order to include the new model.  This is done
 ## Documentation
 
 The FSSC [Source Model Definitions](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/source_models.html) page will need to be updated with the mathematical model definition (in latex) and the XML model definition.
+
+# Updating the CALDB
+
+The Fermitools use a calibration database that is fully encapsulated within the software itself.  The database itself is located within the `irfs` repository in [`irfs/caldb`](https://github.com/fermi-lat/irfs/tree/master/caldb).  
+
+**Note:** The `caldb_release` directory is deprecated and will be removed from the `master` branch in future updates.  Right now it is maintained for historical reasons related to the glastrelease build.
+
+In order to update the CALDB the following steps must be taken _in order_.  All changes should be made on a separate branch and thoroughly tested before merging.
+
+## U
