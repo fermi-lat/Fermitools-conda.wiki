@@ -181,6 +181,15 @@ The IRFs are kept within three subdirectories of `irfs/caldb/CALDB/data/glast/la
 
 The `caldb.indx` file provides the caldb with a complete list of valid irfs and their properties.  In order for the caldb to know that the new irfs exist and properly select them on demand this file needs to be updated with the new irfs.  There is a script named `update_caldb_indx.py` in `irfs/caldb/python` which can be used to assist this process.  To use the script, update it first with the suffix of the new files (e.g. "P8R3_SOURCE_V3").  After updating the suffixes, call the script from the `irfs/caldb/CALDB/data/glast/lat/bcf/` directory to have it iterate through the irf directories and update the `caldb.indx` file.
 
+## Make updated IRF Index
+
+The `irf_index.fits` file in  contains a list of IRFs and their evclass/evtype bitmask value conversions.  The `make_irf_index.py` in `irfs/caldb/python` assists in updating this file.  To use the script, update the `irf_index.txt` file in the python directory to include the new irfs.  **Maintain the order of the irfs to ensure that the correct values are assigned to the irfs.**
+
+Run the script in the python directory.  The script will read the list of irfs and mappings from the text file and produce a file named `irf_index_candidate.fits`.  Verify that this file has been updated properly using a tools such as `fv` and, once verified, rename it to `irf_index.fits` and replace the old version of the file in `irfs/caldc/CALDB/data/glast/lat/bcf/` with this new version.
+
+## Common Pitfalls
+
+After the 
 
 
  
