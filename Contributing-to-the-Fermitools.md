@@ -179,6 +179,8 @@ The IRFs are kept within three subdirectories of `irfs/caldb/CALDB/data/glast/la
 
 ## Add new files to the caldb index
 
-The `caldb.indx` file provides the caldb with a complete list of valid irfs and their properties.  In order for the caldb to know that the new irfs exist and properly select them on demand this file needs to be updated with the new irfs.  There is a script named `update_caldb_indx.py` in `irfs/caldb/python` which can be used to assist this process  
+The `caldb.indx` file provides the caldb with a complete list of valid irfs and their properties.  In order for the caldb to know that the new irfs exist and properly select them on demand this file needs to be updated with the new irfs.  There is a script named `update_caldb_indx.py` in `irfs/caldb/python` which can be used to assist this process.  To use the script, update it first with the suffix of the new files (e.g. "P8R3_SOURCE_V3").  After updating the suffixes, call the script from the `irfs/caldb/CALDB/data/glast/lat/bcf/` directory to have it iterate through the irf directories and update the `caldb.indx` file.
+
+
 
  
