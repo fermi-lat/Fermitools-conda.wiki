@@ -169,6 +169,16 @@ The Fermitools use a calibration database that is fully encapsulated within the 
 
 **Note:** The `caldb_release` directory is deprecated and will be removed from the `master` branch in future updates.  Right now it is maintained for historical reasons related to the glastrelease build.
 
-In order to update the CALDB the following steps must be taken _in order_.  All changes should be made on a separate branch and thoroughly tested before merging.
+In order to update the CALDB the following steps must be taken _in order_.  All changes should be made on a separate branch and thoroughly tested before merging. 
 
-## U
+**To update the CALDB one must have the FTOOLS installed, as the tool `udcif` must be accessible for this process**
+
+## Update IRF Files
+
+The IRFs are kept within three subdirectories of `irfs/caldb/CALDB/data/glast/lat/bcf/`:  `ea`, `edisp`, and `psf`.  Add the new irfs to the appropriate subdirectories.  Based on nomenclature it should be obvious which irfs go in which directory.  **The new irfs should comply with the existing naming scheme.  This is very important.**  If the new irf names are in a different format than the existing irfs this must be corrected before updating the caldb.
+
+## Add new files to the caldb index
+
+The `caldb.indx` file provides the caldb with a complete list of valid irfs and their properties.  In order for the caldb to know that the new irfs exist and properly select them on demand this file needs to be updated with the new irfs.  There is a script named `update_caldb_indx.py` in `irfs/caldb/python` which can be used to assist this process  
+
+ 
