@@ -189,7 +189,10 @@ Run the script in the python directory.  The script will read the list of irfs a
 
 ## Common Pitfalls
 
-After the 
+Sometimes caldb index update script splits the path of the new irfs in the filepath column of the updated `caldb.indx`.  This can cause issues with the caldb finding the locations of files.  
+
+Make sure that the irf_index and caldb.indx agree in their filelist.  If files appear in one but not the other the caldb will crash when attempting to find valid irfs.
+
 
 
  
