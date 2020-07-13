@@ -1,0 +1,76 @@
+# Developing without conda-build
+
+Normally to build the tools for release a developer would follow the `conda-build` procedures to automatically handle all that follows. However this method is redundant, slow and poorly suited for an iterative development and debugging style. Consequently we break the procedure into its component parts and enable each of them to be performed independently.
+
+# Development Requirements
+
+The Fermitools is a compiled conda package written in C++ and python for MacOSX and Linux operating systems. To build the tools you will need:
+
+- A Linux or MacOSX based system
+- An anaconda distribution (Miniconda 2 or 3 will suffice)
+- fermi-repoman: `conda install -c fermi fermi-repoman
+- If using MacOSX you will need to install Xcode, or acquire the [OSX SDK](https://docs.conda.io/projects/conda-build/en/latest/resources/compiler-tools.html#macos-sdk).
+
+# Conda Build-time Externals
+
+ Before building the tools the user must create a special conda environment for development and install into that environment all such external packages as are dependencies for the fermitools. These "Build dependencies" or "Build externals" can be acquired in various ways, but the most straightforward is to copy them explicitly from a successful past build of the tools. The exact mechanism for which has been coded into a suite of scripts available at [fermi_dev_scripts](https://github.com/fermi-lat/fermi_dev_scripts).
+
+## Set needed Environment Variables
+
+The development scripts read variables from the user's environment. These may be customized for your target REF, environment and hardware, etc.
+
+```
+# Linux
+export FERMI_REF=TestTag-1.9.9
+export FERMI_CONDA_ENV=my_fermi_env
+export CPU_COUNT=4
+```
+
+```
+# MacOSX
+export FERMI_REF=TestTag-1.9.9
+export FERMI_CONDA_ENV=my_fermi_env
+export CPU_COUNT=4
+export CONDA_BUILD_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk  
+export MACOSX_DEPLOYMENT_TARGET=10.9
+```
+
+On MacOSX you must set your `CONDA_BUILD_SYSROOT` and `MACOSX_DEPLOYMENT_TARGET` variables. If left unset they will be defaulted to the values below.
+[MacOSX builds require an Xcode SDK file.](https://docs.conda.io/projects/conda-build/en/latest/resources/compiler-tools.html#macos-sdk)
+
+## Create a conda environment populated with build-time dependencies (Explicit).
+
+Create a conda environment from the exact dependency tarballs used to create the original build environment.
+
+```
+./conda_fermi_build_deps_explicit.sh
+conda activate my_fermi_env
+```
+
+The scripts avail themselves of the conda package manager's `--explicit` flag to download tarballs from the URLs stored in a text file. This file is located in the fermi-lat github organization under one of 2 repositories: [Fermitools-explicit-build-deps-linux](https://github.com/fermi-lat/Fermitools-explicit-build-deps-linux) [Fermitools-explicit-build-deps-macosx](https://github.com/fermi-lat/Fermitools-explicit-build-deps-macosx) with a git tag indicating which release it was compiled for.
+
+The files and tags are uploaded automatically by the Azure Pipelines automated build pipeline.
+
+# Obtain Sources and Build the Tools
+
+Sources for the fermitools are spread across multiple repositories in the fermi-lat github organization. In order to obtain them we have a repoman stage of the build script that optionally checks out the sources with a branch, tag, or commit hash taken from the `$FERMI_REF` environment variable. The exact list of packages to checkout is stored in [Fermitools-conda](https://github.com/fermi-lat/Fermitools-conda) under the [packageList.txt](https://github.com/fermi-lat/Fermitools-conda/blob/extensive_tagging/packageList.txt) file.
+
+## Optional Repoman checkout and scons build
+
+```
+./build.sh
+```
+
+## Disable Repoman checkout during the build
+
+```
+export FERMI_NO_CHECKOUT=true
+./build.sh
+```
+
+## Disable SCONS Install step during the build
+
+```
+export FERMI_NO_INSTALL=true
+./build.sh
+```
