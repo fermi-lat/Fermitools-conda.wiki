@@ -43,7 +43,7 @@ On MacOSX you must set your `CONDA_BUILD_SYSROOT` and `MACOSX_DEPLOYMENT_TARGET`
 Create a conda environment from the exact dependency tarballs used to create the original build environment.
 
 ```
-./conda_fermi_build_deps_explicit.sh
+./conda_fermi_deps_explicit.sh
 conda activate my_fermi_env
 ```
 
