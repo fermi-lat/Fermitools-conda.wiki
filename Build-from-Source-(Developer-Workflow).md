@@ -55,7 +55,7 @@ MACOSX_DEPLOYMENT_TARGET=10.9
 ## FERMI_REF
 
 In git a _ref_ is a commit SHA, branch name, or git tag. Our system is designed to share branches and tags across multiple repositories.
-Each release and official beta of the Fermitools is automatically assigned a git tag in the fermi-lat github organization by our automated build pipeline. These tags follow the format `Fermitools-X.X.X`. Choose a common Tag or branch name and use that as your base for building dependencies.
+Each release and official beta of the Fermitools is automatically assigned a git tag in the fermi-lat github organization by our automated build pipeline. These tags follow the format `Fermitools-X.X.X`. Choose a common Tag or branch name and use that as your base for building dependencies. [The list of generated tagnames can be found here](https://github.com/fermi-lat/Fermitools-conda/tags)
 
 ## Set needed Environment Variables
 
