@@ -15,20 +15,25 @@ The Fermitools is a compiled conda package written in C++ and python for MacOSX 
 
  Before building the tools the user must create a special conda environment for development and install into that environment all such external packages as are dependencies for the fermitools. These "Build dependencies" or "Build externals" can be acquired in various ways, but the most straightforward is to copy them explicitly from a successful past build of the tools. The exact mechanism for which has been coded into a suite of scripts available at [fermi_dev_scripts](https://github.com/fermi-lat/fermi_dev_scripts).
 
+## FERMI_REF
+
+In git a _ref_ is a commit SHA, branch name, or git tag. Our system is designed to share branches and tags across multiple repositories.
+Each release and official beta of the Fermitools is automatically assigned a git tag in the fermi-lat github organization by our automated build pipeline. These tags follow the format `Fermitools-X.X.X`. Choose a common Tag or branch name and use that as your base for building dependencies.
+
 ## Set needed Environment Variables
 
 The development scripts read variables from the user's environment. These may be customized for your target REF, environment and hardware, etc.
 
 ```
 # Linux
-export FERMI_REF=TestTag-1.9.9
+export FERMI_REF=Fermitools-2.0.0
 export FERMI_CONDA_ENV=my_fermi_env
 export CPU_COUNT=4
 ```
 
 ```
 # MacOSX
-export FERMI_REF=TestTag-1.9.9
+export FERMI_REF=Fermitools-2.0.0
 export FERMI_CONDA_ENV=my_fermi_env
 export CPU_COUNT=4
 export CONDA_BUILD_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk  
