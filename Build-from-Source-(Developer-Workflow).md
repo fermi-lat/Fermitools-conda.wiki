@@ -12,7 +12,7 @@ The Fermitools is a compiled conda package written in C++ and python for MacOSX 
 - If using MacOSX you will need to install Xcode, or acquire the [OSX SDK](https://docs.conda.io/projects/conda-build/en/latest/resources/compiler-tools.html#macos-sdk).
 
 # Quick Linux build example
-Here is a quick overview example of the steps involved in preparing, downloading and building the tools from source. This example applies to linux only, there is an additional complication for macosx systems described below.
+Here is a quick overview example of the steps involved in preparing, downloading and building the tools from source. This example applies to linux only, there is an additional complication for macosx systems [described below](#mac-build-complications).
 
 1. Prepare your anaconda build environment, install fermi-repoman and download the fermi_dev_scripts
 ```
@@ -36,7 +36,7 @@ source fermi_dev_scripts/build.sh
 
 ### Mac build complications
 
-Building from source on MacOSX requires additional steps. First,[MacOSX builds require an Xcode SDK file.](https://docs.conda.io/projects/conda-build/en/latest/resources/compiler-tools.html#macos-sdk), commonly this can be acquired by installing the latest version of XCode. Additionally you must point the build to this SDK by setting your `CONDA_BUILD_SYSROOT` environment variable. On most commonly configured systems the XCode SDKs are installed at `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk`
+Building from source on MacOSX requires additional steps. First, [MacOSX builds require an Xcode SDK file.](https://docs.conda.io/projects/conda-build/en/latest/resources/compiler-tools.html#macos-sdk), commonly this can be acquired by installing the latest version of XCode. Additionally you must point the build to this SDK by setting your `CONDA_BUILD_SYSROOT` environment variable. On most commonly configured systems the XCode SDKs are installed at `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk`
 
 Also required is the `MACOSX_DEPLOYMENT_TARGET` environment variable, of which only 10.9 is supported. 
 
