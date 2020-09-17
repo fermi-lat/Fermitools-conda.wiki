@@ -14,7 +14,7 @@ The Fermitools is a compiled conda package written in C++ and python for MacOSX 
 # Quick Linux build example
 Here is a quick overview example of the steps involved in preparing, downloading and building the tools from source. This example applies to linux only, there is an additional complication for macosx systems.
 
-1. Prepare your build environment, download anaconda and install fermi-repoman
+1. Prepare your anaconda build environment, install fermi-repoman and download the fermi_dev_scripts
 ```
 conda install -c fermi fermi-repoman
 git clone https://github.com/fermi-lat/fermi_dev_scripts.git
