@@ -20,7 +20,7 @@ conda install -c fermi fermi-repoman
 git clone https://github.com/fermi-lat/fermi_dev_scripts.git
 ```
 
-2. create a conda environment with necessary dependencies
+2. Create a conda environment populated with necessary dependencies
 ```
 export FERMI_REF=Fermitools-2.0.0
 export FERMI_CONDA_ENV=my_fermi_env
