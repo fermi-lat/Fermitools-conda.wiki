@@ -4,7 +4,7 @@ As part of a major development cycle overhaul undertaken by the [FSSC](https://f
 
 Once you have installed the Fermitools, you may want to check the [FSSC's documentation](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/) for information about how to analyze Fermi data, including detailed [tutorials](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).
 
-If you have trouble with the installation, please see the [error reporting](https://github.com/fermi-lat/Fermitools-conda/wiki/Error-Reporting) page. 
+If you have trouble with the installation, first check the [Troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting) for possible solutions.  If you continue to have problems please see the [error reporting](https://github.com/fermi-lat/Fermitools-conda/wiki/Error-Reporting) page for instructions on how to report the issue to the Fermitools team. 
 
 # System Requirements
 
@@ -118,6 +118,3 @@ The FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/anal
 
 Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
-# Troubleshooting
-
-If you run into issues installing the tools first check the [Troubleshooting](#troubleshooting) page for possible solutions.  If no solution exists there for your problem please report the error to the Fermitools team via the instructions on the [Error Reporting](#error-reporting) page.
