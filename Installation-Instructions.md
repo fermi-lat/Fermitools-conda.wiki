@@ -33,9 +33,9 @@ where `</path/to/conda>` is replaced with the path to the top level directory of
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
-`conda create -n fermi -c conda-forge/label/cf201901 -c fermi fermitools`
+`conda create -n fermi -c conda-forge -c fermi fermitools`
 
-This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.  The label `cf201901` is currently required during installation to avoid mismatched symbol errors (see [User Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/User-Notes) for details). We hope to make this unnecessary in a future release of the Fermitools.
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
 
 Once this process is complete, use the following command to activate the environment:
 
@@ -55,7 +55,7 @@ You may want to install additional non-Fermitools software.  See [Additional Sof
 
 # Updating Existing Installation
 
-**These instructions DO NOT APPLY when updating from** `Fermitools 1.*` **to** `Fermitools 2.\*`.  `Fermitools 2.*` **must be installed in a new Python 3 environment.**
+**These instructions DO NOT APPLY when updating from** `Fermitools 1.*` **to** `Fermitools 2.*`.  `Fermitools 2.*` **must be installed in a new Python 3 environment.**
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
 
