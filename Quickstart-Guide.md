@@ -32,6 +32,8 @@ Where `</path/to/conda>` is replaced with the path to your installation of anaco
 
 ### Updating the Fermitools ###
 
+**These instructions DO NOT APPLY when updating from** `Fermitools 1.*` **to** `Fermitools 2.*`.  `Fermitools 2.*` **must be installed in a new Python 3 environment.**
+
 If you already have an existing installation of the Fermitools on your machine, you can update by activating the conda environment (usually named fermi) the tools are installed in and running the conda update command.
 
 `conda update -c conda-forge -c fermi fermitools`
