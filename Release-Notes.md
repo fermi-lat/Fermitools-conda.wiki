@@ -7,7 +7,7 @@ The release of each version of the Fermitools will be announced on the [fermi-so
 * **The Fermitools have been updated to use Python 3.  Python 2 has been sunset and is no longer supported.**
 * The CALDB has been updated to add P8R3_V3 IRFs.
   * These IRFs use an in-flight calibration method to change the PSF event type effective area (as a function of energy and incidence angle) in order to improve the agreement between the observed and predicted numbers of events.
-  * Please see that caveats at (https://fermi.gsfc.nasa.gov/ssc/data/analysis/p8r3v3.html).
+  * Please see that caveats at https://fermi.gsfc.nasa.gov/ssc/data/analysis/LAT_caveats.html.
   * Removed behavior that would automatically change selected IRFs to the latest version if only the version string had changed (e..g., change a call to P8R3_V2 IRFs to P8R3_V3).  Added a warning if you are using an old version of the IRFs. 
 * Added the PLSuperExpCutoff4 model.
 * ROOT has been updated to ROOT6. ROOT5 support has been deprecated.
