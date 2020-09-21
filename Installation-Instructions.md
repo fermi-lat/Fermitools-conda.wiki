@@ -27,7 +27,7 @@ Note that if you are using `csh` or `tcsh` (you can `echo $SHELL` to check), you
 
 `source </path/to/conda>/etc/profile.d/conda.csh`
 
-where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda2").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in (t)csh.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
+where `</path/to/conda>` is replaced with the path to the top level directory of the Anaconda installation (typically named something like "Miniconda3").  The conda.csh script sourced in the above line will allow Conda environments to activate properly when run in (t)csh.  You will need to re-source your .cshrc or .tcshrc file to ensure that the change takes effect in your current terminal session.
 
 # Installing the Fermitools
 
@@ -67,15 +67,15 @@ This will grab and install the most recent compatible version of Fermitools from
 
 To update the Fermitools data package to the latest version, run the following update command:
 
-`conda update -c conda-forge/label/cf201901 -c fermi fermitools-data`
+`conda update -c conda-forge -c fermi fermitools-data`
 
 # Obtaining a specific version
 
 If you need to install a specific version of the Fermitools, you can specify the version by setting the name of the package equal to the version number, like so:
 
-`conda create -n fermi -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
+`conda create -n fermi -c conda-forge -c fermi fermitools=<VERSION>` <br/>
 or <br/>
-`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<VERSION>` <br/>
+`conda install -c conda-forge -c fermi fermitools=<VERSION>` <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
@@ -83,11 +83,11 @@ Where \<VERSION\> is whatever version number you need to grab.  Note that in ord
 
 If for any reason you need to downgrade to a previous version of the tools you can do so with the command
 
-`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<version number>`
+`conda install -c conda-forge -c fermi fermitools=<version number>`
 
-Where `<version number>` is replaced with the version you want to install.  For example, if you wish to roll back to the very first Fermitools release you would use the command
+Where `<version number>` is replaced with the version you want to install.  For example, if you wish to roll back to the very first Fermitools Python3 release you would use the command
 
-`conda install -c conda-forge/label/cf201901 -c fermi fermitools=1.0.0`
+`conda install -c conda-forge -c fermi fermitools=2.0.0`
 
 To downgrade the Fermitools data package to a previous version, run the following command:
 
