@@ -55,9 +55,11 @@ You may want to install additional non-Fermitools software.  See [Additional Sof
 
 # Updating Existing Installation
 
+**These instructions _DO NOT APPLY_ when updating from Fermitools 1.* to Fermitools 2.*.  Fermitools 2.* must be installed in a new Python 3 environment.**
+
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
 
-`conda update -c conda-forge/label/cf201901 -c fermi fermitools`
+`conda update -c conda-forge -c fermi fermitools`
 
 This will grab and install the most recent compatible version of Fermitools from the fermi release channel.  After updating re-activate the conda environment to ensure that any changes to the activation script are properly sourced.
 
