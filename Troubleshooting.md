@@ -28,6 +28,12 @@ Having the PYTHONPATH or LD_LIBRARY_PATH set will likely not interfere with the 
 * You receive the message `cat: EOF: No such file or directory`  
 This message can happen when activating the tools in csh/tcsh environments.  It is a known issue with the csh activation script of the tools and is currently being patched.  This should not affect tool functionality.
 
+
+## Installation Issues
+
+* When attempting to install the tools dependency resolution seems stalled/never finishes.
+Try updating your version of conda and rerunning the installation.  This tends to solve the problem.
+
 ## Pulsar Tools
 
 * You get the message that the pulsar tools, like gtpsearch or gtpspec, are not found or installed. 
