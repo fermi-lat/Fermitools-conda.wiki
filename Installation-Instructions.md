@@ -55,7 +55,7 @@ You may want to install additional non-Fermitools software.  See [Additional Sof
 
 # Updating Existing Installation
 
-**These instructions _DO NOT APPLY_ when updating from Fermitools 1.* to Fermitools 2.*.  Fermitools 2.* must be installed in a new Python 3 environment.**
+**These instructions DO NOT APPLY when updating from Fermitools 1.* to Fermitools 2.*.  Fermitools 2.* must be installed in a new Python 3 environment.**
 
 To update an existing Fermitools installation simply activate the environment that the Fermitools are installed in (usually named `fermi`) and run the following update command:
 
