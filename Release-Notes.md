@@ -1,6 +1,33 @@
 
 The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
 
+## 2.0.0 (2020-09-21) ##
+
+### Features 
+* **The Fermitools have been updated to use Python 3.  Python 2 has been sunset and is no longer supported.**
+* The CALDB has been updated to add P8R3_V3 IRFs.
+* * These IRFs use an in-flight calibration method to change the PSF event type effective area (as a function of energy and incidence angle) in order to improve the agreement between the observed and predicted numbers of events.
+* * Please see that caveats at (https://fermi.gsfc.nasa.gov/ssc/data/analysis/p8r3v3.html).
+* * Removed behavior that would automatically change selected IRFs to the latest version if only the version string had changed (e..g., change a call to P8R3_V2 IRFs to P8R3_V3).  Added a warning if you are using an old version of the IRFs. 
+* Added the PLSuperExpCutoff4 model.
+* ROOT has been updated to ROOT6. ROOT5 support has been deprecated.
+* Fermitools now compiled with Conda provided compilers (`gcc 7.5.*` and `Clang 9.*`)
+* * `condaforge/label/cf201901` label replaced with `condaforge` in the Fermitools install command
+
+### Bug Fixes
+* Unnecessary warning messages about unspecified parameters have been fixed
+* Error thrown when attempting to use weighted likelihood with single energy bin analysis has been fixed
+* Conda FFTW3 headers are now handled properly
+* A bug creating extra unneeded keyword headers has been fixed
+* Overflow handling in the PLSuperExpCutoff3 model has been improved
+* Fixed error caused by nonvirtual destructor definition in FitScanner (https://github.com/fermi-lat/Likelihood/pull/78)
+* Par files for gteffbkg, gttsmap, gttscube, and gthealcube now properly include the edisp_bins parameter (https://github.com/fermi-lat/Likelihood/issues/55)
+* Bug fixed in Gaussian Error that was causing an issue with offsets in logLikelihood (https://github.com/fermi-lat/Likelihood/issues/89)
+* Issue with creating SEDs in unbinned mode fixed (https://github.com/fermi-lat/pyLikelihood/issues/16)
+* Problem restoring likelihood objects in Python interface fixed (https://github.com/fermi-lat/Likelihood/issues/76 and https://github.com/fermi-lat/pyLikelihood/issues/19)
+* Failure of gtexpmap fixed (https://github.com/fermi-lat/Likelihood/issues/70 and https://github.com/fermi-lat/Likelihood/issues/84) 
+
+
 ## 1.2.23 (2020-02-11) ##
 
 ### Features 
