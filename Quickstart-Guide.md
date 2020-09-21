@@ -50,4 +50,4 @@ The IRFs and isotropic templates are stored in the fermitools-data package. If y
 
 ### Troubleshooting
 
-If you have trouble with the installation, first check the troubleshooting page for possible solutions. If you continue to have problems please see the error reporting page for instructions on how to report the issue to the Fermitools team.
+If you have trouble with the installation, first check the [troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting) page for possible solutions.  If you continue to have problems please see the [error reporting](https://github.com/fermi-lat/Fermitools-conda/wiki/Error-Reporting) page for instructions on how to report the issue to the Fermitools team. 
