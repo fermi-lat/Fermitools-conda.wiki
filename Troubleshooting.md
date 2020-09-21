@@ -31,7 +31,7 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 
 ## Installation Issues
 
-* When attempting to install the tools dependency resolution seems stalled/never finishes.
+* When attempting to install the tools dependency resolution seems stalled/never finishes.<br>
 Try updating your version of conda and rerunning the installation.  This tends to solve the problem.
 
 ## Pulsar Tools
