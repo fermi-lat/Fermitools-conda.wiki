@@ -31,8 +31,8 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 
 ## Installation Issues
 
-* When attempting to install the tools dependency resolution seems stalled/never finishes.<br>
-Try updating your version of conda and rerunning the installation.  This tends to solve the problem.
+* The dependency resolution (the "solving environment" step) seems to stall or never finishes.<br>
+Try updating your version of conda and rerunning the installation. It should tell you at the start of the install that a newer version is available (`WARNING: A newer version of conda exists`) and how to install it.
 
 ## Pulsar Tools
 
