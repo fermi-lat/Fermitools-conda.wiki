@@ -118,4 +118,6 @@ The FSSC's [User Contributed Software](https://fermi.gsfc.nasa.gov/ssc/data/anal
 
 Note that if you install any extra software into the `fermi` environment via `conda install` it will be isolated to this environment. For more information, please read the Conda documentation on [managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html). 
 
+# Troubleshooting
 
+If you run into issues installing the tools first check the [Troubleshooting](#troubleshooting) page for possible solutions.  If no solution exists there for your problem please report the error to the Fermitools team via the instructions on the [Error Reporting](#error-reporting) page.
