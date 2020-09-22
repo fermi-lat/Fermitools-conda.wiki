@@ -63,7 +63,7 @@ To update your environment for use with Fermitools 2.0 take the following steps:
 2. `conda env export > fermi_environment.yaml` <- Copy this file to a directory for safekeeping.  It is a backup of the old environment's configuration.
 3. `conda deactivate`
 4. `conda env remove --name fermi`
-5. `conda create --name fermi -c conda-forge -c fermi fermitools`
+5. `conda create --name fermi -c conda-forge -c fermi fermitools` <br>
 After the new environment is created, activate it and run `conda list fermitools` to verify that the update ran successfully.  
 
 ## Updating existing installation using same python version
