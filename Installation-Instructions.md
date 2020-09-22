@@ -55,7 +55,7 @@ You may want to install additional non-Fermitools software.  See [Additional Sof
 
 # Updating Existing Installation
 
-**These instructions DO NOT APPLY when updating from** `Fermitools 1.*` **to** `Fermitools 2.*`.  `Fermitools 2.*` **must be installed in a new Python 3 environment.**
+**Standard conda update instructions DO NOT APPLY when updating from** `Fermitools 1.*` **to** `Fermitools 2.*`.  `Fermitools 2.*` **must be installed in a new Python 3 environment.  To perform this update follow the instructions below**
 
 ## Updating from `Fermitools 1.*` to `Fermitools 2.*`
 To update your environment for use with Fermitools 2.0 take the following steps:
