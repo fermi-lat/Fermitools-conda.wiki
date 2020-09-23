@@ -93,11 +93,11 @@ Where \<VERSION\> is whatever version number you need to grab.  Note that in ord
 
 If for any reason you need to downgrade to a previous version of the tools you can do so with the command
 
-`conda install -c conda-forge -c fermi fermitools=<version number>`
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=<version number>`
 
 Where `<version number>` is replaced with the version you want to install.  For example, if you wish to roll back to the very first Fermitools Python3 release you would use the command
 
-`conda install -c conda-forge -c fermi fermitools=2.0.0`
+`conda install -c conda-forge/label/cf201901 -c fermi fermitools=2.0.0`
 
 To downgrade the Fermitools data package to a previous version, run the following command:
 
