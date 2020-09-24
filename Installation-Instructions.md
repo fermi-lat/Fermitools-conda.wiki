@@ -103,8 +103,6 @@ Where `<version number>` is replaced with the version you want to install.  For 
 
 `conda install -c conda-forge -c fermi fermitools=2.0.0`
 
-If
-
 To downgrade the Fermitools data package to a previous version, run the following command:
 
 `conda install -c fermi fermitools-data=<version number>`
