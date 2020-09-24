@@ -1,9 +1,7 @@
 
-This is general outline of the future plans for the Fermitools.  This is an initial draft and will likely change.
+This is general outline of the future plans for the Fermitools.  It was updated in September 2020 to reflect how the releases actually happened.  Priorities after the Python 3 release are now being discussed to determine future plans.
 
 # Releases
-
-I imagine that the releases in the list below would happen somewhat quarterly.  There would likely be patch releases for bug fixes between the major items. 
 
 * 2018 Q3 Fermitools release 1.0.0
     * Initial release.
@@ -14,19 +12,16 @@ I imagine that the releases in the list below would happen somewhat quarterly.  
 * 2019 Q3 Feature Release
     * Improve handling of energy dispersion (JIRA LK-141).
     * Added gtdrm to write energy dispersion matrix (JIRA LK-143).
-    * Add other TBD enhancements or bug fixes.
-* 2019 Q3 C++11 Compatibility Release
-    * Make the tools C++11 compatible
-    * Will no longer need cf201901 conda label
-    * These changes are prerequisites for the transition to Python 3.
-    * Move pipeline to Microsoft Azure.
-* 2019 Q4 Python 3 transition 
-    * Python 2 will be [sunset](https://www.python.org/doc/sunset-python-2/) on January 1, 2020.
-    * Many packages used by the Tools are dropping support for Python 2 before 2020, e.g., Numpy will not be adding new features to Python 2 version starting on January 1, 2019 but will provide bug fixes for Python 2 until December 31, 2019.
-    * Require changes to [SWIG](http://www.swig.org/) and [SCons](https://scons.org/) as used currently.
-    * Code will have be to scanned and fixed for the various syntax changes.
-    * Iterate major version number to 2.0.0.
-
+    * Various other enhancements or bug fixes.
+* 2020 Q1 Patch release
+    * Fix various issues.
+* 2020 Q3 Python 3 transition and C++11 Compatibility Release
+    * Transition to Python 3, ROOT 6, and updated compilers. 
+    * Moved pipeline to Microsoft Azure.
+    * Build system modified to help developers. 
+* 2020 Q4 Patch release
+    * Various bug fixes. 
+ 
 # Long term changes
 
 These are ideas that should be done but may take a long time.  They could be worked on in parallel with the releases or scheduled for a specific future release. 
