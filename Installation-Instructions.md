@@ -91,6 +91,8 @@ Where \<VERSION\> is whatever version number you need to grab.  Note that in ord
 
 # Downgrading
 
+**Note:** You can only downgrade to a Fermitools version that is compatible with the python version you are running in your environment.
+
 If for any reason you need to downgrade to a previous version of the tools using Python 2 you can do so with the command
 
 `conda install -c conda-forge/label/cf201901 -c fermi fermitools=1.<version number>`
