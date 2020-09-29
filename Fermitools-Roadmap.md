@@ -32,12 +32,8 @@ These are ideas that should be done but may take a long time.  They could be wor
 * Improve unit tests
     * Separate flyweight and integration tests. Improve reporting.
     * Possibly use some of the analysis threads that have been converted to python notebooks.
-* Change to use Conda 5. What will be required for this?
 * Support alternate distribution mechanisms, e.g., pip, brew, apt-get, etc.
 * Better fermipy integration.
-* Turn FSSC [analysis threads](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/) into Jupyter notebooks.  
-  * Add to Jenkins pipeline as tests. 
-  * Will provide additional layer of testing and automatically generate products that can be put on web version.
 * Improve/fix gtorbsim. 
 * Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
 
