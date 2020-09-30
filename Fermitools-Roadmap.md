@@ -36,4 +36,5 @@ These are ideas that should be done but may take a long time.  They could be wor
 * Better fermipy integration.
 * Improve/fix gtorbsim. 
 * Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
+* Build natively on Apple ARM architecture.
 
