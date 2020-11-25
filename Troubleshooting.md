@@ -34,6 +34,8 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 * The dependency resolution (the "solving environment" step) seems to stall or never finishes.<br>
 Try updating your version of conda and rerunning the installation. It should tell you at the start of the install that a newer version is available (`WARNING: A newer version of conda exists`) and how to install it.
 
+* If dependency resolution continues to stall/fail despite using the latest version of conda, add `python=3` to the installation command after `fermitools`.  i.e. `conda install -c conda-forge -c fermi fermitools python=3`.  This is a [known issue](https://github.com/fermi-lat/Fermitools-conda/issues/91) that is being addressed.  
+
 ## Pulsar Tools
 
 * You get the message that the pulsar tools, like gtpsearch or gtpspec, are not found or installed. 
