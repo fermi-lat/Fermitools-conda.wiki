@@ -33,7 +33,7 @@ where `</path/to/conda>` is replaced with the path to the top level directory of
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools`
+`conda create -n fermi -c conda-forge -c fermi fermitools python=3`
 
 This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
 
