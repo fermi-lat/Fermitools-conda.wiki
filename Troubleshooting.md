@@ -31,10 +31,23 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
 
 ## Installation Issues
 
-* The dependency resolution (the "solving environment" step) seems to stall or never finishes.<br>
-Try updating your version of conda and rerunning the installation. It should tell you at the start of the install that a newer version is available (`WARNING: A newer version of conda exists`) and how to install it.
+* The dependency resolution (the "solving environment" step) seems to stall (i.e., takes more than a few minutes) or never finishes.<br>
+  This generally indicates that conda is having problems figuring out the all the dependencies of the Fermitools (and the dependencies of those dependencies, etc.). This is called a satisfiability problem. It's trying to account for things like channel priority, version differences, build number, and timestamp.
+  There can be several solutions to the problem.
+  * Try updating your version of conda and rerunning the installation.  It may have implemented an improved solver. It should tell you at the start of the install that a newer version is available (`WARNING: A newer version of conda exists`) and how to install it.
+  * Give conda extra information to reduce the scope of the problem. For example, add `python=3` to the installation command after `fermitools`.  i.e. `conda install -c conda-forge -c fermi fermitools python=3` to get a Fermitools 2.0 or later version.  
+  * Try using the [mamba](https://github.com/mamba-org/mamba) installer.  Mamba is a reimplementation of the conda package manager in C++ and is generally faster at resolving the dependencies.  You can install it with the conda command ```conda install mamba -c conda-forge``` and then use it in place of the conda command (e.g., 'mamba install' instead of 'conda install').
+* The dependency resolution (the "solving environment" step) fails with 
+   ```Solving environment: / 
+      Found conflicts! Looking for incompatible packages.
+      This can take several minutes.  Press CTRL-C to abort.
+      failed                                                                                                                           
+      UnsatisfiableError: 
+      Note that strict channel priority may have removed packages required for satisfiability.
+   ```
+   This can mean that strict channel priority is set in your .condarc file.  The Fermitools do not yet work with strict channel priority set.  You can turn it off by running the command 
+   ```conda config --set channel_priority false```.
 
-* If dependency resolution continues to stall/fail despite using the latest version of conda, add `python=3` to the installation command after `fermitools`.  i.e. `conda install -c conda-forge -c fermi fermitools python=3`.  This is a [known issue](https://github.com/fermi-lat/Fermitools-conda/issues/91) that is being addressed.  
 
 ## Pulsar Tools
 
