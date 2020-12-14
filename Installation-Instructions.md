@@ -43,7 +43,7 @@ Once this process is complete, use the following command to activate the environ
 
 This command will activate the `fermi` environment in your shell with the Fermitools setup and ready to go. 
 
-You may get warnings about having PYTHONPATH or LD_LIBRARY_PATH set or about a version mismatch between CFITSIO headers. These warnings should not cause any issues with analysis.  See [Troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting) if you encounter problems.
+You may get warnings about having PYTHONPATH or LD_LIBRARY_PATH set or about a version mismatch between CFITSIO headers. These warnings should not cause any issues with analysis.  See [Troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting#installation-issues) if you encounter problems.
 
 To exit the `fermi` environment use the following command:
 
