@@ -1,5 +1,18 @@
 
-The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
+The release of each version of the Fermitools will be announced on the [fermi-soft mailing list](https://lists.nasa.gov/pipermail/fermi-soft/). Please 
+fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-soft) if you would like to be added to the list. 
+
+## 2.0.8 (2021-01-20) ##
+
+### Features
+* All spectral models available in Likelihood are now accessible in pyLikelihood (https://github.com/fermi-lat/Fermitools-conda/issues/66)
+* New recommendations in Troubleshooting have been made to resolve issues with dependency management hanging (https://github.com/fermi-lat/Fermitools-conda/issues/100)
+
+### Bug Fixes
+* Import errors related to a CLHEP version mismatch have been fixed (https://github.com/fermi-lat/Fermitools-conda/issues/100)
+* An issue with GuassianError in logLikelihood apply an incorrect offset has been fixed (https://github.com/fermi-lat/Likelihood/issues/89)
+* Floating point exception that occurred when gtsrcmaps encountered a pixel with zero exposure has been fixed (https://github.com/fermi-lat/Likelihood/issues/83)
+* Issue with setting PFILES path in the csh activation script has been fixed (https://github.com/fermi-lat/Fermitools-conda/issues/96)
 
 ## 2.0.0 (2020-09-21) ##
 
