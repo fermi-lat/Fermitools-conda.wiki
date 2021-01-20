@@ -6,7 +6,7 @@ fill out the [subscription form](https://lists.nasa.gov/mailman/listinfo/fermi-s
 
 ### Features
 * All spectral models available in Likelihood are now accessible in pyLikelihood (https://github.com/fermi-lat/Fermitools-conda/issues/66)
-* New recommendations in [Troubleshooting](https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting)have been made to resolve issues with dependency management hanging (https://github.com/fermi-lat/Fermitools-conda/issues/100)
+* New recommendations in [Troubleshooting] (https://github.com/fermi-lat/Fermitools-conda/wiki/Troubleshooting)have been made to resolve issues with dependency management hanging (https://github.com/fermi-lat/Fermitools-conda/issues/100)
 
 ### Bug Fixes
 * Import errors related to a CLHEP version mismatch have been fixed (https://github.com/fermi-lat/Fermitools-conda/issues/100)
