@@ -17,7 +17,13 @@ Except in cases where developers are debugging issues with the Conda Build packa
 1. Compile the code using SCons to make sure that the code compiles without errors
 1. Check the code into a branch and issue a Pull Request to alert the FSSC that you would like to merge changes back into the `master` branch of a Fermitools package repository
 
-## Obtaining dependencies and preparing a workspace ##
+
+## Local Source Builds ##
+
+If building the tools on a local machine from source, refer to the updated [Build-from-Source-(Developer-Workflow)](https://github.com/fermi-lat/Fermitools-conda/wiki/Build-from-Source-(Developer-Workflow)) wiki page and the associated helper utilities at https://github.com/fermi-lat/fermi_dev_scripts. If however you want to do it the hard way, keep reading.
+
+
+### Obtaining dependencies and preparing a workspace ###
 
 To develop the tools locally using SCons one must first install Fermitools' dependencies into a conda environment.  To do this without installing the tools themselves execute:
 
@@ -29,7 +35,7 @@ The above command will create a new environment named `dev` and install the Ferm
 
 **Note:** Because the `--deps-only` flag installs the *runtime* dependencies of the Fermitools as opposed to the *build* dependencies, you may need to install additional libraries into your development environment.  
 
-## Repoman ##
+### Repoman ###
 
 In order to checkout the multiple repositories which make up the Fermitools you must use the repoman tool set up by Brian Van Klaveran.  Repoman is a tool which checks out container packages (such as ScienceTools or GlastRelease) along with their related dependencies.  To get repoman, one need only to install the Fermi version of it via pip:
 
@@ -49,7 +55,7 @@ The `--develop` flag tells repoman to grab the master branch versions of all the
 
 Repoman grabs branches in a superseding order from left to right.  The `--develop` flag tells repoman to start with the master branch of every repository.  Adding `conda` at the end of the command tells repoman to check each repository for a branch named 'conda' (which has been used for conda development/patches by the dev team) and check that out instead if it exists.  This is an extremely useful feature in the common case where you may have a test branch (hypothetically named `patch-1`) located in one or more repositories that you wish to check out if it exists instead of the master branch.  In that case you could use the command `repoman checkout --develop ScienceTools conda patch-1`.  The branch hierarchy for that checkout would therefore be `patch-1>conda>master`.
 
-## SCons Build ##
+### SCons Build (No longer supported. See https://github.com/fermi-lat/fermi_dev_scripts) ###
 
 After obtaining the pre-compiled dependencies from conda and desired source packages with repoman you can now perform a local build using SCons. For example you can set an environment variable `$PREFIX` to the location of your anaconda `dev` environment and run:
 
@@ -61,7 +67,7 @@ Further information about using SCons can be found at the [SLAC Sciencetools Dev
 
 
 
-## Conda Build ##
+### Conda Build ###
 
 Fermitools is integrated into a distributable package using the Conda Build utility.  When developing the Fermitools distribution in a holistic manner it is often very useful to run checkouts and builds entirely via conda build.
 
@@ -77,7 +83,7 @@ If you are attempting to debug problems with Fermitools Conda Build packaging, y
 
 This repository contains a number of files which tell conda build how to checkout, compile, and package the Fermitools.  Each file will be covered briefly here, however, it is highly recommended that any developer of the Fermitools conda distribution familiarize themselves with conda's documentation on [building packages](https://conda.io/docs/user-guide/tasks/build-packages/index.html).
 
-## ScienceTools-conda-recipe Contents ##
+### ScienceTools-conda-recipe Contents ###
 
 `activate.csh/activate.sh` --- These scripts are run when the environment that the Fermitools are installed in is activated.  They set a variety of environment variables, alias, and run checks which are required for the safe execution of the Fermitools.  There are two versions of this script in order to ensure compatibility with both C/TC Shell and Bash Shell.
 
