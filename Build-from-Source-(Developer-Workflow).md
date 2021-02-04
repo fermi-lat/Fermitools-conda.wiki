@@ -2,6 +2,8 @@
 
 Normally to build the tools for release a developer would follow the `conda-build` procedures to automatically handle all that follows. However this method is redundant, slow and poorly suited for an iterative development and debugging style. Consequently we break the procedure into its component parts and enable each of them to be performed independently.
 
+Automated scripts for performing these builds are available at https://github.com/fermi-lat/fermi_dev_scripts
+
 # Development Requirements
 
 The Fermitools is a compiled conda package written in C++ and python for MacOSX and Linux operating systems. To build the tools you will need:
