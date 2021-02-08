@@ -97,4 +97,6 @@ bash: `export  LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH`
 
 This can be caused by a corrupt or old parameter file, which specifies the input to a tool. Try removing the parameter file for the problem tool in your $HOME/pfiles directory (e.g., `rm $HOME/pfiles/gtlike.par`).  When you run the tool again, it will install a fresh copy of the .par file into your pfiles directory. 
 
+### Python crashing due to Core Dump on import of Unbinned/Binned Analysis modules
 
+This is a [known issue](https://github.com/fermi-lat/Fermitools-conda/issues/103) currently under investigation.  The recommended work around until a patch is released is to import Fermitools modules **BEFORE** importing Astropy in order to avoid import library collisions.
