@@ -19,8 +19,12 @@ This is general outline of the future plans for the Fermitools.  It was updated 
     * Transition to Python 3, ROOT 6, and updated compilers. 
     * Moved pipeline to Microsoft Azure.
     * Build system modified to help developers. 
-* 2020 Q4 Patch release
+* 2021 Q1 Patch release
     * Various bug fixes. 
+* 2021 Q3 Patch release
+* 2021 Q4 Modularization release
+    * Move [ROOT](https://root.cern.ch/) dependent packages to separately installable package.
+    * Will reduce installation issues and speed up build process.
  
 # Long term changes
 
