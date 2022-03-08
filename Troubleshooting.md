@@ -35,7 +35,7 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
   This generally indicates that conda is having problems figuring out the all the dependencies of the Fermitools (and the dependencies of those dependencies, etc.). This is called a satisfiability problem. It's trying to account for things like channel priority, version differences, build number, and timestamp.
   There can be several solutions to the problem.
   * Try updating your version of conda and rerunning the installation.  It may have implemented an improved solver. It should tell you at the start of the install that a newer version is available (`WARNING: A newer version of conda exists`) and how to install it.
-  * Give conda extra information to reduce the scope of the problem. For example, add `python=3` to the installation command after `fermitools`.  i.e. `conda install -c conda-forge -c fermi fermitools python=3` to get a Fermitools 2.0 or later version.  
+  * Give conda extra information to reduce the scope of the problem. For example, add `python=3` to the installation command after `fermitools`.  i.e. `conda install -c conda-forge -c fermi fermitools python=3` to get a Fermitools 2.0 or later version.  Check the latest [Install Instructions](https://github.com/fermi-lat/Fermitools-conda/wiki/Installation-Instructions) which may have been updated to include some of these. 
   * Try using the [mamba](https://github.com/mamba-org/mamba) installer.  Mamba is a reimplementation of the conda package manager in C++ and is generally faster at resolving the dependencies.  You can install it with the conda command ```conda install mamba -c conda-forge``` and then use it in place of the conda command (e.g., 'mamba install' instead of 'conda install').
 * The dependency resolution (the "solving environment" step) fails with 
    ```Solving environment: / 
@@ -64,6 +64,7 @@ That is because many of the pulsar tools have been deprecated and removed from t
      >>> from GtBurst import updater
      >>> updater.update()
   ```
+* If you get an error like `<path>/envs/fermi/lib/tcl8.6/init.tcl: version conflict for package "Tcl": have 8.6.6, need exactly 8.6.12`, the workaround is to edit the init.cl file to change the `package require` line to the version it says you have.  You could also just comment this line out.  If you try again, it will probably complain about the Tk version in the `tk.tcl` file. You'll need to make the same edit to that file. 
 
 ## Other Messages or Errors
 
