@@ -39,6 +39,14 @@ Note: The clhep argument is required for Fermitools 2.0.8 due to a dependency ch
 
 This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
 
+If the Fermitools do not install correctly this way, you can try the following commands:
+
+`conda install mamba -n base -c conda-forge`
+
+followed by
+
+`mamba create -n fermi -c conda-forge -c fermi fermitools python=3 clhep=2.4.4.1`
+
 Once this process is complete, use the following command to activate the environment:
 
 `conda activate fermi `
