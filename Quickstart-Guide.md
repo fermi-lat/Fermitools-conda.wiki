@@ -12,9 +12,7 @@ The Fermitools and associated data files are distributed via precompiled package
 
 Once you have downloaded and installed Anaconda, use the following command to download and setup your Fermitools environment:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools python=3 clhep=2.4.4.1` <br/>
-
-The clhep argument is required for Fermitools 2.0.8 due to a dependency change.  We hope to get out a new version that does not require it soon.
+`conda create -n fermi -c conda-forge -c fermi fermitools` <br/>
 
 This command will create a conda environment named `fermi` and install the Fermitools and dependencies (including Fermitools-data) into the `fermi` environment.
 
