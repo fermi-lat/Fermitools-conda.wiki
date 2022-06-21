@@ -3,6 +3,8 @@ The release of each version of the Fermitools will be announced on the fermi-sof
 
 ## 2.2.0 (2022-06-21) ##
 
+This release is primarily aimed at solving problems that have made the Fermitools difficult to build and led to installation problems and lengthy installation times due to dependency resolution and dependency conflicts.  These goals were primarily achieved by removing CERN's ROOT package from the Fermitools, which was the source of many of these issues. 
+
 ### Features
 * **Removed Root and Root-dependent features**
   * Standalone MINUIT2 optimizer implemented
