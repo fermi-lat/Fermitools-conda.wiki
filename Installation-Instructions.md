@@ -97,6 +97,8 @@ or <br/>
 
 Where \<VERSION\> is whatever version number you need to grab.  Note that in order to obtain a specific version of the Fermitools in this manner it MUST be available in the fermi Anaconda Cloud channel. 
 
+For some older versions of the tools, you may also need to install specific versions of certain libraries. For instance, if you get an error trying to run the tools like "Library not loaded: @rpath/libCLHEP-2.4.4.1.dylib", you should try adding clhep=2.4.4.1 to the command line. 
+
 # Downgrading
 
 **Note:** You can only downgrade to a Fermitools version that is compatible with the python version you are running in your environment.
