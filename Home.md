@@ -16,4 +16,4 @@ The purpose of this wiki is to detail the structure and use of the new Fermitool
 
 If you feel something is missing from this Wiki please let a project maintainer know.
 
-The current version of the Fermitools is **2.0.8** released on **01/20/2021**
+The current version of the Fermitools is **2.2.0** released on **06/21/2022**
