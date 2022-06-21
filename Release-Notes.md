@@ -1,6 +1,25 @@
 
 The release of each version of the Fermitools will be announced on the fermi-soft mailing list. Please see the [FSSC's instructions](https://fermi.gsfc.nasa.gov/ssc/library/newsletter/) on subscribing to it and other Fermi mailing lists that may be of interest. 
 
+## 2.2.0 (2022-06-21) ##
+
+### Features
+* **Removed Root and Root-dependent features**
+  * Standalone MINUIT2 optimizer implemented
+  * Skymaps package removed
+  * Pulsar and GRBObs models have been removed from gtobssim
+* Updated to Astropy 5.1 from Astropy 3.2
+* Python upgraded to 3.9
+* Native ARM builds for Apple M1 processors available
+
+### Bug Fixes
+* libCLHEP: Cannot open shared object file error fixed (Issue 107)
+* ModelEditor Tk callback error fixed (Issue #97)
+* Padding of PSF containment for diffuse sources adjusted to address Issue #103
+* Fixed issue with gtburst overwriting files when downloading multiple files from the LAT data server (gtburst PR #7)
+* PFILES environment variable now sets correctly in csh activation script
+
+
 ## 2.0.8 (2021-01-20) ##
 
 ### Features
