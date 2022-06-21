@@ -1,4 +1,4 @@
-The current version of the Fermitools is **2.0.8** released on **01/20/2021**.
+The current version of the Fermitools is **2.2.0** released on **06/21/2022**.
 
 **Fermitools have migrated to Python 3.  If you are updating a current installation of the tools it is necessary to perform a fresh installation in a new Python 3 environment.  Running update on an existing Python 2 based installation has been known to cause problems.**
 
