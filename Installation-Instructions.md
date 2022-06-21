@@ -33,9 +33,7 @@ where `</path/to/conda>` is replaced with the path to the top level directory of
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools python=3 clhep=2.4.4.1`
-
-Note: The clhep argument is required for Fermitools 2.0.8 due to a dependency change.  We hope to get out a new version that does not require it soon.
+`conda create -n fermi -c conda-forge -c fermi fermitools`
 
 This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
 
@@ -45,7 +43,7 @@ If the Fermitools do not install correctly this way, you can try the following c
 
 followed by
 
-`mamba create -n fermi -c conda-forge -c fermi fermitools python=3 clhep=2.4.4.1`
+`mamba create -n fermi -c conda-forge -c fermi fermitools`
 
 Once this process is complete, use the following command to activate the environment:
 
