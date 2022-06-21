@@ -15,10 +15,10 @@ This release is primarily aimed at solving problems that have made the Fermitool
 * Native ARM builds for Apple M1 processors available
 
 ### Bug Fixes
-* libCLHEP: Cannot open shared object file error fixed (Issue 107)
-* ModelEditor Tk callback error fixed (Issue #97)
-* Padding of PSF containment for diffuse sources adjusted to address Issue #103
-* Fixed issue with gtburst overwriting files when downloading multiple files from the LAT data server (gtburst PR #7)
+* libCLHEP: Cannot open shared object file error fixed ([Issue #107](https://github.com/fermi-lat/Fermitools-conda/issues/107))
+* ModelEditor Tk callback error fixed ([Issue #97](https://github.com/fermi-lat/Fermitools-conda/issues/97))
+* Padding of PSF containment for diffuse sources adjusted to address ([Issue #103](https://github.com/fermi-lat/likelihood/issues/103)
+* Fixed issue with gtburst overwriting files when downloading multiple files from the LAT data server ([gtburst PR #7](https://github.com/fermi-lat/pyBurstAnalysisGUI/pull/7))
 * PFILES environment variable now sets correctly in csh activation script
 
 
