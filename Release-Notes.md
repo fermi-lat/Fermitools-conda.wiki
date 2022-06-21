@@ -8,7 +8,7 @@ The release of each version of the Fermitools will be announced on the fermi-sof
   * Standalone MINUIT2 optimizer implemented
   * Skymaps package removed
   * Pulsar and GRBObs models have been removed from gtobssim
-* Updated to Astropy 5.1 from Astropy 3.2
+* Astropy will default to the latest version (currently 5.1 on release)
 * Python upgraded to 3.9
 * Native ARM builds for Apple M1 processors available
 
