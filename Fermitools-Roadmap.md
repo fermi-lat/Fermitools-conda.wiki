@@ -29,15 +29,12 @@ This is general outline of the future plans for the Fermitools.  It was updated 
 
 These are ideas that should be done but may take a long time.  They could be worked on in parallel with the releases or scheduled for a specific future release. 
 
-* Increase build modularity
-    * Separate packages so they can be built and tested without requiring rebuilding dependencies or unrelated packages.   
-    * This would speed up our builds and unit tests.
+* Rearchitect the tools to remove abstraction layers.
+* Improve execution speed in likelihood and other tools.
 * Improve unit tests
     * Separate flyweight and integration tests. Improve reporting.
     * Possibly use some of the analysis threads that have been converted to python notebooks.
 * Support alternate distribution mechanisms, e.g., pip, brew, apt-get, etc.
-* Better fermipy integration.
 * Improve/fix gtorbsim. 
-* Organize and deal with unresolved JIRA issues.  Group them into logical blocks and assign to releases.
-* Build natively on Apple ARM architecture.
+
 
