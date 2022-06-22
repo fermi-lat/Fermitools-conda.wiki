@@ -1,5 +1,5 @@
 
-This is general outline of the future plans for the Fermitools.  It was updated in September 2020 to reflect how the releases actually happened.  Priorities after the Python 3 release are now being discussed to determine future plans.
+This is general outline of the plans for the Fermitools.
 
 # Releases
 
