@@ -22,6 +22,7 @@ This is general outline of the future plans for the Fermitools.  It was updated 
 * 2022 Q2 ROOT-free release
     * Remove [ROOT](https://root.cern.ch/) from the standard tools.
     * Will reduce installation issues and speed up build process.
+    * Add native ARM builds for Apple silicon (e.g., M1) processors
 * 2022 Q3 Patch release
  
 # Long term changes
