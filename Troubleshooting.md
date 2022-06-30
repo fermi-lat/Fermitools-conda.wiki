@@ -1,5 +1,5 @@
 
-Please check below for solutions to common problems and known bugs. We've tried to arrange them into logical categories.  
+Please check below for solutions to common problems and known bugs. We've tried to arrange them into logical categories, but you may want to search the page to look for something specific. 
 
 You should also check that you have the latest release of the tools (you can do this by running `conda list fermi`).  It's possible the problem may already have been fixed.  See the [Release Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/Release-Notes) for the changes in each version.
 
@@ -47,6 +47,8 @@ This message can happen when activating the tools in csh/tcsh environments.  It 
    ```
    This can mean that strict channel priority is set in your .condarc file.  The Fermitools do not yet work with strict channel priority set.  You can turn it off by running the command 
    ```conda config --set channel_priority false```.
+* You get `ImportError: libgsl.so.25: cannot open shared object file: No such file or directory` when trying to run the tools.<br> This happens when the library is taken from the wrong channel.  We haven't fully determined the cause of the problem. There may be something in your .condarc that is overriding the channels specified during installation. You can try adding `--override-channels` to the install command. See [this issue](https://github.com/fermi-lat/Fermitools-conda/issues/122#issuecomment-1171256159) for more. 
+
 
 
 ## Pulsar Tools
