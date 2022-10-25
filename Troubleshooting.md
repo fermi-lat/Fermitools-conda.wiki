@@ -103,3 +103,7 @@ This can be caused by a corrupt or old parameter file, which specifies the input
 ### Python crashing due to Core Dump on import of Unbinned/Binned Analysis modules
 
 This is a [known issue](https://github.com/fermi-lat/Fermitools-conda/issues/103) currently under investigation.  The recommended work around until a patch is released is to import Fermitools modules **BEFORE** importing Astropy in order to avoid import library collisions.
+
+### ModuleNotFoundError: No module named 'gt_apps' ###
+
+This indicates that the version of Python being used is not the one in the Fermitools environment.  Make sure you have the correct conda environment activated.  If you are encountering this error in a Jupyter notebook, make sure that you have installed nb_conda and are running the notebook server in the Fermitools environment as described in [User Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/User-Notes#jupyter-notebooks).
