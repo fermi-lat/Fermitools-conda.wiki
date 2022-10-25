@@ -13,7 +13,7 @@ If you would like to remove the `fermi` conda environment and all of its associa
 
 ## Jupyter Notebooks
 
-In order to use Jupyter Notebooks, you will need to install the nb_conda package: `conda install nb_conda`
+In order to use Jupyter Notebooks, you will need to install the nb_conda package: `conda install nb_conda` and launch the notebook server from the Fermitools conda environment in the terminal with `jupyter notebook` so that it will use the correct Python environment.
 
 # Caveats
 
