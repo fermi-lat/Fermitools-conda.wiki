@@ -33,9 +33,9 @@ where `</path/to/conda>` is replaced with the path to the top level directory of
 
 The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi team.  They can be downloaded and installed into their own Conda environment via the command:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools`
+`conda create -n fermi -c conda-forge -c fermi fermitools numpy=1.20`
 
-This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software. Specifying, the numpy version is currently required to avoid a problem with deprecated data types (see [Issue 143](https://github.com/fermi-lat/Fermitools-conda/issues/143)).
 
 If the Fermitools do not install correctly this way, you can try the following commands:
 
@@ -43,7 +43,7 @@ If the Fermitools do not install correctly this way, you can try the following c
 
 followed by
 
-`mamba create -n fermi -c conda-forge -c fermi fermitools`
+`mamba create -n fermi -c conda-forge -c fermi fermitools numpy=1.20`
 
 Once this process is complete, use the following command to activate the environment:
 
