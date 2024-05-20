@@ -97,7 +97,7 @@ This repository contains a number of files which tell conda build how to checkou
 
 After installing conda build and cloning the ScienceTools-conda-recipe repository a build can be executed by entering the repository and running the conda build command:
 
-`conda build --python=2.7 -c conda-forge/label/cf201901 -c fermi .`
+`conda build --python=3.9 -c conda-forge -c fermi .`
 
 This command tells conda build to pull required dependencies as outlined in the meta.yaml file from the `conda-forge/label/cf201901` and `fermi` channels. 
 
