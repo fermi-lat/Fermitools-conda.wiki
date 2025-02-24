@@ -107,3 +107,15 @@ This is a [known issue](https://github.com/fermi-lat/Fermitools-conda/issues/103
 ### ModuleNotFoundError: No module named 'gt_apps' ###
 
 This indicates that the version of Python being used is not the one in the Fermitools environment.  Make sure you have the correct conda environment activated.  If you are encountering this error in a Jupyter notebook, make sure that you have installed nb_conda and are running the notebook server in the Fermitools environment as described in [User Notes](https://github.com/fermi-lat/Fermitools-conda/wiki/User-Notes#jupyter-notebooks).
+
+### Caught N3tip12TipExceptionE at the top level: Cannot read keyword "NAXIS3" in extension ...
+An example of an extension name that causes this error is `FL1600063`. This error is caused by features built into CFITSIO, the underlying library we use to read FITS files.  The feature being triggered is an ability to open raw data files to be read in as images which uses the same syntax as we use to open the specific extensions of sources.
+
+The TL;DR; version if you just want to avoid the error is to avoid any source names that start with b, i, u j, r, f, or d (lower or uppercase), followed by b, B, l, or L, and then just integers.  If your source name matches this regular expression:
+
+`^[biujrfdBIUJRFD][bBlL]*\d+(,\d+(:\d+)?){0,2}$`
+
+It will generate the error.  A simple solution is to just make sure your source name starts with 3 letters.
+
+If you are interested in the details you can look at [this issue in the likelihood package](https://github.com/fermi-lat/Likelihood/issues/130) that gives the full details.
+
