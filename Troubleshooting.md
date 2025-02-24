@@ -113,7 +113,7 @@ An example of an extension name that causes this error is `FL1600063`. This erro
 
 The TL;DR; version if you just want to avoid the error is to avoid any source names that start with b, i, u j, r, f, or d (lower or uppercase), followed by b, B, l, or L, and then just integers.  If your source name matches this regular expression:
 
-`^[biujrfdBIUJRFD][bBlL]*\d+(,\d+(:\d+)?){0,2}$`
+`^[biujrfdBIUJRFD][bBlL]?\d+(,\d+(:\d+)?){0,2}$`
 
 It will generate the error.  A simple solution is to just make sure your source name starts with 3 letters.
 
