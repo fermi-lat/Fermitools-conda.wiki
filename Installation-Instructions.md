@@ -35,7 +35,7 @@ The Fermitools are hosted on an Anaconda Cloud channel maintained by the Fermi t
 
 `conda create -n fermi -c conda-forge -c fermi fermitools`
 
-This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software. Specifying, the numpy version is currently required to avoid a problem with deprecated data types (see [Issue 143](https://github.com/fermi-lat/Fermitools-conda/issues/143)).
+This command will create a conda environment named fermi and will download/install precompiled binaries of the Fermitools and their dependencies into it.  `conda-forge` and `fermi` are the names of the channels that host the software.
 
 If the Fermitools do not install correctly this way, you can try the following commands:
 
