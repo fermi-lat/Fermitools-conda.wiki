@@ -8,7 +8,7 @@ An updated version (2.4.0) of the Fermitools is now available.  Improvements f
 ### Updates and Build System Improvements
 * Python updated to 3.11.11.
 * Astropy updated to 7.0.1.
-* Compatible with Fermipy version 1.3.1. 
+* Compatible with Fermipy version 1.4.0. 
 * Removed  pkgconfig  dependency.
 * Updated build pipeline across all Fermitools submodules.
 
