@@ -1,6 +1,34 @@
 
 The release of each version of the Fermitools will be announced on the fermi-soft mailing list. Please see the [FSSC's instructions](https://fermi.gsfc.nasa.gov/ssc/library/newsletter/) on subscribing to it and other Fermi mailing lists that may be of interest. 
 
+## 2.4.0 (2025-04-21) ##
+
+An updated version (2.4.0) of the Fermitools is now available.  Improvements focus on resolving issues with outdated dependencies and improving compatibility (e.g., Astropy).  This release also includes a range of bug fixes, enhancements to backend code, and updates to the build system. 
+
+### Updates and Build System Improvements
+* Python updated to 3.11.11.
+* Astropy updated to 7.0.1.
+* Compatible with Fermipy version 1.3.1. 
+* Removed  pkgconfig  dependency.
+* Updated build pipeline across all Fermitools submodules.
+
+### Bug Fixes
+* The likelihood plotting engine has been overhauled.  The crash with interactive gtlike plotting on MacOS has been fixed ([Issue 88](https://github.com/fermi-lat/Likelihood/issues/88)).  Linux plotting issues remain unresolved.
+* Fixed an issue within gtorbsim that prevented the rocking profile from accurately propagating through the mission week ([Issue 169](https://github.com/fermi-lat/Fermitools-conda/issues/169)).
+* Fixed likelihood scan() crash if fix_src_pars = True ([Issue 22](https://github.com/fermi-lat/pyLikelihood/issues/22)).
+* Fixed issue with likelihood not properly handling memory clean up with the delete_local_fixed ([Issue 90](https://github.com/fermi-lat/Likelihood/issues/90)) and save_all_srcmaps flags ([Issue 127](https://github.com/fermi-lat/Likelihood/issues/127)).
+* Fixed deactivation issue ([Issue 142](https://github.com/fermi-lat/Fermitools-conda/issues/142)).
+* Addressed Numpy datatype deprecation errors in all relevant code locations ([Issue 143](https://github.com/fermi-lat/Fermitools-conda/issues/143)).
+* Fixed skymaps module import ([Issue 18](https://github.com/fermi-lat/ScienceTools/issues/18)).
+* Gtburst has several changes:
+	* Various fixes to work with newer versions of Python, Matplotlib, and other packages. 
+	* The "-fast" option is now enabled by default and no longer available.  The "-gui" option can be used to revert to the old behavior. 
+	* "Make spectra for XSPEC" function has been fixed.  
+	* The Various fixes to work with newer versions of Python, Matplotlib, and other packages. 
+	* The "-fast" option is now enabled by default and no longer available.  The "-gui" option can be used to revert to the old behavior. 
+	* "Make spectra for XSPEC" function has been fixed.  
+	* “Interactively recenter the ROI” has been disabled.
+
 ## 2.2.0 (2022-06-21) ##
 
 This release is primarily aimed at solving problems that have made the Fermitools difficult to build and led to installation problems and lengthy installation times due to dependency resolution and dependency conflicts.  These goals were primarily achieved by removing CERN's ROOT package from the Fermitools, which was the source of many of these issues. 
