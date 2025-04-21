@@ -10,7 +10,7 @@ The Fermitools and associated data files are distributed via precompiled package
 
 Once you have downloaded and installed Anaconda, use the following command to download and setup your Fermitools environment:
 
-`conda create -n fermi -c conda-forge -c fermi fermitools<br/>
+`conda create -n fermi -c conda-forge -c fermi fermitools`
 
 This command will create a conda environment named `fermi` and install the Fermitools and dependencies (including Fermitools-data) into the `fermi` environment. Specifying, the numpy version is currently required to avoid a problem with deprecated data types (see [Issue 143](https://github.com/fermi-lat/Fermitools-conda/issues/143)).
 
