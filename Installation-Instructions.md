@@ -1,7 +1,5 @@
 The current version of the Fermitools is **2.4.0** released on **04/21/2025**.
 
-**Fermitools have migrated to Python 3.  If you are updating a current installation of the tools it is necessary to perform a fresh installation in a new Python 3 environment.  Running update on an existing Python 2 based installation has been known to cause problems.**
-
 As part of a major development cycle overhaul undertaken by the [FSSC](https://fermi.gsfc.nasa.gov/ssc/) and the [LAT team](https://glast.sites.stanford.edu/) at [SLAC](https://slac.stanford.edu/) the Fermitools (formally ScienceTools) are now distributed via the [Conda](https://docs.conda.io/) package management system.  This decision was made to improve the user experience by allowing Conda to handle the installation and setup of third-party dependencies thereby greatly reducing the library mismatch and version incompatibility errors that make up a significant percentage of technical bug reports.  Migrating to Conda also simplifies the Fermitools release process and allows users to update the tools via a simple update command as opposed to re-installing the entire package.  Fermitools via Conda will facilitate a quicker software patch/release cycle and a smoother user experience.
 
 Once you have installed the Fermitools, you may want to check the [FSSC's documentation](https://fermi.gsfc.nasa.gov/ssc/data/analysis/documentation/) for information about how to analyze Fermi data, including detailed [tutorials](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/).
